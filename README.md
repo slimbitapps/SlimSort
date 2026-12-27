@@ -15,6 +15,8 @@ Free · no ads · no account · works offline · never overwrites anything.
 - **Burst shots** – finds series of similar photos, compares them side by side with synchronized zoom and suggests the sharpest one.
 - **Real-world libraries** – tens of thousands of photos stay smooth; JPG, PNG, HEIC, WebP, TIFF, RAW (DNG, CR2, CR3, NEF, ARW, RAF, ORF, RW2) and videos; Live Photos and sidecar files (.xmp, .aae) move along.
 - **Sort by date** – optional year/month subfolders per target and renaming by capture date.
+- **Clean up (new in 2.1)** – finds blurry, duplicate and nearly identical photos, screenshots, far too dark or bright shots and large videos; review and move them to the delete folder in one click (undoable).
+- **Slideshow (new in 2.1)** – press P and the photos play by themselves; sorting keys keep working.
 - **Duplicates, search, info** – find exact duplicates, filter by name, show EXIF details (camera, lens, GPS).
 - **On-device AI (optional)** – learns where you sort your photos and suggests the folder, sorts by itself on request, finds photos by description and answers questions in a chat. Three levels (Light / Balanced / Maximum) from old laptops to high-end PCs. Runs entirely on your computer; off by default.
 - **Small & fast** – under 10 MB download, starts instantly (built with Tauri).
@@ -72,6 +74,7 @@ Französisch, Spanisch, Italienisch), **Aussehen** (hell, dunkel, automatisch), 
 | F1 | Hilfe & Tastenkürzel |
 | I | Foto-Infos ein/aus (Kamera, Objektiv, Ort …) |
 | Strg/⌘ + K | KI-Assistent (Chat) ein-/ausblenden |
+| P | Diashow an/aus (Esc hält an) |
 | Rechtsklick auf ein Foto | Menü: verschieben, vergleichen, im Ordner zeigen, öffnen, löschen |
 | Shift + Ordner-Taste | Ganze Serie in diesen Ordner |
 | Im Vergleich: Shift + 1…6 | Nur dieses Foto behalten |
@@ -95,6 +98,12 @@ Zuletzt verwendete Sortierungen erscheinen auf der Startseite und starten per Kl
 ---
 
 ## Stand der Entwicklung
+
+**Version 2.1** – Aufräumen und Diashow:
+- **Aufräumen** (Menü ⋯ → Aufräumen): findet **unscharfe**, **doppelte** und **fast gleiche** Fotos (auch Monate auseinander),
+  **Bildschirmfotos**, **viel zu dunkle oder helle** Fotos und **große Videos**. Ansehen, vergleichen oder mit einem Klick in den
+  Löschordner – mit Nachfrage, alles rückgängig. Auch per Chat: „zeig mir unscharfe Fotos“, „räum auf“.
+- **Diashow** (Taste **P**): Fotos laufen von selbst weiter, Tempo einstellbar; Sortier-Tasten funktionieren weiter. Esc hält an.
 
 **Version 2.0** – komplett neu gebaut mit **Tauri** statt Electron: Download unter 10 MB statt über 100 MB,
 startet schneller und braucht weniger Arbeitsspeicher. Neu:

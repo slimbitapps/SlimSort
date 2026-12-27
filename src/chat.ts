@@ -49,6 +49,8 @@ export type Intent =
   | { kind: 'thanks' }
   | { kind: 'stats' }
   | { kind: 'dupes' }
+  /** v2.1: Aufräumen öffnen („zeig mir unscharfe Fotos“, „räum auf“) */
+  | { kind: 'cleanup' }
   | { kind: 'similar' }
   | { kind: 'autosort' }
   | { kind: 'undo' }
@@ -458,6 +460,7 @@ export function parse(input: string): Intent {
   if (/(hell\w*|light) ?(modus|design|mode|theme)/.test(s)) return { kind: 'theme', theme: 'light' };
   if (/^(öffne |open )?(die )?(einstellungen|settings|optionen)\b/.test(s)) return { kind: 'settings' };
   if (/(alle|all) (fotos |photos |bilder )?(wieder )?(zeigen|anzeigen|show)|filter (weg|aus|entfernen|zurücksetzen|löschen)|(clear|reset) (the )?filter|zurücksetzen|show all|zeig (wieder )?alle\b/.test(s)) return { kind: 'reset' };
+  if (/\b(unscharf\w*|verwackelt\w*|blurry|out of focus|screenshots?|bildschirmfotos?|bildschirmaufnahmen?|zu (?:dunkel\w*|dunkl\w*|hell\w*)|too dark|too bright)\b|^(?:bitte\s+)?(?:räum\w*|raeum\w*)\s+(?:mal\s+)?auf[.!]*$|^(?:aufräumen|aufraeumen|clean ?up)[.!]*$/.test(s)) return { kind: 'cleanup' };
   if (/\b(doppelt\w*|duplikat\w*|duplicates?|gleiche fotos|identische)\b/.test(s)) return { kind: 'dupes' };
   if (/(ähnlich\w*|aehnlich\w*|similar)\b|wie (dieses|das hier)|like this( one)?\b/.test(s)) return { kind: 'similar' };
   if (/\b(sortier\w*|sort|ordne\w*|räum\w* auf)\b.*\b(automatisch|selbst|für mich|allein|ki|auto\w*|yourself|for me|by yourself)\b|^(ki|ai|auto) ?(sortieren|sort)|^(sortier\w*|sort)( (es|alles|everything|all))?[.!]*$/.test(s)) return { kind: 'autosort' };

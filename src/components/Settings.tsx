@@ -1151,6 +1151,7 @@ function HelpTab() {
     ['keys.selectAll', [mod, 'A']],
     ['keys.zoom', ['+', '−', `${mod} 0`]],
     ['keys.marks', [`${mod} N`]],
+    ['keys.slideshow', ['P']],
     ['keys.firstLast', [t('key.home'), t('key.end')]],
     ['keys.help', ['F1']],
   ];

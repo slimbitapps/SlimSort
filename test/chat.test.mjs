@@ -45,9 +45,11 @@ test('Verschieben: Bezug oder Beschreibung', () => {
 
 test('Löschen, Befehle', () => {
   assert.deepEqual(parse('lösche sie'), { kind: 'delete', ref: 'results', query: undefined, date: undefined, video: undefined });
-  const d = parse('lösche alle unscharfen Fotos');
+  const d = parse('lösche alle Fotos vom Strand');
   assert.equal(d.kind, 'delete');
-  assert.equal(d.query, 'unscharfen Fotos');
+  assert.equal(d.query, 'Strand');
+  // v2.1: unscharfe Fotos findet jetzt „Aufräumen“ (echte Schärfemessung statt Bildsuche)
+  assert.equal(parse('lösche alle unscharfen Fotos').kind, 'cleanup');
   assert.equal(parse('Sortiere automatisch').kind, 'autosort');
   assert.equal(parse('sort everything for me').kind, 'autosort');
   assert.equal(parse('finde Doppelte').kind, 'dupes');
@@ -165,4 +167,13 @@ test('Dinge merken', async () => {
   assert.equal(parse('Das ist meine Mutter').kind, 'name');
   assert.equal(parse('Das ist mein Bruder Lukas').kind, 'name');
   assert.equal(parseThing('Das ist schön'), null);
+});
+
+test('v2.1: Aufräumen per Chat', () => {
+  for (const x of ['zeig mir unscharfe Fotos', 'lösche alle unscharfen Fotos', 'Wo sind meine Screenshots?', 'räum auf', 'Aufräumen', 'show blurry photos', 'clean up', 'welche Fotos sind zu dunkel']) {
+    assert.equal(parse(x).kind, 'cleanup', x);
+  }
+  assert.equal(parse('räum auf und sortier automatisch').kind, 'autosort');
+  assert.equal(parse('zeig mir Fotos vom Strand').kind === 'cleanup', false);
+  assert.equal(parse('finde doppelte Fotos').kind, 'dupes');
 });

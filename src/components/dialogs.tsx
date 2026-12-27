@@ -8,6 +8,7 @@ import { SettingsDialog } from './Settings';
 import { PeopleDialog } from './PeopleDialog';
 import { AiLogDialog } from './AiLogDialog';
 import { NewsDialog } from './NewsDialog';
+import { CleanupDialog } from './CleanupDialog';
 import { IllDone } from './illustrations';
 import { fmtBytes, fmtDuration, fmtNum, isAssignableKey, keyFromEvent, basename } from '../util';
 import { IconFolder, IconWarning, IconTrash, IconSearch, IconInfo } from '../icons';
@@ -38,6 +39,8 @@ export function Dialogs() {
       return <AiLogDialog />;
     case 'news':
       return <NewsDialog />;
+    case 'cleanup':
+      return <CleanupDialog />;
     case 'prompt':
       return <PromptDialog title={d.title} value={d.value} onOk={d.onOk} />;
     default:

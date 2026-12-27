@@ -816,6 +816,10 @@ async function handle(it: Intent) {
       if (on() && st) msg += ' ' + t('ai.statsAi', { done: st.indexed, total: st.total, learned: st.examples });
       return say(msg);
     }
+    case 'cleanup':
+      say(t('ai.cleanupOpen'));
+      openDialog({ type: 'cleanup' });
+      return;
     case 'dupes':
       say(t('ai.dupesStart'));
       await findDuplicates();

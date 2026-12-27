@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { t } from '../i18n';
 import {
-  useStore, currentItem, currentIndex, step, setView, openSeriesOf, openCompare, photoDrag, openPhotoMenu, hiddenCount, showAll, updatePrefs, type SessionState,
+  useStore, currentItem, currentIndex, step, setView, openSeriesOf, openCompare, photoDrag, openPhotoMenu, hiddenCount, showAll, updatePrefs, setSlideSec, stopSlideshow, type SessionState,
 } from '../store';
 import type { Item } from '../types';
 import { videoFrame } from '../videothumb';
@@ -11,7 +11,7 @@ import { InfoPanel } from './InfoPanel';
 import { FaceOverlay } from './FaceOverlay';
 import { ThingTags, MarkLayer } from './ThingLayer';
 import { browserCanShow, displayUrl, fullUrl, mediaUrl, thumbUrl, fmtBytes, fmtDate, fmtNum, itemTime, clamp, previewSize } from '../util';
-import { IconChevronLeft, IconChevronRight, IconFolderOut, IconLive, IconMaximize, IconLayers, IconTag, IconEye, IconEyeOff } from '../icons';
+import { IconChevronLeft, IconChevronRight, IconFolderOut, IconLive, IconMaximize, IconLayers, IconTag, IconEye, IconEyeOff, IconPause } from '../icons';
 import { tip } from './Tooltip';
 import { heicUrl, isHeic } from '../heic';
 
@@ -30,6 +30,7 @@ export function SingleView({ s }: { s: SessionState }) {
   const it = currentItem(s);
   const liveAuto = useStore((st) => st.settings.prefs.liveAutoplay);
   const showInfo = useStore((st) => st.settings.prefs.showInfo);
+  const slideshow = useStore((st) => st.slideshow);
   const expert = useStore((st) => st.settings.prefs.mode === 'expert');
   const ref = useRef<HTMLDivElement>(null);
   const [box, setBox] = useState({ w: 800, h: 600 });
@@ -501,6 +502,22 @@ export function SingleView({ s }: { s: SessionState }) {
         <IconChevronRight size={24} />
       </button>
       {showInfo && <InfoPanel it={it} />}
+      {slideshow && <SlideChip />}
+    </div>
+  );
+}
+
+/** v2.1: Diashow läuft – Tempo ändern oder anhalten */
+function SlideChip() {
+  const sec = useStore((st) => st.settings.prefs.slideSec);
+  return (
+    <div className="slide-chip" data-testid="slide-chip">
+      <span>{t('slide.running', { n: sec })}</span>
+      <button className="btn icon ghost sm" onClick={() => setSlideSec(sec + 1)} aria-label={t('slide.slower')}>−</button>
+      <button className="btn icon ghost sm" onClick={() => setSlideSec(sec - 1)} aria-label={t('slide.faster')}>+</button>
+      <button className="btn icon ghost sm" onClick={stopSlideshow} aria-label={t('slide.stop')} data-testid="slide-stop">
+        <IconPause size={16} />
+      </button>
     </div>
   );
 }

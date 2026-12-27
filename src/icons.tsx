@@ -90,3 +90,6 @@ export const IconUpload = base(<><path d="M12 20V9M7 14l5-5 5 5" /><path d="M5 4
 export const IconBrain = base(<><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h0a2 2 0 0 0 3-1V5a2 2 0 0 0-3-1z" /><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3h0a2 2 0 0 1-3-1" /></>);
 export const IconTag = base(<><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z" /><circle cx="7.5" cy="7.5" r="1.5" /></>);
 export const IconActivity = base(<><path d="M4 6h10M4 12h7M4 18h10" /><path d="m15 13 2 2 4-4" /></>);
+export const IconBroom = base(<><path d="M14.5 3.5 20.5 9.5" /><path d="M17.5 6.5 11 13" /><path d="M11 13c-2-1-4.5-.5-6 1L3 21c2.5.3 5.5-.4 7.4-2.3 1.5-1.5 2-3.7 1-5.7z" /><path d="M5.5 17.5 8 15" /></>);
+export const IconPlayCircle = base(<><circle cx="12" cy="12" r="9" /><path d="M10 8.5v7l6-3.5-6-3.5z" /></>);
+export const IconPause = base(<><rect x="6.5" y="5" width="3.5" height="14" rx="1" /><rect x="14" y="5" width="3.5" height="14" rx="1" /></>);

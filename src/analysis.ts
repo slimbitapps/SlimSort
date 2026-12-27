@@ -10,6 +10,8 @@ export interface AnalysisResult {
   hash: Hash;
   sharp: number;
   expo: number;
+  /** mittlere Helligkeit 0..1 (v2.1 Aufräumen) */
+  bright: number;
 }
 
 type Job = { id: number; url: string; fallback?: string };
@@ -27,9 +29,9 @@ function ensureWorkers() {
   for (let i = 0; i < POOL; i++) {
     const w = new AnalysisWorker();
     w.onmessage = (e) => {
-      const { id, ok, hash, sharp, expo, gen } = e.data;
+      const { id, ok, hash, sharp, expo, bright, gen } = e.data;
       busy.delete(w);
-      if (gen === generation) onResult(id, ok ? { hash, sharp, expo } : null);
+      if (gen === generation) onResult(id, ok ? { hash, sharp, expo, bright } : null);
       pump();
     };
     w.onerror = () => {

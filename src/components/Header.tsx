@@ -1,7 +1,7 @@
 import { t } from '../i18n';
 import {
   useStore, goHome, openDialog, setView, undo, setZen, toggleFullscreen, updatePrefs, setActiveProfile, otherFolder,
-  openCompare, seriesCount, setQuery, findDuplicates, setOnly, type Progress,
+  openCompare, seriesCount, setQuery, findDuplicates, setOnly, toggleSlideshow, type Progress,
 } from '../store';
 import { useAi, toggleChat, openAutoSort } from '../ai';
 import type { Filter, SortBy } from '../types';
@@ -11,8 +11,7 @@ import { tip } from './Tooltip';
 import {
   IconArrowLeft, IconGrid, IconImage, IconUndo, IconEye, IconMaximize, IconMinimize, IconSettings, IconHelp,
   IconMore, IconSliders, IconCheck, IconTrash, IconSearch, IconChart, IconKeyboard, IconInfo, IconFolderOut, IconLayers, IconCopy,
-  IconSparkle, IconChat, IconClose, IconUsers, IconActivity, IconMonitor, IconStar,
-} from '../icons';
+  IconSparkle, IconChat, IconClose, IconUsers, IconActivity, IconMonitor, IconStar, IconBroom, IconPlayCircle } from '../icons';
 import { useViewer, toggleViewer } from '../viewer';
 import { basename, fmtBytes, fmtDuration, fmtNum, modKey } from '../util';
 
@@ -286,6 +285,15 @@ function SessionHeader() {
         <button className="mi" onClick={() => openDialog({ type: 'summary' })}>
           <IconChart size={16} />
           {t('menu.summary')}
+        </button>
+        <button className="mi" onClick={() => openDialog({ type: 'cleanup' })} data-testid="menu-cleanup">
+          <IconBroom size={16} />
+          {t('clean.title')}
+        </button>
+        <button className="mi" onClick={() => toggleSlideshow(true)} data-testid="menu-slideshow">
+          <IconPlayCircle size={16} />
+          {t('slide.start')}
+          <span className="k">P</span>
         </button>
         <button className="mi" onClick={findDuplicates} data-testid="find-dupes">
           <IconCopy size={16} />

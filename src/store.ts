@@ -5,6 +5,7 @@ import type {
 } from './types';
 import { basename, COLORS, itemTime, sortItems, uid, isAssignableKey, thumbUrl, browserCanShow, mediaUrl, fmtBytes } from './util';
 import { computeSeries, rankSeries, MOTIF_DIST } from './series';
+import { classify, type CleanResult } from './cleanup';
 import type { DragPayload } from './dnd';
 import { configureAnalysis, requestAnalysis, resetAnalysis } from './analysis';
 
@@ -41,6 +42,7 @@ export type Dialog =
   | { type: 'people'; tab?: 'people' | 'things' }
   | { type: 'ailog' }
   | { type: 'news' }
+  | { type: 'cleanup' }
   | { type: 'keyCapture'; targetId: string }
   | { type: 'prompt'; title: string; value: string; onOk: (v: string) => void };
 
@@ -156,6 +158,8 @@ interface State {
   scanning: number | null;
   /** Rechtsklick-Menü auf einem Foto */
   photoMenu: { id: number; x: number; y: number } | null;
+  /** v2.1: Diashow läuft */
+  slideshow: boolean;
 }
 
 // ---------------------------------------------------------------- Standardwerte
@@ -188,6 +192,7 @@ export const defaultPrefs: Prefs = {
   preselectBest: true,
   showInfo: false,
   showFaces: true,
+  slideSec: 4,
   aiLibrary: [],
   aiFsScope: 'shared',
   aiSearchText: true,
@@ -240,6 +245,7 @@ export const useStore = create<State>(() => ({
   flash: null,
   scanning: null,
   photoMenu: null,
+  slideshow: false,
 }));
 
 const get = useStore.getState;
@@ -421,6 +427,7 @@ function wireEvents() {
         it.hash = r.hash;
         it.sharp = r.sharp;
         it.expo = r.expo;
+        it.bright = r.bright;
       }
       scheduleSeriesRefresh();
     },
@@ -607,6 +614,7 @@ export async function startSession(o: StartOptions) {
 }
 
 export function goHome() {
+  stopSlideshow();
   if (resumeTimer) {
     clearTimeout(resumeTimer);
     saveResume();
@@ -884,6 +892,80 @@ export async function findDuplicates() {
   } finally {
     dupeBusy = false;
   }
+}
+
+// ---------------------------------------------------------------- v2.1 Aufräumen
+
+/** Offene Fotos (noch nicht einsortiert) */
+const openItems = (s: SessionState) => s.items.filter((it) => !s.done.has(it.id));
+
+/** Alle offenen Fotos im Hintergrund analysieren lassen (Schärfe, Helligkeit, Fingerabdruck) – auch ohne Serien. */
+export function cleanupAnalyze() {
+  const s = get().session;
+  if (!s) return;
+  const jobs = openItems(s).filter((it) => it.kind === 'image' && !it.analyzed).map(analysisJob);
+  if (jobs.length) requestAnalysis(jobs);
+}
+
+/** Fortschritt der Analyse: wie viele offene Fotos schon angesehen wurden */
+export function cleanupProgress(s: SessionState) {
+  let total = 0;
+  let done = 0;
+  for (const it of s.items) {
+    if (it.kind !== 'image' || s.done.has(it.id)) continue;
+    total++;
+    if (it.analyzed) done++;
+  }
+  return { done, total };
+}
+
+/** Kategorien (unscharf, dunkel, hell, Bildschirmfotos, ähnlich, große Videos) für die offenen Fotos */
+export function cleanupResult(s: SessionState): CleanResult {
+  return classify(openItems(s));
+}
+
+// ---------------------------------------------------------------- v2.1 Diashow
+
+let slideTimer: ReturnType<typeof setInterval> | null = null;
+
+function slideTick() {
+  const st = get();
+  const s = st.session;
+  if (!s || st.screen !== 'session') return stopSlideshow();
+  // Pausiert, solange ein Fenster, der Vergleich oder die Übersicht offen ist
+  if (st.dialog || s.compare || s.view !== 'single' || st.coach !== null) return;
+  if (currentIndex(s) >= s.viewIds.length - 1) {
+    stopSlideshow();
+    toast('info', t('slide.end'), { timeout: 2500 });
+    return;
+  }
+  step(1);
+}
+
+function restartSlideTimer() {
+  if (slideTimer) clearInterval(slideTimer);
+  slideTimer = setInterval(slideTick, Math.max(1, prefs().slideSec) * 1000);
+}
+
+export function stopSlideshow() {
+  if (slideTimer) clearInterval(slideTimer);
+  slideTimer = null;
+  if (get().slideshow) set({ slideshow: false });
+}
+
+/** Diashow an/aus (Taste P). Sortier-Tasten funktionieren weiter; danach geht es mit dem nächsten Foto weiter. */
+export function toggleSlideshow(on = !get().slideshow) {
+  const s = get().session;
+  if (!on || !s) return stopSlideshow();
+  if (s.view !== 'single') setView('single');
+  set({ slideshow: true });
+  restartSlideTimer();
+}
+
+/** Tempo der Diashow ändern (Sekunden pro Foto) */
+export function setSlideSec(sec: number) {
+  updatePrefs({ slideSec: Math.max(1, Math.min(30, Math.round(sec))) });
+  if (get().slideshow) restartSlideTimer();
 }
 
 export const currentItem = (s: SessionState | null) =>

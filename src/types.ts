@@ -18,6 +18,8 @@ export interface Item {
   hash?: [number, number];
   sharp?: number;
   expo?: number;
+  /** v2.1: mittlere Helligkeit 0..1 */
+  bright?: number;
   analyzed?: boolean;
 }
 
@@ -111,6 +113,8 @@ export interface Prefs {
   showInfo: boolean;
   /** Gesichter mit Namen im Foto zeigen (wenn Gesichtserkennung an) */
   showFaces: boolean;
+  /** v2.1: Sekunden pro Foto in der Diashow */
+  slideSec: number;
   /** v2: Dateinamen beim Einsortieren */
   renameMode: RenameMode;
   /** v2: Aussehen */

@@ -4,7 +4,7 @@ import {
   useStore, init, closeDialog, setZen, clearSelection, openDialog, undo, selectAll, toggleFullscreen, toggleView,
   step, jumpEdge, skipCurrent, trashCurrent, otherFolder, findTargetByKey, sortToTarget, runQuickStart, toast,
   dismissToast, sortedRecents, coachNext, coachEnd, goHome, compareSkip, compareConfirm, compareKeepOnly, compareIdAt,
-  comparePage, updatePrefs, suggestionFor, currentItem,
+  comparePage, updatePrefs, suggestionFor, currentItem, toggleSlideshow, stopSlideshow,
 } from './store';
 import { initAi, toggleChat, acceptLibSuggestion } from './ai';
 import { LIB } from './library';
@@ -41,6 +41,7 @@ function onKeyDown(e: KeyboardEvent) {
     // Vollbild beendet zusätzlich der Hauptprozess selbst – doppelt hält besser.
     if (st.fullscreen) window.api.setFullscreen(false);
     if (st.dialog) closeDialog();
+    else if (st.slideshow) stopSlideshow();
     else if (st.zen) setZen(false);
     else if (st.session?.compare) compareSkip();
     else clearSelection();
@@ -245,6 +246,8 @@ function onKeyDown(e: KeyboardEvent) {
     if (!target && k === 'I') return updatePrefs({ showInfo: !st.settings.prefs.showInfo });
     // N = Namen/Kästchen im Foto aus-/einblenden (immer auch mit Strg/⌘ + N)
     if (!target && k === 'N') return updatePrefs({ showFaces: !st.settings.prefs.showFaces });
+    // P = Diashow an/aus (v2.1)
+    if (!target && k === 'P') return toggleSlideshow();
     // Shift + Ordner-Taste: die ganze Serie auf einmal
     if (target) sortToTarget(target.id, { wholeSeries: e.shiftKey });
     else toast('info', t('toast.noTargetKey', { key: k }), { timeout: 1800 });

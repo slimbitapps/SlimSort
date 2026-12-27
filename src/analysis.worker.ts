@@ -2,7 +2,7 @@
  * Bildanalyse im Hintergrund (eigener Thread, die Oberfläche bleibt flüssig):
  *  - Fingerabdruck des Motivs (dHash, 64 Bit) → ähnliche Fotos erkennen
  *  - Schärfe (Varianz des Laplace-Filters)
- *  - Belichtung (Helligkeit und ausgefressene/abgesoffene Bereiche)
+ *  - Belichtung (Helligkeit und ausgefressene/abgesoffene Bereiche) und mittlere Helligkeit (Aufräumen: zu dunkel/hell)
  * Gearbeitet wird auf einem kleinen Vorschaubild – das ist schnell und reicht völlig.
  */
 
@@ -83,7 +83,7 @@ async function analyze(url: string) {
       else lo = (lo | (bit << (n - 32))) >>> 0;
     }
   }
-  return { hash: [hi, lo] as [number, number], sharp, expo };
+  return { hash: [hi, lo] as [number, number], sharp, expo, bright: mean };
 }
 
 self.onmessage = async (e: MessageEvent<Req>) => {
