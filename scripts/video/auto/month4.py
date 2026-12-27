@@ -204,6 +204,64 @@ S = {
             Im('Slim<span class="grad">Click</span> – presenting', 'sc-20-phone-remote', frame='phone')],
 }
 
+
+# ---------------------------------------------------------------- Nur Technik: 5 Themen ersetzt (Nutzer: „Erklärvideos zu technischen Themen“)
+def up(title, desc, tags, pinned, caption, ttitle):
+    return {'youtube': {'title': title, 'description': desc + '\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts', 'tags': tags + ['explained', 'shorts'],
+                        'pinned': pinned, 'category': 'SCIENCE_TECHNOLOGY'}, 'tiktok': {'caption': caption, 'title': ttitle, 'ownBrand': False}}
+
+
+NEW = {
+    's26': ('Why-Games-Need-A-GPU', {'t': 1.6, 'title': 'Why games need a <span class="g">graphics card</span>'}, [
+        ('Why do games need a graphics card, when your PC already has a processor?', Ti('Why do games need a GPU?', '🎮')),
+        ('A 4K screen has more than eight million pixels, and a game redraws all of them up to a hundred times a second.', Nu('Pixels on a 4K screen', 8294400, size=150, sub='redrawn up to 100× per second')),
+        ('A processor has a few very smart cores. A graphics card has thousands of small, simple ones.', Vs('Different workers', {'big': '🧠', 't': 'CPU<br>few smart cores'}, {'big': '🐜', 't': 'GPU<br>thousands of small cores'})),
+        ('Each small core calculates a few pixels at the same time as all the others. That is why it is so fast.', Ti('All pixels at the same time', '⚡')),
+        ('That is also why graphics cards are great for A I, which also needs millions of simple calculations at once.', Ti('Same trick powers AI', '🤖')),
+        ('Follow for more tech, explained simply.', Fo('more tech explained'))],
+        up('Why games need a graphics card 🎮 #shorts', 'A 4K screen has about 8.3 million pixels, redrawn up to 100 times per second. A CPU has a few smart cores, a GPU has thousands of small ones that calculate many pixels at the same time – the same trick makes GPUs great for AI.',
+           ['gpu', 'graphics card', 'cpu vs gpu', 'gaming pc', 'pc explained', 'tech explained'], 'Which graphics card do you have? 👇', 'Why games need a graphics card 🎮 #techtok #pcgaming #explained', 'Why games need a GPU 🎮')),
+    's29': ('How-Wireless-Charging-Works', {'t': 1.6, 'title': 'How <span class="g">wireless charging</span> works'}, [
+        ('How can a phone charge without a cable?', Ti('Charging without a cable?', '🔋')),
+        ('Inside the pad is a coil of wire. Electricity flowing through it creates a changing magnetic field.', Ti('Coil in the pad → magnetic field', '🧲', size=96)),
+        ('Your phone has a coil too. The magnetic field makes electricity flow in it, and that charges the battery.', Vs('Two coils', {'big': '🌀', 't': 'pad coil<br>makes the field'}, {'big': '📱', 't': 'phone coil<br>turns it into power'})),
+        ('The coils have to line up. That is why charging stops when the phone slips to the side.', Ti('Coils must line up', '🎯')),
+        ('Some energy turns into heat, so wireless charging is a bit slower and warmer than a cable.', Vs('Cable vs wireless', {'big': '🔌', 't': 'cable<br>faster, cooler'}, {'big': '〰️', 't': 'wireless<br>easier, warmer'})),
+        ('Follow for more tech, explained simply.', Fo('more tech explained'))],
+        up('How does wireless charging work? 🔋 #shorts', 'A coil in the charging pad creates a changing magnetic field. A coil in the phone turns it back into electricity. The coils must line up, and some energy becomes heat – so it is a bit slower and warmer than a cable.',
+           ['wireless charging', 'qi charging', 'induction', 'how it works', 'smartphone', 'tech explained'], 'Wireless or cable? 👇', 'How wireless charging works 🔋 #techtok #explained #smartphone', 'Wireless charging 🔋')),
+    's38': ('How-Face-ID-Works', {'t': 1.6, 'title': 'Why a photo can’t <span class="g">unlock</span> an iPhone'}, [
+        ('Why can a photo of your face not unlock an iPhone?', Ti('Can a photo fool Face ID?', '🤳')),
+        ('The iPhone projects more than thirty thousand invisible infrared dots onto your face.', Nu('Invisible dots on your face', 30000, prefix='> ', size=170)),
+        ('An infrared camera sees how the dots bend, and builds a 3D map of your face.', Ti('A 3D map of your face', '🗺️')),
+        ('A photo is flat. It has no depth, so it does not match.', Vs('Photo vs face', {'big': '🖼️', 't': 'flat<br>no depth ❌'}, {'big': '🙂', 't': '3D<br>depth ✓'})),
+        ('And because it uses infrared light, it even works in the dark.', Ti('Works in the dark', '🌙')),
+        ('Follow for more tech, explained simply.', Fo('more tech explained'))],
+        up('Why a photo can’t unlock Face ID 🤳 #shorts', 'Face ID projects more than 30,000 invisible infrared dots and an infrared camera builds a 3D map of your face. A photo is flat, so it doesn’t match – and it works in the dark. (Many Android face unlocks use only the normal camera.)',
+           ['face id', 'face unlock', 'iphone', 'infrared', 'biometrics', 'tech explained'], 'Face ID or fingerprint? 👇', 'Why a photo can’t unlock Face ID 🤳 #techtok #iphone #explained', 'Can a photo fool Face ID? 🤳')),
+    's42': ('WiFi-Slow-Evening', {'t': 1.6, 'title': 'Why your Wi-Fi is <span class="r">slow</span> at night'}, [
+        ('Why is your Wi-Fi slower in the evening?', Ti('Slow Wi-Fi in the evening?', '🐌')),
+        ('In the evening, everyone is home, streaming, gaming and scrolling at the same time.', Li('8 pm everywhere', [['📺', 'Streaming'], ['🎮', 'Gaming'], ['📱', 'Scrolling']])),
+        ('Your neighbors\' Wi-Fi networks use the same radio channels, and they get in each other\'s way.', Ti('Neighbors on the same channel', '🏢')),
+        ('On two point four gigahertz, there are only three channels that do not overlap. In an apartment building, that gets crowded fast.', Nu('Non-overlapping channels on 2.4 GHz', 3, size=260)),
+        ('Use five gigahertz if you are close to the router, and a cable for gaming.', Li('Fix it', [['📶', 'Use 5 GHz', 'near router'], ['🔌', 'Cable', 'for gaming']])),
+        ('Follow for more tech tips.', Fo('more tech tips'))],
+        up('Why your Wi-Fi is slow in the evening 🐌 #shorts', 'In the evening everyone streams and games at the same time, and neighbors’ networks share the same radio channels – 2.4 GHz has only three channels that don’t overlap. Use 5 GHz near the router and a cable for gaming.',
+           ['slow wifi', 'wifi channels', '2.4 ghz', '5 ghz', 'router tips', 'internet speed', 'tech tips'], 'Is your Wi-Fi slow in the evening too? 👇', 'Why your Wi-Fi is slow in the evening 🐌 #techtok #wifi #techtips', 'Slow Wi-Fi at night 🐌')),
+    's47': ('What-A-VPN-Does', {'t': 1.6, 'title': 'What a <span class="g">VPN</span> really does'}, [
+        ('Everyone talks about VPNs. But what does a VPN actually do?', Ti('What does a VPN do?', '🔐')),
+        ('It builds an encrypted tunnel from your device to a VPN server.', Ti('An encrypted tunnel', '🚇')),
+        ('The Wi-Fi in the café, or your internet provider, only sees scrambled data going to that server.', Vs('Who sees what', {'big': '☕', 't': 'café Wi-Fi<br>only scrambled data'}, {'big': '🌐', 't': 'websites<br>see the server, not you'})),
+        ('Websites see the address of the VPN server, not yours.', Ti('Your address stays hidden', '🕶️')),
+        ('But it does not make you invisible. If you log in, the website still knows it is you.', Ti('Not invisible: logins still count', '⚠️', size=96)),
+        ('Follow for more tech, explained simply.', Fo('more tech explained'))],
+        up('What does a VPN actually do? 🔐 #shorts', 'A VPN builds an encrypted tunnel to a VPN server. Public Wi-Fi and your provider only see scrambled data, websites see the server’s address instead of yours. It does not make you invisible – if you log in, the site still knows it’s you.',
+           ['vpn', 'what is a vpn', 'privacy', 'encryption', 'public wifi', 'cyber security', 'tech explained'], 'Do you use a VPN? 👇', 'What a VPN really does 🔐 #techtok #privacy #explained', 'What a VPN does 🔐')),
+}
+for vid, (slug, cover, pairs, upl) in NEW.items():
+    SRC[vid] = {**SRC[vid], 'file': f'SlimBit-Short{vid[1:]}-{slug}', 'cover': cover, 'upload': upl, 'scenes': [{'say': a} for a, _ in pairs]}
+    S[vid] = [b for _, b in pairs]
+
 V = []
 for n, (vid, scenes) in enumerate(S.items()):
     src = SRC[vid]

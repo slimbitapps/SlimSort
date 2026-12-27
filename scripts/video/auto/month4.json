@@ -114,7 +114,7 @@
  },
  {
   "id": "s26",
-  "file": "SlimBit-Short26-Why-Sky-Blue",
+  "file": "SlimBit-Short26-Why-Games-Need-A-GPU",
   "date": "2026-12-30",
   "voice": "am_puck",
   "speed": 1.0,
@@ -122,8 +122,7 @@
   "seed": 26,
   "cover": {
    "t": 1.6,
-   "title": "Why is the sky <span class=\"g\">blue?</span>",
-   "sub": "",
+   "title": "Why games need a <span class=\"g\">graphics card</span>",
    "crop": [
     40,
     300,
@@ -134,93 +133,69 @@
   "scenes": [
    {
     "type": "title",
-    "text": "Why is the sky blue?",
-    "emoji": "🌤️",
-    "sub": "and not white?",
-    "say": "Why is the sky blue, and not white, like sunlight?"
+    "text": "Why do games need a GPU?",
+    "emoji": "🎮",
+    "say": "Why do games need a graphics card, when your PC already has a processor?"
    },
    {
-    "type": "list",
-    "head": "Sunlight = <span class=\"grad\">all colors</span>",
-    "items": [
-     [
-      "🔴",
-      "Red"
-     ],
-     [
-      "🟢",
-      "Green"
-     ],
-     [
-      "🔵",
-      "Blue"
-     ],
-     [
-      "⚪",
-      "Together: white"
-     ]
-    ],
-    "say": "Sunlight looks white, but it is a mix of all colors."
+    "type": "number",
+    "head": "Pixels on a 4K screen",
+    "value": 8294400,
+    "size": 150,
+    "sub": "redrawn up to 100× per second",
+    "say": "A 4K screen has more than eight million pixels, and a game redraws all of them up to a hundred times a second."
    },
    {
     "type": "vs",
-    "head": "Air scatters…",
+    "head": "Different workers",
     "left": {
-     "big": "🔴",
-     "t": "red light<br>goes straight"
+     "big": "🧠",
+     "t": "CPU<br>few smart cores"
     },
     "right": {
-     "big": "🔵",
-     "t": "blue light<br>bounces everywhere"
+     "big": "🐜",
+     "t": "GPU<br>thousands of small cores"
     },
-    "say": "When it hits the air, the tiny air molecules scatter blue light much more than red light."
+    "say": "A processor has a few very smart cores. A graphics card has thousands of small, simple ones."
    },
    {
     "type": "title",
-    "text": "Blue comes from every direction",
-    "emoji": "👀",
-    "say": "So blue light comes at you from every direction of the sky. That is why it looks blue."
+    "text": "All pixels at the same time",
+    "emoji": "⚡",
+    "say": "Each small core calculates a few pixels at the same time as all the others. That is why it is so fast."
    },
    {
-    "type": "vs",
-    "head": "At sunset",
-    "left": {
-     "big": "☀️",
-     "t": "noon:<br>short way<br>through air"
-    },
-    "right": {
-     "big": "🌅",
-     "t": "sunset:<br>long way –<br>blue is gone"
-    },
-    "say": "At sunset, the light travels through much more air. The blue is scattered away, and red and orange are left."
+    "type": "title",
+    "text": "Same trick powers AI",
+    "emoji": "🤖",
+    "say": "That is also why graphics cards are great for A I, which also needs millions of simple calculations at once."
    },
    {
     "type": "follow",
-    "topic": "more things explained",
-    "say": "Follow for more things, explained simply."
+    "topic": "more tech explained",
+    "say": "Follow for more tech, explained simply."
    }
   ],
   "upload": {
    "youtube": {
-    "title": "Why is the sky blue? 🌤️ Explained in 30 seconds #shorts",
-    "description": "Sunlight contains all colors. Air molecules scatter blue light much more than red, so blue reaches you from every direction. At sunset the light travels through more air – the blue is scattered away and red/orange is left.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Funkorama” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "title": "Why games need a graphics card 🎮 #shorts",
+    "description": "A 4K screen has about 8.3 million pixels, redrawn up to 100 times per second. A CPU has a few smart cores, a GPU has thousands of small ones that calculate many pixels at the same time – the same trick makes GPUs great for AI.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts\n\nMusic: “Funkorama” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
     "tags": [
-     "why is the sky blue",
-     "rayleigh scattering",
-     "science explained",
-     "sunset",
-     "physics",
-     "light",
-     "fun facts",
+     "gpu",
+     "graphics card",
+     "cpu vs gpu",
+     "gaming pc",
+     "pc explained",
+     "tech explained",
      "explained",
      "shorts"
     ],
-    "pinned": "Did you know why sunsets are red? 🌅",
-    "category": "EDUCATION"
+    "pinned": "Which graphics card do you have? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
    },
    "tiktok": {
-    "caption": "Why is the sky blue? 🌤️ #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
-    "title": "Why is the sky blue? 🌤️",
+    "caption": "Why games need a graphics card 🎮 #techtok #pcgaming #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why games need a GPU 🎮",
     "ownBrand": false
    }
   }
@@ -424,7 +399,7 @@
  },
  {
   "id": "s29",
-  "file": "SlimBit-Short29-Why-Ice-Floats",
+  "file": "SlimBit-Short29-How-Wireless-Charging-Works",
   "date": "2027-01-02",
   "voice": "am_puck",
   "speed": 1.0,
@@ -432,8 +407,7 @@
   "seed": 29,
   "cover": {
    "t": 1.6,
-   "title": "Why does <span class=\"g\">ice float?</span>",
-   "sub": "",
+   "title": "How <span class=\"g\">wireless charging</span> works",
    "crop": [
     40,
     300,
@@ -444,72 +418,75 @@
   "scenes": [
    {
     "type": "title",
-    "text": "Why does ice float?",
-    "emoji": "🧊",
-    "sub": "almost nothing else does",
-    "say": "Almost everything gets heavier when it freezes, but ice floats. Why?"
+    "text": "Charging without a cable?",
+    "emoji": "🔋",
+    "say": "How can a phone charge without a cable?"
    },
    {
     "type": "title",
-    "text": "Frozen water has more empty space",
-    "emoji": "❄️",
-    "say": "When water freezes, its molecules lock into a pattern with lots of empty space."
-   },
-   {
-    "type": "number",
-    "head": "More room as ice",
-    "value": 9,
-    "prefix": "+",
-    "suffix": " %",
-    "say": "So the same water takes up about nine percent more room as ice."
+    "text": "Coil in the pad → magnetic field",
+    "emoji": "🧲",
+    "size": 96,
+    "say": "Inside the pad is a coil of wire. Electricity flowing through it creates a changing magnetic field."
    },
    {
     "type": "vs",
-    "head": "Same weight",
+    "head": "Two coils",
     "left": {
-     "big": "💧",
-     "t": "water<br>heavier per cup"
+     "big": "🌀",
+     "t": "pad coil<br>makes the field"
     },
     "right": {
-     "big": "🧊",
-     "t": "ice<br>lighter → floats"
+     "big": "📱",
+     "t": "phone coil<br>turns it into power"
     },
-    "say": "More room, same weight, means ice is lighter than the water around it, so it floats."
+    "say": "Your phone has a coil too. The magnetic field makes electricity flow in it, and that charges the battery."
    },
    {
     "type": "title",
-    "text": "Lakes freeze from the top",
-    "emoji": "🐟",
-    "sub": "fish survive below",
-    "say": "That is why lakes freeze from the top, and fish survive the winter underneath."
+    "text": "Coils must line up",
+    "emoji": "🎯",
+    "say": "The coils have to line up. That is why charging stops when the phone slips to the side."
+   },
+   {
+    "type": "vs",
+    "head": "Cable vs wireless",
+    "left": {
+     "big": "🔌",
+     "t": "cable<br>faster, cooler"
+    },
+    "right": {
+     "big": "〰️",
+     "t": "wireless<br>easier, warmer"
+    },
+    "say": "Some energy turns into heat, so wireless charging is a bit slower and warmer than a cable."
    },
    {
     "type": "follow",
-    "topic": "more things explained",
-    "say": "Follow for more things, explained simply."
+    "topic": "more tech explained",
+    "say": "Follow for more tech, explained simply."
    }
   ],
   "upload": {
    "youtube": {
-    "title": "Why does ice float? 🧊 #shorts",
-    "description": "When water freezes, the molecules lock into a pattern with more empty space – ice takes up about 9% more room. Same weight, more volume: ice is lighter than water and floats. Lakes freeze from the top, so fish survive below.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "title": "How does wireless charging work? 🔋 #shorts",
+    "description": "A coil in the charging pad creates a changing magnetic field. A coil in the phone turns it back into electricity. The coils must line up, and some energy becomes heat – so it is a bit slower and warmer than a cable.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts\n\nMusic: “Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
     "tags": [
-     "why does ice float",
-     "ice",
-     "water",
-     "science explained",
-     "physics",
-     "chemistry",
-     "fun facts",
+     "wireless charging",
+     "qi charging",
+     "induction",
+     "how it works",
+     "smartphone",
+     "tech explained",
      "explained",
      "shorts"
     ],
-    "pinned": "Did you know this? 🧊",
-    "category": "EDUCATION"
+    "pinned": "Wireless or cable? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
    },
    "tiktok": {
-    "caption": "Why does ice float? 🧊 #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
-    "title": "Why ice floats 🧊",
+    "caption": "How wireless charging works 🔋 #techtok #explained #smartphone · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Wireless charging 🔋",
     "ownBrand": false
    }
   }
@@ -1248,7 +1225,7 @@
  },
  {
   "id": "s38",
-  "file": "SlimBit-Short38-Leap-Years",
+  "file": "SlimBit-Short38-How-Face-ID-Works",
   "date": "2027-01-11",
   "voice": "am_puck",
   "speed": 1.0,
@@ -1256,8 +1233,7 @@
   "seed": 38,
   "cover": {
    "t": 1.6,
-   "title": "Why February has <span class=\"g\">29 days</span>",
-   "sub": "",
+   "title": "Why a photo can’t <span class=\"g\">unlock</span> an iPhone",
    "crop": [
     40,
     300,
@@ -1268,78 +1244,69 @@
   "scenes": [
    {
     "type": "title",
-    "text": "Why does February have 29 days?",
-    "emoji": "🗓️",
-    "say": "Why does February sometimes have twenty nine days?"
+    "text": "Can a photo fool Face ID?",
+    "emoji": "🤳",
+    "say": "Why can a photo of your face not unlock an iPhone?"
    },
    {
     "type": "number",
-    "head": "Days for one trip around the Sun",
-    "value": 365.25,
-    "decimals": 2,
-    "size": 200,
-    "say": "One trip around the Sun takes not three hundred sixty five days, but about three hundred sixty five and a quarter."
+    "head": "Invisible dots on your face",
+    "value": 30000,
+    "prefix": "> ",
+    "size": 170,
+    "say": "The iPhone projects more than thirty thousand invisible infrared dots onto your face."
    },
    {
-    "type": "list",
-    "head": "Every 4 years",
-    "items": [
-     [
-      "¼",
-      "+ ¼ + ¼ + ¼"
-     ],
-     [
-      "=",
-      "1 extra day"
-     ],
-     [
-      "📅",
-      "February 29"
-     ]
-    ],
-    "say": "After four years, those quarters add up to one extra day. So we add February twenty ninth."
+    "type": "title",
+    "text": "A 3D map of your face",
+    "emoji": "🗺️",
+    "say": "An infrared camera sees how the dots bend, and builds a 3D map of your face."
    },
    {
     "type": "vs",
-    "head": "Tiny exception",
+    "head": "Photo vs face",
     "left": {
-     "big": "1900",
-     "t": "no leap day",
-     "size": 110
+     "big": "🖼️",
+     "t": "flat<br>no depth ❌"
     },
     "right": {
-     "big": "2000",
-     "t": "leap day",
-     "size": 110
+     "big": "🙂",
+     "t": "3D<br>depth ✓"
     },
-    "say": "But it is a tiny bit less than a quarter. So years like nineteen hundred skipped the leap day, but two thousand did not."
+    "say": "A photo is flat. It has no depth, so it does not match."
+   },
+   {
+    "type": "title",
+    "text": "Works in the dark",
+    "emoji": "🌙",
+    "say": "And because it uses infrared light, it even works in the dark."
    },
    {
     "type": "follow",
-    "topic": "more things explained",
-    "say": "Follow for more things, explained simply."
+    "topic": "more tech explained",
+    "say": "Follow for more tech, explained simply."
    }
   ],
   "upload": {
    "youtube": {
-    "title": "Why does February have 29 days sometimes? 📅 #shorts",
-    "description": "A year (one orbit around the Sun) is about 365.25 days. Every four years the quarters add up to one extra day: February 29. Because it is slightly less than a quarter, century years skip the leap day unless they are divisible by 400 (1900 no, 2000 yes).\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Spazzmatica Polka” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "title": "Why a photo can’t unlock Face ID 🤳 #shorts",
+    "description": "Face ID projects more than 30,000 invisible infrared dots and an infrared camera builds a 3D map of your face. A photo is flat, so it doesn’t match – and it works in the dark. (Many Android face unlocks use only the normal camera.)\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts\n\nMusic: “Spazzmatica Polka” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
     "tags": [
-     "leap year",
-     "february 29",
-     "calendar",
-     "science explained",
-     "astronomy",
-     "fun facts",
+     "face id",
+     "face unlock",
+     "iphone",
+     "infrared",
+     "biometrics",
+     "tech explained",
      "explained",
      "shorts"
     ],
-    "pinned": "Do you know someone born on February 29? 📅",
-    "category": "EDUCATION"
+    "pinned": "Face ID or fingerprint? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
    },
    "tiktok": {
-    "caption": "Why February has 29 days sometimes 📅 #science #learnontiktok #funfacts · Music: Kevin MacLeod (CC BY 4.0)",
-    "title": "Why leap years? 📅",
+    "caption": "Why a photo can’t unlock Face ID 🤳 #techtok #iphone #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Can a photo fool Face ID? 🤳",
     "ownBrand": false
    }
   }
@@ -1604,7 +1571,7 @@
  },
  {
   "id": "s42",
-  "file": "SlimBit-Short42-Why-Sea-Salty",
+  "file": "SlimBit-Short42-WiFi-Slow-Evening",
   "date": "2027-01-15",
   "voice": "am_puck",
   "speed": 1.0,
@@ -1612,8 +1579,7 @@
   "seed": 42,
   "cover": {
    "t": 1.6,
-   "title": "Why is the sea <span class=\"g\">salty?</span>",
-   "sub": "",
+   "title": "Why your Wi-Fi is <span class=\"r\">slow</span> at night",
    "crop": [
     40,
     300,
@@ -1624,64 +1590,86 @@
   "scenes": [
    {
     "type": "title",
-    "text": "Why is the sea salty?",
-    "emoji": "🌊",
-    "sub": "rivers are not",
-    "say": "Rivers are not salty, so why is the sea?"
+    "text": "Slow Wi-Fi in the evening?",
+    "emoji": "🐌",
+    "say": "Why is your Wi-Fi slower in the evening?"
+   },
+   {
+    "type": "list",
+    "head": "8 pm everywhere",
+    "items": [
+     [
+      "📺",
+      "Streaming"
+     ],
+     [
+      "🎮",
+      "Gaming"
+     ],
+     [
+      "📱",
+      "Scrolling"
+     ]
+    ],
+    "say": "In the evening, everyone is home, streaming, gaming and scrolling at the same time."
    },
    {
     "type": "title",
-    "text": "Rain wears away rocks",
-    "emoji": "🌧️",
-    "sub": "and picks up minerals",
-    "say": "Rain slowly wears away rocks, and picks up tiny amounts of minerals and salt."
+    "text": "Neighbors on the same channel",
+    "emoji": "🏢",
+    "say": "Your neighbors' Wi-Fi networks use the same radio channels, and they get in each other's way."
    },
    {
-    "type": "title",
-    "text": "Rivers carry them to the sea",
-    "emoji": "🏞️",
-    "sub": "for millions of years",
-    "say": "Rivers carry that salt into the sea, for millions of years."
+    "type": "number",
+    "head": "Non-overlapping channels on 2.4 GHz",
+    "value": 3,
+    "size": 260,
+    "say": "On two point four gigahertz, there are only three channels that do not overlap. In an apartment building, that gets crowded fast."
    },
    {
-    "type": "vs",
-    "head": "The sun",
-    "left": {
-     "big": "💨",
-     "t": "water<br>evaporates"
-    },
-    "right": {
-     "big": "🧂",
-     "t": "salt<br>stays"
-    },
-    "say": "The sun evaporates the water, but the salt stays behind. So the sea keeps getting salty."
+    "type": "list",
+    "head": "Fix it",
+    "items": [
+     [
+      "📶",
+      "Use 5 GHz",
+      "near router"
+     ],
+     [
+      "🔌",
+      "Cable",
+      "for gaming"
+     ]
+    ],
+    "say": "Use five gigahertz if you are close to the router, and a cable for gaming."
    },
    {
     "type": "follow",
-    "topic": "more things explained",
-    "say": "Follow for more things, explained simply."
+    "topic": "more tech tips",
+    "say": "Follow for more tech tips."
    }
   ],
   "upload": {
    "youtube": {
-    "title": "Why is the sea salty? 🌊 #shorts",
-    "description": "Rain slowly wears away rocks and picks up tiny amounts of minerals and salt. Rivers carry it to the sea for millions of years. The sun evaporates the water, but the salt stays behind.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Life of Riley” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "title": "Why your Wi-Fi is slow in the evening 🐌 #shorts",
+    "description": "In the evening everyone streams and games at the same time, and neighbors’ networks share the same radio channels – 2.4 GHz has only three channels that don’t overlap. Use 5 GHz near the router and a cable for gaming.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts\n\nMusic: “Life of Riley” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
     "tags": [
-     "why is the sea salty",
-     "ocean",
-     "science explained",
-     "geography",
-     "nature",
-     "fun facts",
+     "slow wifi",
+     "wifi channels",
+     "2.4 ghz",
+     "5 ghz",
+     "router tips",
+     "internet speed",
+     "tech tips",
      "explained",
      "shorts"
     ],
-    "pinned": "Did you know this? 🌊",
-    "category": "EDUCATION"
+    "pinned": "Is your Wi-Fi slow in the evening too? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
    },
    "tiktok": {
-    "caption": "Why is the sea salty? 🌊 #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
-    "title": "Why the sea is salty 🌊",
+    "caption": "Why your Wi-Fi is slow in the evening 🐌 #techtok #wifi #techtips · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Slow Wi-Fi at night 🐌",
     "ownBrand": false
    }
   }
@@ -2061,7 +2049,7 @@
  },
  {
   "id": "s47",
-  "file": "SlimBit-Short47-Lightning-Thunder",
+  "file": "SlimBit-Short47-What-A-VPN-Does",
   "date": "2027-01-20",
   "voice": "am_puck",
   "speed": 1.0,
@@ -2069,8 +2057,7 @@
   "seed": 47,
   "cover": {
    "t": 1.6,
-   "title": "How far away is the <span class=\"g\">storm?</span>",
-   "sub": "",
+   "title": "What a <span class=\"g\">VPN</span> really does",
    "crop": [
     40,
     300,
@@ -2081,73 +2068,69 @@
   "scenes": [
    {
     "type": "title",
-    "text": "Lightning first, thunder later. Why?",
-    "emoji": "⚡",
-    "size": 100,
-    "say": "You see the lightning first, and hear the thunder later. Why?"
+    "text": "What does a VPN do?",
+    "emoji": "🔐",
+    "say": "Everyone talks about VPNs. But what does a VPN actually do?"
    },
    {
-    "type": "number",
-    "head": "Light: km per second",
-    "value": 300000,
-    "sub": "almost instant",
-    "size": 150,
-    "say": "Light is incredibly fast. It reaches you almost instantly."
+    "type": "title",
+    "text": "An encrypted tunnel",
+    "emoji": "🚇",
+    "say": "It builds an encrypted tunnel from your device to a VPN server."
    },
    {
-    "type": "number",
-    "head": "Sound needs",
-    "value": 3,
-    "suffix": " s",
-    "sub": "for one kilometer",
-    "say": "Sound is much slower. It needs about three seconds for one kilometer."
+    "type": "vs",
+    "head": "Who sees what",
+    "left": {
+     "big": "☕",
+     "t": "café Wi-Fi<br>only scrambled data"
+    },
+    "right": {
+     "big": "🌐",
+     "t": "websites<br>see the server, not you"
+    },
+    "say": "The Wi-Fi in the café, or your internet provider, only sees scrambled data going to that server."
    },
    {
-    "type": "list",
-    "head": "Count it",
-    "items": [
-     [
-      "⚡",
-      "Flash"
-     ],
-     [
-      "⏱️",
-      "9 seconds"
-     ],
-     [
-      "➗",
-      "÷ 3 = 3 km"
-     ]
-    ],
-    "say": "So count the seconds between flash and thunder, and divide by three. That is the distance in kilometers."
+    "type": "title",
+    "text": "Your address stays hidden",
+    "emoji": "🕶️",
+    "say": "Websites see the address of the VPN server, not yours."
+   },
+   {
+    "type": "title",
+    "text": "Not invisible: logins still count",
+    "emoji": "⚠️",
+    "size": 96,
+    "say": "But it does not make you invisible. If you log in, the website still knows it is you."
    },
    {
     "type": "follow",
-    "topic": "more things explained",
-    "say": "Follow for more things, explained simply."
+    "topic": "more tech explained",
+    "say": "Follow for more tech, explained simply."
    }
   ],
   "upload": {
    "youtube": {
-    "title": "How far away is the storm? ⚡ #shorts",
-    "description": "Light reaches you almost instantly, sound needs about 3 seconds per kilometer. Count the seconds between flash and thunder and divide by 3 – that is the distance in kilometers.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Pixel Peeker Polka - faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "title": "What does a VPN actually do? 🔐 #shorts",
+    "description": "A VPN builds an encrypted tunnel to a VPN server. Public Wi-Fi and your provider only see scrambled data, websites see the server’s address instead of yours. It does not make you invisible – if you log in, the site still knows it’s you.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #explained #techfacts\n\nMusic: “Pixel Peeker Polka - faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
     "tags": [
-     "lightning",
-     "thunder",
-     "storm distance",
-     "speed of sound",
-     "science explained",
-     "physics",
-     "fun facts",
+     "vpn",
+     "what is a vpn",
+     "privacy",
+     "encryption",
+     "public wifi",
+     "cyber security",
+     "tech explained",
      "explained",
      "shorts"
     ],
-    "pinned": "Do you count the seconds too? ⚡",
-    "category": "EDUCATION"
+    "pinned": "Do you use a VPN? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
    },
    "tiktok": {
-    "caption": "How far away is the storm? ⚡ #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
-    "title": "How far is the storm? ⚡",
+    "caption": "What a VPN really does 🔐 #techtok #privacy #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "What a VPN does 🔐",
     "ownBrand": false
    }
   }
