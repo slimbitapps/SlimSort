@@ -12,9 +12,16 @@ curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fil
 # Bilder der Apps: Repos SlimManager, SlimKit, SlimClick neben fotosortierter klonen, dann
 python3 scripts/video/auto/assets.py WORK ..
 ```
-Stimme: **Kokoro** (Apache-2.0), Sprecher **`am_puck`** (Stimme 2, vom Nutzer gewählt), Tempo 1.0. Läuft offline.
+Stimme: **Kokoro** (Apache-2.0), Sprecher **`am_puck`** (Stimme 2, vom Nutzer gewählt), Tempo 1.0. Aktuelle Liste: `scripts/video/auto/month4.py`. Läuft offline.
 
-## Stil „doodle“ (Standard seit Video-Monat 2)
+## Musik: echte Songs (Kevin MacLeod, CC BY 4.0)
+Seit Video-Monat 2 laufen echte, eingängige Songs unter den Videos (vom Nutzer gewählt). Chart-Songs gehen nicht (Urheberrecht → Videos gesperrt).
+Songs liegen in `WORK/music/<Titel>.mp3` (Download: `https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3`,
+Host `incompetech.com` ist in der Umgebung freigegeben). `"music": "<Titel>"` im Video → `finish.sh` nimmt den Song,
+überspringt ein ruhiges Intro (`musicstart.py`), blendet aus, Lautstärke 0,16 mit Ducking unter der Stimme.
+**Pflicht:** Namensnennung – `month4.py` hängt sie automatisch an YouTube-Beschreibung und TikTok-Text an.
+
+## Stil „doodle“ (ausprobiert, vom Nutzer abgelehnt – „vorher war's besser“; Standard bleibt das dunkle Design) (Standard seit Video-Monat 2)
 Der Nutzer fand den dunklen Stil mit Emojis und Glas-Karten „zu sehr nach KI“. Darum: **handgezeichnet** –
 Papier, Striche zeichnen sich selbst (rough.js, MIT), leichtes Zittern wie im Trickfilm (3 Varianten je Form, 7,5×/s),
 Handschrift (Kalam, Permanent Marker – OFL), die Kamera fährt von Tafel zu Tafel. Dateien: `scripts/video/doodle/`.

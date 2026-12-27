@@ -59,7 +59,10 @@ for v in json.load(open(LIST, encoding='utf-8')):
     json.dump([{'name': v['file'], 'image': still, 'crop': cv.get('crop', [40, 300, 1000, 1000]), 'title': cv['title'], 'sub': cv.get('sub', '')}], open(cj, 'w'), ensure_ascii=False)
     run('node', os.path.join(VID, 'shorts', 'covers.cjs'), cj, OUT)
     final = os.path.join(OUT, v['file'] + '.mp4')
-    run('bash', os.path.join(VID, 'finish.sh'), master, os.path.join(OUT, v['file'] + '-YouTube.jpg'), final, -14, v.get('music', 'pop'), v.get('seed', 1))
+    # Musik: echter Song aus WORK/music/<name>.mp3 (z. B. Kevin MacLeod), sonst eigener Stil aus music.py
+    mus = v.get('music', 'pop')
+    song = os.path.join(WORK, 'music', mus + '.mp3')
+    run('bash', os.path.join(VID, 'finish.sh'), master, os.path.join(OUT, v['file'] + '-YouTube.jpg'), final, -14, song if os.path.exists(song) else mus, v.get('seed', 1))
     # TikTok/YouTube-Cover für den Ablage-Zweig gleich mitkopieren
     json.dump(v['upload'], open(os.path.join(OUT, v['file'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('fertig →', OUT)

@@ -1,0 +1,220 @@
+"""Video-Monat 2 (endgültig): altes Design (dunkel, Animationen aus auto.js), Inhalte = Erklärvideos + Werbung aus month3.py,
+Stimme Puck, echte Musik von Kevin MacLeod (CC BY 4.0, Namensnennung steht automatisch in den Beschreibungen).
+Nur YouTube + TikTok.   python3 scripts/video/auto/month4.py  → month4.json
+Musik: WORK/music/<Titel>.mp3 von https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3
+"""
+import json, os
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = {v['id']: v for v in json.load(open(os.path.join(HERE, 'month3.json'), encoding='utf-8'))}
+# eingängige, schnelle Songs im Wechsel
+SONGS = ['Hyperfun', 'Funkorama', 'Life of Riley', 'Monkeys Spinning Monkeys', 'Carefree', 'Sneaky Snitch', 'Itty Bitty 8 Bit',
+         'Pixel Peeker Polka - faster', 'Electrodoodle', 'Cipher', 'Run Amok', 'Fluffing a Duck', 'Scheming Weasel faster', 'Spazzmatica Polka', 'Cut and Run']
+
+
+def credit(song):
+    return f'Music: “{song}” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/'
+
+
+def Ti(text, emoji=None, sub=None, size=None, hint=None):
+    d = {'type': 'title', 'text': text}
+    if emoji: d['emoji'] = emoji
+    if sub: d['sub'] = sub
+    if size: d['size'] = size
+    if hint: d['hint'] = hint
+    return d
+
+
+def Li(head, items, **k): return {'type': 'list', 'head': head, 'items': items, **k}
+def St(head, steps): return {'type': 'steps', 'head': head, 'steps': steps}
+def Nu(head, value, **k): return {'type': 'number', 'head': head, 'value': value, **k}
+def Vs(head, left, right, **k): return {'type': 'vs', 'head': head, 'left': left, 'right': right, **k}
+def Ba(head, bars, **k): return {'type': 'bars', 'head': head, 'bars': bars, **k}
+def Ke(head, keys=None, combos=None, **k): return {'type': 'keys', 'head': head, **({'keys': keys} if keys else {'combos': combos}), **k}
+def Im(head, src, **k): return {'type': 'image', 'head': head, 'src': src, **k}
+def Ph(head, imgs, marks, remove=False): return {'type': 'photos', 'head': head, 'imgs': imgs, 'marks': marks, 'remove': remove}
+def Cta(p, app): return {'type': 'cta', 'product': p, 'app': app}
+def Fo(topic='more things explained'): return {'type': 'follow', 'topic': topic}
+
+
+CLEAN = {'src': 'ss-clean-dialog', 'frame': 'shot', 'w': 900, 'h': 936, 'top': 380}
+
+S = {
+    's25': [Ti('Your camera roll is full of junk', '🧹', 'blurry · duplicates · screenshots'),
+            Ph('Blurry, dark, <span class="grad">copies</span>', ['beach-1', 'blur-city-1', 'forest-2', 'screenshot-1', 'mountains-1', 'dark-lake-1', 'sunset-2', 'blur-flowers-2', 'sunset-2'],
+               {1: 'Blurry', 3: 'Screenshot', 5: 'Too dark', 7: 'Blurry', 8: 'Copy'}, True),
+            Im('New in SlimSort <span class="grad">2.1</span>', **CLEAN),
+            Li('You stay in <span class="grad">control</span>', [['👀', 'Look first'], ['⚖️', 'Compare similar ones'], ['↩️', 'Undo anything']]),
+            Cta('SlimSort', 'ss-clean')],
+    's26': [Ti('Why is the sky blue?', '🌤️', 'and not white?'),
+            Li('Sunlight = <span class="grad">all colors</span>', [['🔴', 'Red'], ['🟢', 'Green'], ['🔵', 'Blue'], ['⚪', 'Together: white']]),
+            Vs('Air scatters…', {'big': '🔴', 't': 'red light<br>goes straight'}, {'big': '🔵', 't': 'blue light<br>bounces everywhere'}),
+            Ti('Blue comes from every direction', '👀'),
+            Vs('At sunset', {'big': '☀️', 't': 'noon:<br>short way<br>through air'}, {'big': '🌅', 't': 'sunset:<br>long way –<br>blue is gone'}),
+            Fo()],
+    's27': [Ti('How does GPS find you?', '🛰️', 'even without internet'),
+            Nu('GPS satellites', 30, prefix='~', sub='circling the Earth'),
+            Ti('Each one sends the exact time', '⏱️'),
+            Li('Your phone measures', [['🛰️', 'Signal 1', '20,200 km'], ['🛰️', 'Signal 2', '21,000 km'], ['🛰️', 'Signal 3', '22,400 km']]),
+            Nu('Satellites needed', 4, sub='→ your position, often within meters'),
+            Fo()],
+    's28': [Ti('Why don’t gloves work on phones?', '🧤'),
+            Ti('A grid of invisible wires', '🔲', 'under the glass'),
+            Vs('Your finger', {'big': '🧤', 't': 'glove<br>does not conduct'}, {'big': '👆', 't': 'finger<br>conducts electricity'}),
+            Ti('It knows the exact spot', '📍', 'x 412 · y 690'),
+            Vs('Gloves', {'big': '❌', 't': 'normal glove'}, {'big': '✅', 't': 'touchscreen glove<br>conductive threads'}),
+            Fo()],
+    's29': [Ti('Why does ice float?', '🧊', 'almost nothing else does'),
+            Ti('Frozen water has more empty space', '❄️'),
+            Nu('More room as ice', 9, prefix='+', suffix=' %'),
+            Vs('Same weight', {'big': '💧', 't': 'water<br>heavier per cup'}, {'big': '🧊', 't': 'ice<br>lighter → floats'}),
+            Ti('Lakes freeze from the top', '🐟', 'fish survive below'),
+            Fo()],
+    's30': [Ti('What is your PC really doing?', '📊'),
+            Im('Everything in <span class="grad">one view</span>', 'sm-hero-app'),
+            Im('Live on your <span class="grad">phone</span>', 'sm-boost-phone', frame='phone'),
+            Im('One-click <span class="grad">Game Boost</span>', 'sm-boost-app'),
+            Cta('SlimManager', 'sm-hero-app')],
+    's31': [Ti('How does a microwave heat food?', '🍲'),
+            Ti('Microwaves = radio waves with more energy', '📡', size=96),
+            Ti('Water molecules wiggle', '💧', 'billions of times a second'),
+            Vs('Motion → heat', {'big': '💧', 't': 'wiggling<br>molecules'}, {'big': '🔥', 't': 'warm<br>food'}),
+            Ti('That is why the plate turns', '🔄', 'even heating'),
+            Fo()],
+    's32': [Ti('How does noise cancelling work?', '🎧'),
+            Ti('Sound = waves of air pressure', '〰️'),
+            Ti('A tiny mic listens', '🎙️', 'to the noise around you'),
+            Vs('Opposite wave', {'big': '📈', 't': 'noise<br>goes up'}, {'big': '📉', 't': 'headphones<br>go down'}),
+            Ti('They cancel out', '🤫', 'almost silence'),
+            Fo()],
+    's33': [Ti('Why QR codes still work when damaged', '📱', size=96),
+            Vs('Every square', {'big': '⬛', 't': '= 1'}, {'big': '⬜', 't': '= 0'}),
+            Ti('3 big squares = which way is up', '🧭'),
+            Nu('Up to this much can be missing', 30, suffix=' %', sub='and it still reads'),
+            Fo()],
+    's34': [Ti('Why does your battery get worse?', '🔋'),
+            Ti('Every charge wears it a little', '🔁'),
+            Li('Worst case', [['🎮', 'Gaming'], ['🔌', 'while charging'], ['☀️', 'in the sun']]),
+            Ba('Comfort zone', [['0–20 %', 20, 'linear-gradient(90deg,#ff6b6b,#ff9b6b)', ' % stress'], ['20–80 %', 60, 'linear-gradient(90deg,#2fbf71,#3ee089)', ' % ok'], ['80–100 %', 20, 'linear-gradient(90deg,#ff6b6b,#ff9b6b)', ' % stress']], max=60),
+            Li('Battery tips', [['❄️', 'Keep it cool'], ['🚫', 'Avoid 0 %'], ['🔌', 'Not always 100 %']]),
+            Fo('more tech tips')],
+    's35': [Ti('New year, same folders?', '📁'),
+            Im('Copy the <span class="grad">structure</span>', 'sk-structure-app'),
+            Vs('It even updates the year', {'big': '2026', 't': 'Photos 2026', 'size': 110}, {'big': '2027', 't': 'Photos 2027', 'size': 110}),
+            Cta('SlimKit', 'sk-structure-app')],
+    's36': [Ti('Where does the internet travel?', '🌍'),
+            Vs('Not space', {'big': '🛰️', 't': 'satellites<br>a tiny part'}, {'big': '🌊', 't': 'sea-floor cables<br>almost all'}),
+            Ti('Data = flashes of light', '💡', 'in thin glass fibers'),
+            Nu('Some cables are longer than', 20000, suffix=' km', size=170),
+            Fo()],
+    's37': [Ti('How does your phone know your finger?', '👆', size=100),
+            Ti('Ridges and valleys', '🌀', 'unique to you'),
+            Li('Sensors read it with', [['💡', 'Light'], ['⚡', 'Tiny charges'], ['🔊', 'Ultrasound']]),
+            Vs('Compare', {'big': '👆', 't': 'your finger<br>→ numbers'}, {'big': '✅', 't': 'saved pattern<br>match!'}),
+            Ti('It stays on your phone', '🔒'),
+            Fo()],
+    's38': [Ti('Why does February have 29 days?', '🗓️'),
+            Nu('Days for one trip around the Sun', 365.25, decimals=2, size=200),
+            Li('Every 4 years', [['¼', '+ ¼ + ¼ + ¼'], ['=', '1 extra day'], ['📅', 'February 29']]),
+            Vs('Tiny exception', {'big': '1900', 't': 'no leap day', 'size': 110}, {'big': '2000', 't': 'leap day', 'size': 110}),
+            Fo()],
+    's39': [Ti('What is a CPU core?', '🧠'),
+            Ti('One core = one fast worker', '👷'),
+            Li('More cores', [['👷', 'Worker 1', 'game'], ['👷', 'Worker 2', 'Discord'], ['👷', 'Worker 3', 'music'], ['👷', 'Worker 4', 'browser']]),
+            Ti('Games: speed per core matters', '🎮'),
+            Fo('more tech explained')],
+    's40': [Ti('Thousands of photos. No folders.', '😩'),
+            Ke('One key per folder', combos=[['1'], ['2'], ['3']], result='Family · Holiday · Nature'),
+            Im('Press – the <span class="grad">next one</span> appears', 'ss-sort'),
+            Im('Burst shots: <span class="grad">compare</span>', 'ss-compare'),
+            Cta('SlimSort', 'ss-sort')],
+    's41': [Ti('How does sunlight become electricity?', '☀️', size=96),
+            Ti('Sunlight = tiny packets: photons', '✨'),
+            Ti('They knock electrons loose', '⚛️', 'in the silicon'),
+            Ti('Flowing electrons = electricity', '⚡'),
+            Fo()],
+    's42': [Ti('Why is the sea salty?', '🌊', 'rivers are not'),
+            Ti('Rain wears away rocks', '🌧️', 'and picks up minerals'),
+            Ti('Rivers carry them to the sea', '🏞️', 'for millions of years'),
+            Vs('The sun', {'big': '💨', 't': 'water<br>evaporates'}, {'big': '🧂', 't': 'salt<br>stays'}),
+            Fo()],
+    's43': [Vs('Which is safer?', {'big': 'Tr0b!', 't': 'short + weird', 'size': 90}, {'big': 'purple-tiger-river', 't': 'long + simple', 'size': 50}),
+            Nu('Guesses per second', 1000000000, sub='a fast computer can try billions', size=105),
+            Nu('8 lowercase letters', 209000000000, sub='≈ 209 billion options – cracked fast', size=88),
+            Nu('12 lowercase letters', 95, suffix=' quadrillion', size=130, sub='length beats symbols'),
+            Li('Password tips', [['📏', 'Long passphrases'], ['🔁', 'Different everywhere'], ['🗝️', 'Password manager']]),
+            Fo('more tech tips')],
+    's44': [Ti('Presenting tomorrow?', '🎤'),
+            Im('Scan – your phone is the <span class="grad">remote</span>', 'sc-20-phone-remote', frame='phone'),
+            Im('Laser & <span class="grad">spotlight</span>', 'sc-22-phone-laser', frame='phone'),
+            Im('A timer only <span class="grad">you</span> see', 'sc-24-phone-timer', frame='phone'),
+            Cta('SlimClick', 'sc-10-home-qr')],
+    's45': [Ti('Why does your phone get hot – and slow?', '🔥', size=96),
+            Ti('Work = heat', '🧠', 'billions of calculations'),
+            Li('It adds up', [['🎮', 'Games'], ['📹', 'Video calls'], ['🔌', 'Charging'], ['☀️', 'Sun']]),
+            Ti('It slows down to protect itself', '🐢'),
+            Vs('Do this', {'big': '❌', 't': 'charging under<br>a pillow'}, {'big': '✅', 't': 'thick case off<br>while gaming'}),
+            Fo('more tech tips')],
+    's46': [Ti('How do earbuds talk to your phone?', '🎧', size=100),
+            Ti('Short-range radio: 2.4 GHz', '📶', 'like many Wi-Fi networks'),
+            Nu('Channel jumps per second', 1600, sub='between 79 channels (classic Bluetooth)', size=200),
+            Ti('Same jumping pattern = always connected', '🤝', size=96),
+            Fo()],
+    's47': [Ti('Lightning first, thunder later. Why?', '⚡', size=100),
+            Nu('Light: km per second', 300000, sub='almost instant', size=150),
+            Nu('Sound needs', 3, suffix=' s', sub='for one kilometer'),
+            Li('Count it', [['⚡', 'Flash'], ['⏱️', '9 seconds'], ['➗', '÷ 3 = 3 km']]),
+            Fo()],
+    's48': [Ti('Before you game, your PC is busy', '😤'),
+            Ti('Game Boost freezes the clutter', '❄️'),
+            Li('Pick a <span class="grad">level</span>', [['🟢', 'Standard', 'safe'], ['🟠', 'Strong', 'more'], ['🔴', 'Extreme', 'only your game']]),
+            Li('Keeps running', [['💬', 'Discord', '✓'], ['🎵', 'Music', '✓'], ['↺', 'After the game', 'all normal']]),
+            Cta('SlimManager', 'sm-boost-app')],
+    's49': [Ti('How does a 3D printer work?', '🖨️'),
+            Nu('It melts plastic at', 200, prefix='~', suffix=' °C'),
+            Ti('The nozzle draws one layer', '✏️', 'like a hot glue pen'),
+            Nu('Each layer', 0.2, decimals=1, suffix=' mm'),
+            Nu('Layers after a few hours', 500, sub='= one solid object'),
+            Fo()],
+    's50': [Ti('Is a deleted file really gone?', '🗑️'),
+            Ti('The space is just marked free', '🏷️'),
+            Ti('The data stays until overwritten', '🔍', 'recovery tools can find it'),
+            Ti('SSDs: TRIM wipes it soon', '💾'),
+            Ti('Selling a drive? Full wipe first', '🧽'),
+            Fo('more tech tips')],
+    's51': [Ti('File too big to send?', '📸', '8 MB – max 2 MB'),
+            Im('Say what it is <span class="grad">for</span>', 'sk-images-app'),
+            Vs('Smaller', {'big': '8 MB', 't': 'original stays', 'size': 110}, {'big': '320 KB', 't': 'ready to send', 'size': 110}),
+            Cta('SlimKit', 'sk-images-app')],
+    's52': [Ti('Why does cold kill your battery?', '❄️'),
+            Ti('Cold slows the chemistry down', '🧪'),
+            Ti('Not enough power → shuts down', '📴'),
+            Ti('Warm again? The charge comes back', '☀️', size=96),
+            Ti('Inside pocket in winter', '🧥'),
+            Fo()],
+    's53': [Ti('Your screen has only 3 colors', '🖥️'),
+            Li('Every pixel', [['🔴', 'Red light'], ['🟢', 'Green light'], ['🔵', 'Blue light']]),
+            Vs('Mixing', {'big': '🔴+🟢', 't': '= yellow', 'size': 100}, {'big': '🔴🟢🔵', 't': '= white', 'size': 90}),
+            Nu('256 × 256 × 256', 16777216, sub='colors', size=150),
+            Fo()],
+    's54': [Ti('4 free apps for your PC', '🎁', 'no ads · no account'),
+            Im('Slim<span class="grad">Sort</span> – photos', **CLEAN),
+            Im('Slim<span class="grad">Manager</span> – gaming', 'sm-hero-app'),
+            Im('Slim<span class="grad">Kit</span> – folders', 'sk-structure-app'),
+            Im('Slim<span class="grad">Click</span> – presenting', 'sc-20-phone-remote', frame='phone')],
+}
+
+V = []
+for n, (vid, scenes) in enumerate(S.items()):
+    src = SRC[vid]
+    assert len(scenes) == len(src['scenes']), (vid, len(scenes), len(src['scenes']))
+    song = SONGS[n % len(SONGS)]
+    up = json.loads(json.dumps(src['upload']))
+    up['youtube']['description'] += '\n\n' + credit(song)
+    up['tiktok']['caption'] += f' · Music: Kevin MacLeod (CC BY 4.0)'
+    cov = dict(src['cover'])
+    cov['crop'] = [40, 300, 1000, 1000]
+    V.append({'id': vid, 'file': src['file'], 'date': src['date'], 'voice': 'am_puck', 'speed': 1.0, 'music': song, 'seed': src['seed'],
+              'cover': cov, 'scenes': [{**sc, 'say': s0['say']} for sc, s0 in zip(scenes, src['scenes'])], 'upload': up})
+json.dump(V, open(os.path.join(HERE, 'month4.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(V), 'Videos · altes Design · Musik:', ', '.join(sorted(set(v['music'] for v in V))))

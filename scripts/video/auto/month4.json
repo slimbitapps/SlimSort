@@ -1,0 +1,2774 @@
+[
+ {
+  "id": "s25",
+  "file": "SlimBit-Short25-SlimSort-Cleanup",
+  "date": "2026-12-29",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Hyperfun",
+  "seed": 25,
+  "cover": {
+   "t": 1.6,
+   "title": "Delete the <span class=\"g\">bad photos</span> first",
+   "sub": "SlimSort 2.1",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Your camera roll is full of junk",
+    "emoji": "🧹",
+    "sub": "blurry · duplicates · screenshots",
+    "say": "Your photo library is full of photos you will never keep."
+   },
+   {
+    "type": "photos",
+    "head": "Blurry, dark, <span class=\"grad\">copies</span>",
+    "imgs": [
+     "beach-1",
+     "blur-city-1",
+     "forest-2",
+     "screenshot-1",
+     "mountains-1",
+     "dark-lake-1",
+     "sunset-2",
+     "blur-flowers-2",
+     "sunset-2"
+    ],
+    "marks": {
+     "1": "Blurry",
+     "3": "Screenshot",
+     "5": "Too dark",
+     "7": "Blurry",
+     "8": "Copy"
+    },
+    "remove": true,
+    "say": "Blurry ones, photos taken in your pocket, screenshots, and five copies of the same moment."
+   },
+   {
+    "type": "image",
+    "head": "New in SlimSort <span class=\"grad\">2.1</span>",
+    "src": "ss-clean-dialog",
+    "frame": "shot",
+    "w": 900,
+    "h": 936,
+    "top": 380,
+    "say": "SlimSort two point one finds them for you, in one place."
+   },
+   {
+    "type": "list",
+    "head": "You stay in <span class=\"grad\">control</span>",
+    "items": [
+     [
+      "👀",
+      "Look first"
+     ],
+     [
+      "⚖️",
+      "Compare similar ones"
+     ],
+     [
+      "↩️",
+      "Undo anything"
+     ]
+    ],
+    "say": "Nothing is deleted automatically. You look first, compare the similar ones, and you can undo everything."
+   },
+   {
+    "type": "cta",
+    "product": "SlimSort",
+    "app": "ss-clean",
+    "say": "SlimSort is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Clean up your photos in one click 🧹 SlimSort 2.1 #shorts",
+    "description": "SlimSort 2.1 finds blurry, too dark and too bright photos, duplicates, nearly identical shots and screenshots. Look first, compare, then move them to the delete folder – everything can be undone. Runs 100% on your computer.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#photography #declutter #organization\n\nMusic: “Hyperfun” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimSort",
+     "photo cleaner",
+     "delete blurry photos",
+     "duplicate photos",
+     "screenshots",
+     "photo organizer",
+     "declutter",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many screenshots are on your phone right now? 👀",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Clean up your camera roll 🧹 SlimSort 2.1 – free (link in bio) #photography #declutter #techtok · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Clean up your photos 🧹",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s26",
+  "file": "SlimBit-Short26-Why-Sky-Blue",
+  "date": "2026-12-30",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Funkorama",
+  "seed": 26,
+  "cover": {
+   "t": 1.6,
+   "title": "Why is the sky <span class=\"g\">blue?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why is the sky blue?",
+    "emoji": "🌤️",
+    "sub": "and not white?",
+    "say": "Why is the sky blue, and not white, like sunlight?"
+   },
+   {
+    "type": "list",
+    "head": "Sunlight = <span class=\"grad\">all colors</span>",
+    "items": [
+     [
+      "🔴",
+      "Red"
+     ],
+     [
+      "🟢",
+      "Green"
+     ],
+     [
+      "🔵",
+      "Blue"
+     ],
+     [
+      "⚪",
+      "Together: white"
+     ]
+    ],
+    "say": "Sunlight looks white, but it is a mix of all colors."
+   },
+   {
+    "type": "vs",
+    "head": "Air scatters…",
+    "left": {
+     "big": "🔴",
+     "t": "red light<br>goes straight"
+    },
+    "right": {
+     "big": "🔵",
+     "t": "blue light<br>bounces everywhere"
+    },
+    "say": "When it hits the air, the tiny air molecules scatter blue light much more than red light."
+   },
+   {
+    "type": "title",
+    "text": "Blue comes from every direction",
+    "emoji": "👀",
+    "say": "So blue light comes at you from every direction of the sky. That is why it looks blue."
+   },
+   {
+    "type": "vs",
+    "head": "At sunset",
+    "left": {
+     "big": "☀️",
+     "t": "noon:<br>short way<br>through air"
+    },
+    "right": {
+     "big": "🌅",
+     "t": "sunset:<br>long way –<br>blue is gone"
+    },
+    "say": "At sunset, the light travels through much more air. The blue is scattered away, and red and orange are left."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why is the sky blue? 🌤️ Explained in 30 seconds #shorts",
+    "description": "Sunlight contains all colors. Air molecules scatter blue light much more than red, so blue reaches you from every direction. At sunset the light travels through more air – the blue is scattered away and red/orange is left.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Funkorama” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "why is the sky blue",
+     "rayleigh scattering",
+     "science explained",
+     "sunset",
+     "physics",
+     "light",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know why sunsets are red? 🌅",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why is the sky blue? 🌤️ #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why is the sky blue? 🌤️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s27",
+  "file": "SlimBit-Short27-How-GPS-Works",
+  "date": "2026-12-31",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Life of Riley",
+  "seed": 27,
+  "cover": {
+   "t": 1.6,
+   "title": "How does <span class=\"g\">GPS</span> find you?",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does GPS find you?",
+    "emoji": "🛰️",
+    "sub": "even without internet",
+    "say": "Your phone knows where you are, even without internet. How?"
+   },
+   {
+    "type": "number",
+    "head": "GPS satellites",
+    "value": 30,
+    "prefix": "~",
+    "sub": "circling the Earth",
+    "say": "High above us, about thirty GPS satellites circle the Earth."
+   },
+   {
+    "type": "title",
+    "text": "Each one sends the exact time",
+    "emoji": "⏱️",
+    "say": "Each one constantly sends out a signal with the exact time it was sent."
+   },
+   {
+    "type": "list",
+    "head": "Your phone measures",
+    "items": [
+     [
+      "🛰️",
+      "Signal 1",
+      "20,200 km"
+     ],
+     [
+      "🛰️",
+      "Signal 2",
+      "21,000 km"
+     ],
+     [
+      "🛰️",
+      "Signal 3",
+      "22,400 km"
+     ]
+    ],
+    "say": "Your phone measures how long each signal took, and from that, how far away each satellite is."
+   },
+   {
+    "type": "number",
+    "head": "Satellites needed",
+    "value": 4,
+    "sub": "→ your position, often within meters",
+    "say": "With four satellites, it can work out exactly where you are, often within a few meters."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does GPS know where you are? 🛰️ #shorts",
+    "description": "About 30 GPS satellites send signals with the exact time. Your phone measures how long each signal took, works out the distances and – with four satellites – your position, often within a few meters. No internet needed.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Life of Riley” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "how gps works",
+     "gps",
+     "satellites",
+     "science explained",
+     "technology",
+     "navigation",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know GPS works without internet? 🛰️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How does GPS know where you are? 🛰️ #science #techtok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How GPS finds you 🛰️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s28",
+  "file": "SlimBit-Short28-How-Touchscreens-Work",
+  "date": "2027-01-01",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Monkeys Spinning Monkeys",
+  "seed": 28,
+  "cover": {
+   "t": 1.6,
+   "title": "Why gloves <span class=\"r\">don’t work</span> on phones",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why don’t gloves work on phones?",
+    "emoji": "🧤",
+    "say": "Why does your phone react to your finger, but not to a glove?"
+   },
+   {
+    "type": "title",
+    "text": "A grid of invisible wires",
+    "emoji": "🔲",
+    "sub": "under the glass",
+    "say": "Under the glass is a grid of tiny invisible wires."
+   },
+   {
+    "type": "vs",
+    "head": "Your finger",
+    "left": {
+     "big": "🧤",
+     "t": "glove<br>does not conduct"
+    },
+    "right": {
+     "big": "👆",
+     "t": "finger<br>conducts electricity"
+    },
+    "say": "They hold a small electric field. Your finger conducts electricity, so it changes the field right where you touch."
+   },
+   {
+    "type": "title",
+    "text": "It knows the exact spot",
+    "emoji": "📍",
+    "sub": "x 412 · y 690",
+    "say": "The phone measures that change and knows the exact spot."
+   },
+   {
+    "type": "vs",
+    "head": "Gloves",
+    "left": {
+     "big": "❌",
+     "t": "normal glove"
+    },
+    "right": {
+     "big": "✅",
+     "t": "touchscreen glove<br>conductive threads"
+    },
+    "say": "A normal glove does not conduct, so nothing changes. Touchscreen gloves have conductive threads in the fingertips."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why touchscreens don’t work with gloves 🧤 #shorts",
+    "description": "A capacitive touchscreen has a grid of tiny electrodes with an electric field. Your finger conducts and changes the field at that spot. Normal gloves don’t conduct – touchscreen gloves have conductive threads.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Monkeys Spinning Monkeys” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "how touchscreens work",
+     "capacitive touchscreen",
+     "gloves",
+     "smartphone",
+     "technology explained",
+     "science",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you have touchscreen gloves? 🧤",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why touchscreens don’t work with gloves 🧤 #techtok #explained #science · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Touchscreen vs glove 🧤",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s29",
+  "file": "SlimBit-Short29-Why-Ice-Floats",
+  "date": "2027-01-02",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Carefree",
+  "seed": 29,
+  "cover": {
+   "t": 1.6,
+   "title": "Why does <span class=\"g\">ice float?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why does ice float?",
+    "emoji": "🧊",
+    "sub": "almost nothing else does",
+    "say": "Almost everything gets heavier when it freezes, but ice floats. Why?"
+   },
+   {
+    "type": "title",
+    "text": "Frozen water has more empty space",
+    "emoji": "❄️",
+    "say": "When water freezes, its molecules lock into a pattern with lots of empty space."
+   },
+   {
+    "type": "number",
+    "head": "More room as ice",
+    "value": 9,
+    "prefix": "+",
+    "suffix": " %",
+    "say": "So the same water takes up about nine percent more room as ice."
+   },
+   {
+    "type": "vs",
+    "head": "Same weight",
+    "left": {
+     "big": "💧",
+     "t": "water<br>heavier per cup"
+    },
+    "right": {
+     "big": "🧊",
+     "t": "ice<br>lighter → floats"
+    },
+    "say": "More room, same weight, means ice is lighter than the water around it, so it floats."
+   },
+   {
+    "type": "title",
+    "text": "Lakes freeze from the top",
+    "emoji": "🐟",
+    "sub": "fish survive below",
+    "say": "That is why lakes freeze from the top, and fish survive the winter underneath."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why does ice float? 🧊 #shorts",
+    "description": "When water freezes, the molecules lock into a pattern with more empty space – ice takes up about 9% more room. Same weight, more volume: ice is lighter than water and floats. Lakes freeze from the top, so fish survive below.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "why does ice float",
+     "ice",
+     "water",
+     "science explained",
+     "physics",
+     "chemistry",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🧊",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why does ice float? 🧊 #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why ice floats 🧊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s30",
+  "file": "SlimBit-Short30-SlimManager-Phone",
+  "date": "2027-01-03",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Sneaky Snitch",
+  "seed": 30,
+  "cover": {
+   "t": 1.6,
+   "title": "Your PC stats <span class=\"g\">on your phone</span>",
+   "sub": "SlimManager",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "What is your PC really doing?",
+    "emoji": "📊",
+    "say": "While you game, you never see what your PC is actually doing."
+   },
+   {
+    "type": "image",
+    "head": "Everything in <span class=\"grad\">one view</span>",
+    "src": "sm-hero-app",
+    "say": "SlimManager shows CPU, GPU, RAM and temperatures in one clean dashboard."
+   },
+   {
+    "type": "image",
+    "head": "Live on your <span class=\"grad\">phone</span>",
+    "src": "sm-boost-phone",
+    "frame": "phone",
+    "say": "And you can see it live on your phone, next to your keyboard."
+   },
+   {
+    "type": "image",
+    "head": "One-click <span class=\"grad\">Game Boost</span>",
+    "src": "sm-boost-app",
+    "say": "With one click, Game Boost freezes background clutter so your game gets the power."
+   },
+   {
+    "type": "cta",
+    "product": "SlimManager",
+    "app": "sm-hero-app",
+    "say": "SlimManager is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your PC stats live on your phone 📊 #shorts",
+    "description": "SlimManager: CPU, GPU, RAM and temperatures in one dashboard – live on your phone while you game. One-click Game Boost.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimManager/\n\n#pcgaming #gamingsetup #pcperformance\n\nMusic: “Sneaky Snitch” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimManager",
+     "pc monitor",
+     "cpu temperature",
+     "gaming setup",
+     "pc gaming",
+     "game boost",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What temperature does your CPU hit while gaming? 🌡️",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Your PC stats live on your phone 📊 SlimManager – free (link in bio) #pcgaming #gamingsetup #techtok · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "PC stats on your phone 📊",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s31",
+  "file": "SlimBit-Short31-How-Microwaves-Work",
+  "date": "2027-01-04",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Itty Bitty 8 Bit",
+  "seed": 31,
+  "cover": {
+   "t": 1.6,
+   "title": "How does a <span class=\"g\">microwave</span> heat food?",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does a microwave heat food?",
+    "emoji": "🍲",
+    "say": "A microwave heats your food in seconds, without any flame. How?"
+   },
+   {
+    "type": "title",
+    "text": "Microwaves = radio waves with more energy",
+    "emoji": "📡",
+    "size": 96,
+    "say": "Inside, it sends out microwaves. A kind of radio wave, just with more energy."
+   },
+   {
+    "type": "title",
+    "text": "Water molecules wiggle",
+    "emoji": "💧",
+    "sub": "billions of times a second",
+    "say": "Food contains water. The waves make the water molecules wiggle back and forth, billions of times a second."
+   },
+   {
+    "type": "vs",
+    "head": "Motion → heat",
+    "left": {
+     "big": "💧",
+     "t": "wiggling<br>molecules"
+    },
+    "right": {
+     "big": "🔥",
+     "t": "warm<br>food"
+    },
+    "say": "All that wiggling rubs and turns into heat. That is what warms your food."
+   },
+   {
+    "type": "title",
+    "text": "That is why the plate turns",
+    "emoji": "🔄",
+    "sub": "even heating",
+    "say": "That is also why the plate turns. The waves are uneven, and turning heats more evenly."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a microwave heat food? 🍲 #shorts",
+    "description": "A microwave oven sends out microwaves that make the water molecules in food wiggle back and forth extremely fast. That motion turns into heat. The plate turns because the waves are uneven.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Itty Bitty 8 Bit” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "how microwaves work",
+     "microwave oven",
+     "science explained",
+     "physics",
+     "kitchen science",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know why the plate turns? 🍲",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How does a microwave heat food? 🍲 #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How microwaves work 🍲",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s32",
+  "file": "SlimBit-Short32-Noise-Cancelling",
+  "date": "2027-01-05",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Pixel Peeker Polka - faster",
+  "seed": 32,
+  "cover": {
+   "t": 1.6,
+   "title": "How <span class=\"g\">noise cancelling</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does noise cancelling work?",
+    "emoji": "🎧",
+    "say": "How can headphones make noise disappear by playing more sound?"
+   },
+   {
+    "type": "title",
+    "text": "Sound = waves of air pressure",
+    "emoji": "〰️",
+    "say": "Sound is a wave of air pressure. Up, down, up, down."
+   },
+   {
+    "type": "title",
+    "text": "A tiny mic listens",
+    "emoji": "🎙️",
+    "sub": "to the noise around you",
+    "say": "A tiny microphone in the headphones listens to the noise around you."
+   },
+   {
+    "type": "vs",
+    "head": "Opposite wave",
+    "left": {
+     "big": "📈",
+     "t": "noise<br>goes up"
+    },
+    "right": {
+     "big": "📉",
+     "t": "headphones<br>go down"
+    },
+    "say": "Then it plays the exact opposite wave. Where the noise goes up, the new wave goes down."
+   },
+   {
+    "type": "title",
+    "text": "They cancel out",
+    "emoji": "🤫",
+    "sub": "almost silence",
+    "say": "The two waves cancel each other out, and what is left is almost silence."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How do noise cancelling headphones work? 🎧 #shorts",
+    "description": "A microphone listens to the noise around you, then the headphones play the exact opposite sound wave. The two waves cancel each other out – almost silence.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Pixel Peeker Polka - faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "noise cancelling",
+     "anc",
+     "headphones",
+     "how it works",
+     "sound waves",
+     "physics",
+     "technology explained",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you use noise cancelling? 🎧",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How noise cancelling works 🎧 #techtok #science #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How noise cancelling works 🎧",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s33",
+  "file": "SlimBit-Short33-How-QR-Codes-Work",
+  "date": "2027-01-06",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Electrodoodle",
+  "seed": 33,
+  "cover": {
+   "t": 1.6,
+   "title": "Why QR codes still work <span class=\"r\">damaged</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why QR codes still work when damaged",
+    "emoji": "📱",
+    "size": 96,
+    "say": "A QR code still works even when part of it is scratched off. How?"
+   },
+   {
+    "type": "vs",
+    "head": "Every square",
+    "left": {
+     "big": "⬛",
+     "t": "= 1"
+    },
+    "right": {
+     "big": "⬜",
+     "t": "= 0"
+    },
+    "say": "Every little black or white square is one bit. A one or a zero."
+   },
+   {
+    "type": "title",
+    "text": "3 big squares = which way is up",
+    "emoji": "🧭",
+    "say": "The three big squares in the corners tell your camera which way is up."
+   },
+   {
+    "type": "number",
+    "head": "Up to this much can be missing",
+    "value": 30,
+    "suffix": " %",
+    "sub": "and it still reads",
+    "say": "And the code stores extra backup data, so up to about thirty percent can be missing and it still reads."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How QR codes work – and why they survive damage 📱 #shorts",
+    "description": "Each small square is one bit. The three big corner squares tell the camera the orientation. QR codes store extra error-correction data, so up to about 30% can be damaged and the code still reads.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Electrodoodle” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "how qr codes work",
+     "qr code",
+     "error correction",
+     "technology explained",
+     "fun facts",
+     "tech facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know QR codes can be damaged and still work? 📱",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why QR codes still work when damaged 📱 #techtok #explained #techfacts · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "QR code secret 📱",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s34",
+  "file": "SlimBit-Short34-Why-Batteries-Age",
+  "date": "2027-01-07",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Cipher",
+  "seed": 34,
+  "cover": {
+   "t": 1.6,
+   "title": "Why your battery gets <span class=\"r\">worse</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why does your battery get worse?",
+    "emoji": "🔋",
+    "say": "A new phone lasts all day. Two years later, it is dead by lunch. Why?"
+   },
+   {
+    "type": "title",
+    "text": "Every charge wears it a little",
+    "emoji": "🔁",
+    "say": "Every time you charge and drain the battery, tiny parts inside wear out a little."
+   },
+   {
+    "type": "list",
+    "head": "Worst case",
+    "items": [
+     [
+      "🎮",
+      "Gaming"
+     ],
+     [
+      "🔌",
+      "while charging"
+     ],
+     [
+      "☀️",
+      "in the sun"
+     ]
+    ],
+    "say": "Heat makes it much worse. Gaming while charging in the sun is the worst case."
+   },
+   {
+    "type": "bars",
+    "head": "Comfort zone",
+    "bars": [
+     [
+      "0–20 %",
+      20,
+      "linear-gradient(90deg,#ff6b6b,#ff9b6b)",
+      " % stress"
+     ],
+     [
+      "20–80 %",
+      60,
+      "linear-gradient(90deg,#2fbf71,#3ee089)",
+      " % ok"
+     ],
+     [
+      "80–100 %",
+      20,
+      "linear-gradient(90deg,#ff6b6b,#ff9b6b)",
+      " % stress"
+     ]
+    ],
+    "max": 60,
+    "say": "Very full and very empty are also stressful. The middle is the comfort zone."
+   },
+   {
+    "type": "list",
+    "head": "Battery tips",
+    "items": [
+     [
+      "❄️",
+      "Keep it cool"
+     ],
+     [
+      "🚫",
+      "Avoid 0 %"
+     ],
+     [
+      "🔌",
+      "Not always 100 %"
+     ]
+    ],
+    "say": "So keep it cool, avoid zero percent, and do not leave it at one hundred all the time if you can."
+   },
+   {
+    "type": "follow",
+    "topic": "more tech tips",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why your phone battery gets worse 🔋 #shorts",
+    "description": "Lithium-ion batteries wear out a little with every charge cycle. Heat makes it much worse, and very full or very empty is stressful. Keep it cool, avoid 0%, and don’t keep it at 100% all the time if you can.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained\n\nMusic: “Cipher” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "battery health",
+     "phone battery",
+     "lithium ion",
+     "battery tips",
+     "smartphone tips",
+     "science explained",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What is your battery health? 🔋",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why your phone battery gets worse 🔋 #techtok #smartphone #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why batteries age 🔋",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s35",
+  "file": "SlimBit-Short35-SlimKit-New-Year",
+  "date": "2027-01-08",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Run Amok",
+  "seed": 35,
+  "cover": {
+   "t": 1.6,
+   "title": "2026 folders → <span class=\"g\">2027</span>",
+   "sub": "SlimKit",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "New year, same folders?",
+    "emoji": "📁",
+    "say": "New year, same folders? Do not build them all again by hand."
+   },
+   {
+    "type": "image",
+    "head": "Copy the <span class=\"grad\">structure</span>",
+    "src": "sk-structure-app",
+    "say": "SlimKit copies your whole folder structure. Only the folders, without any files."
+   },
+   {
+    "type": "vs",
+    "head": "It even updates the year",
+    "left": {
+     "big": "2026",
+     "t": "Photos 2026",
+     "size": 110
+    },
+    "right": {
+     "big": "2027",
+     "t": "Photos 2027",
+     "size": 110
+    },
+    "say": "And it even updates the year in the names. Photos twenty twenty six becomes photos twenty twenty seven."
+   },
+   {
+    "type": "cta",
+    "product": "SlimKit",
+    "app": "sk-structure-app",
+    "say": "SlimKit is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Copy your folder structure for the new year 📁 #shorts",
+    "description": "SlimKit copies a folder structure without the files – and updates the year in the name: “Photos 2026” becomes “Photos 2027”.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimKit/\n\n#productivity #organization #newyear\n\nMusic: “Run Amok” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimKit",
+     "folder structure",
+     "copy folders",
+     "new year",
+     "organization",
+     "productivity",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many folders do you have? 😅",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "New year, same folders 📁 SlimKit – free (link in bio) #productivity #organization #techtok · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Folders for 2027 📁",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s36",
+  "file": "SlimBit-Short36-Internet-Under-Ocean",
+  "date": "2027-01-09",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Fluffing a Duck",
+  "seed": 36,
+  "cover": {
+   "t": 1.6,
+   "title": "The internet is <span class=\"g\">under the ocean</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Where does the internet travel?",
+    "emoji": "🌍",
+    "say": "When you watch a video from another continent, where does the data travel?"
+   },
+   {
+    "type": "vs",
+    "head": "Not space",
+    "left": {
+     "big": "🛰️",
+     "t": "satellites<br>a tiny part"
+    },
+    "right": {
+     "big": "🌊",
+     "t": "sea-floor cables<br>almost all"
+    },
+    "say": "Not through space. Almost all of it goes through cables at the bottom of the ocean."
+   },
+   {
+    "type": "title",
+    "text": "Data = flashes of light",
+    "emoji": "💡",
+    "sub": "in thin glass fibers",
+    "say": "Inside are thin glass fibers. The data travels as flashes of light."
+   },
+   {
+    "type": "number",
+    "head": "Some cables are longer than",
+    "value": 20000,
+    "suffix": " km",
+    "size": 170,
+    "say": "Hundreds of these cables connect the continents, some longer than twenty thousand kilometers."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "The internet is under the ocean 🌊 #shorts",
+    "description": "Almost all intercontinental internet traffic travels through undersea fiber-optic cables, not satellites. The data moves as flashes of light through thin glass fibers. Hundreds of cables connect the continents.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Fluffing a Duck” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "undersea cables",
+     "internet",
+     "fiber optic",
+     "how the internet works",
+     "technology explained",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you think the internet came from satellites? 🛰️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "The internet is under the ocean 🌊 #techtok #explained #funfacts · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Internet under the ocean 🌊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s37",
+  "file": "SlimBit-Short37-Fingerprint-Sensor",
+  "date": "2027-01-10",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Scheming Weasel faster",
+  "seed": 37,
+  "cover": {
+   "t": 1.6,
+   "title": "How your phone knows <span class=\"g\">your finger</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does your phone know your finger?",
+    "emoji": "👆",
+    "size": 100,
+    "say": "How does your phone know it is your finger and not someone else's?"
+   },
+   {
+    "type": "title",
+    "text": "Ridges and valleys",
+    "emoji": "🌀",
+    "sub": "unique to you",
+    "say": "Your fingertip has ridges and valleys. The pattern is unique to you."
+   },
+   {
+    "type": "list",
+    "head": "Sensors read it with",
+    "items": [
+     [
+      "💡",
+      "Light"
+     ],
+     [
+      "⚡",
+      "Tiny charges"
+     ],
+     [
+      "🔊",
+      "Ultrasound"
+     ]
+    ],
+    "say": "The sensor reads that pattern, using light, or tiny electric charges, or sound."
+   },
+   {
+    "type": "vs",
+    "head": "Compare",
+    "left": {
+     "big": "👆",
+     "t": "your finger<br>→ numbers"
+    },
+    "right": {
+     "big": "✅",
+     "t": "saved pattern<br>match!"
+    },
+    "say": "It turns key points into a pattern of numbers, and compares them to what it saved when you set it up."
+   },
+   {
+    "type": "title",
+    "text": "It stays on your phone",
+    "emoji": "🔒",
+    "say": "And on most phones, this stays on the device. It is not uploaded as a photo of your finger."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a fingerprint sensor work? 👆 #shorts",
+    "description": "Your fingertip has a unique pattern of ridges and valleys. The sensor reads it with light, tiny electric charges or ultrasound, turns key points into numbers and compares them with what was saved – usually on the device itself.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Scheming Weasel faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "fingerprint sensor",
+     "how it works",
+     "biometrics",
+     "smartphone",
+     "technology explained",
+     "security",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Fingerprint or face unlock? 👆",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How a fingerprint sensor knows your finger 👆 #techtok #explained #tech · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Fingerprint unlock 👆",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s38",
+  "file": "SlimBit-Short38-Leap-Years",
+  "date": "2027-01-11",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Spazzmatica Polka",
+  "seed": 38,
+  "cover": {
+   "t": 1.6,
+   "title": "Why February has <span class=\"g\">29 days</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why does February have 29 days?",
+    "emoji": "🗓️",
+    "say": "Why does February sometimes have twenty nine days?"
+   },
+   {
+    "type": "number",
+    "head": "Days for one trip around the Sun",
+    "value": 365.25,
+    "decimals": 2,
+    "size": 200,
+    "say": "One trip around the Sun takes not three hundred sixty five days, but about three hundred sixty five and a quarter."
+   },
+   {
+    "type": "list",
+    "head": "Every 4 years",
+    "items": [
+     [
+      "¼",
+      "+ ¼ + ¼ + ¼"
+     ],
+     [
+      "=",
+      "1 extra day"
+     ],
+     [
+      "📅",
+      "February 29"
+     ]
+    ],
+    "say": "After four years, those quarters add up to one extra day. So we add February twenty ninth."
+   },
+   {
+    "type": "vs",
+    "head": "Tiny exception",
+    "left": {
+     "big": "1900",
+     "t": "no leap day",
+     "size": 110
+    },
+    "right": {
+     "big": "2000",
+     "t": "leap day",
+     "size": 110
+    },
+    "say": "But it is a tiny bit less than a quarter. So years like nineteen hundred skipped the leap day, but two thousand did not."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why does February have 29 days sometimes? 📅 #shorts",
+    "description": "A year (one orbit around the Sun) is about 365.25 days. Every four years the quarters add up to one extra day: February 29. Because it is slightly less than a quarter, century years skip the leap day unless they are divisible by 400 (1900 no, 2000 yes).\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Spazzmatica Polka” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "leap year",
+     "february 29",
+     "calendar",
+     "science explained",
+     "astronomy",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you know someone born on February 29? 📅",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why February has 29 days sometimes 📅 #science #learnontiktok #funfacts · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why leap years? 📅",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s39",
+  "file": "SlimBit-Short39-What-Is-A-CPU-Core",
+  "date": "2027-01-12",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Cut and Run",
+  "seed": 39,
+  "cover": {
+   "t": 1.6,
+   "title": "What is a <span class=\"g\">CPU core?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "What is a CPU core?",
+    "emoji": "🧠",
+    "say": "Your PC says eight cores. But what is a core?"
+   },
+   {
+    "type": "title",
+    "text": "One core = one fast worker",
+    "emoji": "👷",
+    "say": "Think of a core as one worker who can do one job at a time, very, very fast."
+   },
+   {
+    "type": "list",
+    "head": "More cores",
+    "items": [
+     [
+      "👷",
+      "Worker 1",
+      "game"
+     ],
+     [
+      "👷",
+      "Worker 2",
+      "Discord"
+     ],
+     [
+      "👷",
+      "Worker 3",
+      "music"
+     ],
+     [
+      "👷",
+      "Worker 4",
+      "browser"
+     ]
+    ],
+    "say": "More cores means more workers. They can handle lots of jobs at the same time."
+   },
+   {
+    "type": "title",
+    "text": "Games: speed per core matters",
+    "emoji": "🎮",
+    "say": "But many games mostly use a few workers. Then it matters more how fast each one is."
+   },
+   {
+    "type": "follow",
+    "topic": "more tech explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "What is a CPU core? 🧠 Explained simply #shorts",
+    "description": "A core is like one worker that does one job at a time, very fast. More cores = more jobs at the same time. Many games mostly use a few cores, so the speed of each core matters too.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #pcbuild #explained\n\nMusic: “Cut and Run” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "cpu core",
+     "what is a cpu",
+     "processor",
+     "pc explained",
+     "gaming pc",
+     "tech explained",
+     "computer basics",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many cores does your PC have? 👇",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "What is a CPU core? 🧠 #techtok #pcbuild #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "CPU core explained 🧠",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s40",
+  "file": "SlimBit-Short40-SlimSort-Keys",
+  "date": "2027-01-13",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Hyperfun",
+  "seed": 40,
+  "cover": {
+   "t": 1.6,
+   "title": "1,000 photos in <span class=\"g\">10 minutes</span>",
+   "sub": "SlimSort",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Thousands of photos. No folders.",
+    "emoji": "😩",
+    "say": "Thousands of photos, and not a single folder."
+   },
+   {
+    "type": "keys",
+    "head": "One key per folder",
+    "combos": [
+     [
+      "1"
+     ],
+     [
+      "2"
+     ],
+     [
+      "3"
+     ]
+    ],
+    "result": "Family · Holiday · Nature",
+    "say": "In SlimSort, every folder gets a key. One for family, two for holiday, three for nature."
+   },
+   {
+    "type": "image",
+    "head": "Press – the <span class=\"grad\">next one</span> appears",
+    "src": "ss-sort",
+    "say": "Press a key, the photo moves, and the next one appears. About a thousand photos in ten minutes."
+   },
+   {
+    "type": "image",
+    "head": "Burst shots: <span class=\"grad\">compare</span>",
+    "src": "ss-compare",
+    "say": "Burst shots are compared side by side, and it suggests the sharpest one."
+   },
+   {
+    "type": "cta",
+    "product": "SlimSort",
+    "app": "ss-sort",
+    "say": "SlimSort is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Sort 1,000 photos in 10 minutes 📸 #shorts",
+    "description": "SlimSort: every folder gets a key. Press it, the photo moves, the next one appears – about 1,000 photos in 10 minutes. Burst shots are compared side by side.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#photography #organization #productivity\n\nMusic: “Hyperfun” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimSort",
+     "sort photos",
+     "photo organizer",
+     "organize photos",
+     "burst photos",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many unsorted photos do you have? 😅",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Sort 1,000 photos in 10 minutes 📸 SlimSort – free (link in bio) #photography #organization #techtok · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "1,000 photos, 10 min 📸",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s41",
+  "file": "SlimBit-Short41-How-Solar-Panels-Work",
+  "date": "2027-01-14",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Funkorama",
+  "seed": 41,
+  "cover": {
+   "t": 1.6,
+   "title": "How sunlight becomes <span class=\"g\">electricity</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does sunlight become electricity?",
+    "emoji": "☀️",
+    "size": 96,
+    "say": "How does a solar panel turn sunlight into electricity, with no moving parts?"
+   },
+   {
+    "type": "title",
+    "text": "Sunlight = tiny packets: photons",
+    "emoji": "✨",
+    "say": "Sunlight is made of tiny packets of energy, called photons."
+   },
+   {
+    "type": "title",
+    "text": "They knock electrons loose",
+    "emoji": "⚛️",
+    "sub": "in the silicon",
+    "say": "When they hit the silicon in the panel, they knock tiny electrons loose."
+   },
+   {
+    "type": "title",
+    "text": "Flowing electrons = electricity",
+    "emoji": "⚡",
+    "say": "The panel is built so those electrons can only flow one way. Flowing electrons are electricity."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How do solar panels make electricity? ☀️ #shorts",
+    "description": "Sunlight is made of photons. When they hit the silicon in a solar cell, they knock electrons loose. The cell is built so the electrons can only flow one way – and flowing electrons are electric current.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Funkorama” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "solar panel",
+     "how solar works",
+     "photovoltaic",
+     "renewable energy",
+     "science explained",
+     "physics",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Would you put solar panels on your roof? ☀️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How sunlight becomes electricity ☀️ #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How solar panels work ☀️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s42",
+  "file": "SlimBit-Short42-Why-Sea-Salty",
+  "date": "2027-01-15",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Life of Riley",
+  "seed": 42,
+  "cover": {
+   "t": 1.6,
+   "title": "Why is the sea <span class=\"g\">salty?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why is the sea salty?",
+    "emoji": "🌊",
+    "sub": "rivers are not",
+    "say": "Rivers are not salty, so why is the sea?"
+   },
+   {
+    "type": "title",
+    "text": "Rain wears away rocks",
+    "emoji": "🌧️",
+    "sub": "and picks up minerals",
+    "say": "Rain slowly wears away rocks, and picks up tiny amounts of minerals and salt."
+   },
+   {
+    "type": "title",
+    "text": "Rivers carry them to the sea",
+    "emoji": "🏞️",
+    "sub": "for millions of years",
+    "say": "Rivers carry that salt into the sea, for millions of years."
+   },
+   {
+    "type": "vs",
+    "head": "The sun",
+    "left": {
+     "big": "💨",
+     "t": "water<br>evaporates"
+    },
+    "right": {
+     "big": "🧂",
+     "t": "salt<br>stays"
+    },
+    "say": "The sun evaporates the water, but the salt stays behind. So the sea keeps getting salty."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why is the sea salty? 🌊 #shorts",
+    "description": "Rain slowly wears away rocks and picks up tiny amounts of minerals and salt. Rivers carry it to the sea for millions of years. The sun evaporates the water, but the salt stays behind.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Life of Riley” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "why is the sea salty",
+     "ocean",
+     "science explained",
+     "geography",
+     "nature",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🌊",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why is the sea salty? 🌊 #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why the sea is salty 🌊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s43",
+  "file": "SlimBit-Short43-Strong-Passwords",
+  "date": "2027-01-16",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Monkeys Spinning Monkeys",
+  "seed": 43,
+  "cover": {
+   "t": 1.6,
+   "title": "Why <span class=\"g\">longer</span> passwords win",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "vs",
+    "head": "Which is safer?",
+    "left": {
+     "big": "Tr0b!",
+     "t": "short + weird",
+     "size": 90
+    },
+    "right": {
+     "big": "purple-tiger-river",
+     "t": "long + simple",
+     "size": 50
+    },
+    "say": "Which password is harder to crack? A short weird one, or a long simple one?"
+   },
+   {
+    "type": "number",
+    "head": "Guesses per second",
+    "value": 1000000000,
+    "sub": "a fast computer can try billions",
+    "size": 105,
+    "say": "Computers can try billions of guesses per second."
+   },
+   {
+    "type": "number",
+    "head": "8 lowercase letters",
+    "value": 209000000000,
+    "sub": "≈ 209 billion options – cracked fast",
+    "size": 88,
+    "say": "Every extra character multiplies the possibilities. Eight lowercase letters give about two hundred billion options."
+   },
+   {
+    "type": "number",
+    "head": "12 lowercase letters",
+    "value": 95,
+    "suffix": " quadrillion",
+    "size": 130,
+    "sub": "length beats symbols",
+    "say": "Twelve letters already give about ninety five quadrillion. Length beats strange symbols."
+   },
+   {
+    "type": "list",
+    "head": "Password tips",
+    "items": [
+     [
+      "📏",
+      "Long passphrases"
+     ],
+     [
+      "🔁",
+      "Different everywhere"
+     ],
+     [
+      "🗝️",
+      "Password manager"
+     ]
+    ],
+    "say": "So use long passphrases, a different one everywhere, and a password manager to remember them."
+   },
+   {
+    "type": "follow",
+    "topic": "more tech tips",
+    "say": "Follow for more tech tips."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why longer passwords beat weird ones 🔐 #shorts",
+    "description": "Computers can try billions of guesses per second. Every extra character multiplies the options: 8 lowercase letters ≈ 209 billion, 12 lowercase letters ≈ 95 quadrillion. Use long passphrases, a different one everywhere, and a password manager.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#cybersecurity #tech #explained\n\nMusic: “Monkeys Spinning Monkeys” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "password security",
+     "strong password",
+     "passphrase",
+     "cyber security",
+     "online safety",
+     "tech tips",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How long is your password? 🔐 (don’t post it 😅)",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why longer passwords win 🔐 #cybersecurity #techtok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Long passwords win 🔐",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s44",
+  "file": "SlimBit-Short44-SlimClick-Presenter",
+  "date": "2027-01-17",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Carefree",
+  "seed": 44,
+  "cover": {
+   "t": 1.6,
+   "title": "Your phone is your <span class=\"g\">clicker</span>",
+   "sub": "SlimClick",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Presenting tomorrow?",
+    "emoji": "🎤",
+    "say": "Presenting tomorrow? Leave the laptop on the table."
+   },
+   {
+    "type": "image",
+    "head": "Scan – your phone is the <span class=\"grad\">remote</span>",
+    "src": "sc-20-phone-remote",
+    "frame": "phone",
+    "say": "With SlimClick, your phone becomes the remote. Just scan the QR code, no app needed."
+   },
+   {
+    "type": "image",
+    "head": "Laser & <span class=\"grad\">spotlight</span>",
+    "src": "sc-22-phone-laser",
+    "frame": "phone",
+    "say": "Next slide, back, a laser pointer, and a spotlight, right from your hand."
+   },
+   {
+    "type": "image",
+    "head": "A timer only <span class=\"grad\">you</span> see",
+    "src": "sc-24-phone-timer",
+    "frame": "phone",
+    "say": "And a timer that only you can see, so you never run out of time."
+   },
+   {
+    "type": "cta",
+    "product": "SlimClick",
+    "app": "sc-10-home-qr",
+    "say": "SlimClick is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your phone is your presentation clicker 📱 #shorts",
+    "description": "SlimClick turns your phone into a presentation remote: next/back, laser pointer, spotlight and a timer only you see. Scan the QR code – no app needed.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimClick/\n\n#presentation #school #studytips\n\nMusic: “Carefree” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimClick",
+     "presentation remote",
+     "phone as clicker",
+     "powerpoint",
+     "presentation tips",
+     "school",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "When is your next presentation? 😬",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Your phone is your clicker 📱 SlimClick – free (link in bio) #presentation #studytok #school · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Phone = clicker 📱",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s45",
+  "file": "SlimBit-Short45-Why-Phones-Get-Hot",
+  "date": "2027-01-18",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Sneaky Snitch",
+  "seed": 45,
+  "cover": {
+   "t": 1.6,
+   "title": "Why your phone gets <span class=\"r\">hot</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why does your phone get hot – and slow?",
+    "emoji": "🔥",
+    "size": 96,
+    "say": "Why does your phone get hot, and why does it suddenly get slow?"
+   },
+   {
+    "type": "title",
+    "text": "Work = heat",
+    "emoji": "🧠",
+    "sub": "billions of calculations",
+    "say": "The processor does billions of calculations every second, and that work makes heat."
+   },
+   {
+    "type": "list",
+    "head": "It adds up",
+    "items": [
+     [
+      "🎮",
+      "Games"
+     ],
+     [
+      "📹",
+      "Video calls"
+     ],
+     [
+      "🔌",
+      "Charging"
+     ],
+     [
+      "☀️",
+      "Sun"
+     ]
+    ],
+    "say": "Games, video calls, charging and sunshine all add up."
+   },
+   {
+    "type": "title",
+    "text": "It slows down to protect itself",
+    "emoji": "🐢",
+    "say": "To protect itself, the phone slows the processor down. That is why it lags when it is hot."
+   },
+   {
+    "type": "vs",
+    "head": "Do this",
+    "left": {
+     "big": "❌",
+     "t": "charging under<br>a pillow"
+    },
+    "right": {
+     "big": "✅",
+     "t": "thick case off<br>while gaming"
+    },
+    "say": "So take off a thick case while gaming, and do not charge it under your pillow or in the sun."
+   },
+   {
+    "type": "follow",
+    "topic": "more tech tips",
+    "say": "Follow for more tech tips."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why your phone gets hot – and slow 🔥 #shorts",
+    "description": "The processor turns work into heat. Games, video calls, charging and sun add up. To protect itself, the phone slows the processor down (thermal throttling). Take off thick cases while gaming and don’t charge under a pillow or in the sun.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained\n\nMusic: “Sneaky Snitch” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "phone overheating",
+     "thermal throttling",
+     "hot phone",
+     "smartphone tips",
+     "tech explained",
+     "battery",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Does your phone get hot while gaming? 🔥",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why your phone gets hot – and slow 🔥 #techtok #smartphone #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Why phones get hot 🔥",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s46",
+  "file": "SlimBit-Short46-How-Bluetooth-Works",
+  "date": "2027-01-19",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Itty Bitty 8 Bit",
+  "seed": 46,
+  "cover": {
+   "t": 1.6,
+   "title": "How <span class=\"g\">Bluetooth</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How do earbuds talk to your phone?",
+    "emoji": "🎧",
+    "size": 100,
+    "say": "Your earbuds talk to your phone with no cable. How?"
+   },
+   {
+    "type": "title",
+    "text": "Short-range radio: 2.4 GHz",
+    "emoji": "📶",
+    "sub": "like many Wi-Fi networks",
+    "say": "Bluetooth is a short range radio, using the same band as many Wi-Fi networks."
+   },
+   {
+    "type": "number",
+    "head": "Channel jumps per second",
+    "value": 1600,
+    "sub": "between 79 channels (classic Bluetooth)",
+    "size": 200,
+    "say": "To avoid getting in each other's way, classic Bluetooth jumps between seventy nine channels, sixteen hundred times a second."
+   },
+   {
+    "type": "title",
+    "text": "Same jumping pattern = always connected",
+    "emoji": "🤝",
+    "size": 96,
+    "say": "Both devices know the same jumping pattern, so they always meet on the right channel."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does Bluetooth work? 🎧 #shorts",
+    "description": "Bluetooth is short-range radio in the 2.4 GHz band, like many Wi-Fi networks. To avoid interference, classic Bluetooth hops between 79 channels 1,600 times per second – both devices follow the same pattern.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Itty Bitty 8 Bit” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "how bluetooth works",
+     "bluetooth",
+     "wireless",
+     "earbuds",
+     "technology explained",
+     "tech facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know it jumps 1,600 times a second? 🎧",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How Bluetooth works 🎧 #techtok #explained #techfacts · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How Bluetooth works 🎧",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s47",
+  "file": "SlimBit-Short47-Lightning-Thunder",
+  "date": "2027-01-20",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Pixel Peeker Polka - faster",
+  "seed": 47,
+  "cover": {
+   "t": 1.6,
+   "title": "How far away is the <span class=\"g\">storm?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Lightning first, thunder later. Why?",
+    "emoji": "⚡",
+    "size": 100,
+    "say": "You see the lightning first, and hear the thunder later. Why?"
+   },
+   {
+    "type": "number",
+    "head": "Light: km per second",
+    "value": 300000,
+    "sub": "almost instant",
+    "size": 150,
+    "say": "Light is incredibly fast. It reaches you almost instantly."
+   },
+   {
+    "type": "number",
+    "head": "Sound needs",
+    "value": 3,
+    "suffix": " s",
+    "sub": "for one kilometer",
+    "say": "Sound is much slower. It needs about three seconds for one kilometer."
+   },
+   {
+    "type": "list",
+    "head": "Count it",
+    "items": [
+     [
+      "⚡",
+      "Flash"
+     ],
+     [
+      "⏱️",
+      "9 seconds"
+     ],
+     [
+      "➗",
+      "÷ 3 = 3 km"
+     ]
+    ],
+    "say": "So count the seconds between flash and thunder, and divide by three. That is the distance in kilometers."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How far away is the storm? ⚡ #shorts",
+    "description": "Light reaches you almost instantly, sound needs about 3 seconds per kilometer. Count the seconds between flash and thunder and divide by 3 – that is the distance in kilometers.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Pixel Peeker Polka - faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "lightning",
+     "thunder",
+     "storm distance",
+     "speed of sound",
+     "science explained",
+     "physics",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you count the seconds too? ⚡",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How far away is the storm? ⚡ #science #learnontiktok #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How far is the storm? ⚡",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s48",
+  "file": "SlimBit-Short48-SlimManager-Boost",
+  "date": "2027-01-21",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Electrodoodle",
+  "seed": 48,
+  "cover": {
+   "t": 1.6,
+   "title": "Game Boost in <span class=\"g\">3 levels</span>",
+   "sub": "SlimManager",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Before you game, your PC is busy",
+    "emoji": "😤",
+    "say": "Before you even start your game, your PC is already busy."
+   },
+   {
+    "type": "title",
+    "text": "Game Boost freezes the clutter",
+    "emoji": "❄️",
+    "say": "SlimManager's Game Boost freezes that clutter, so your game gets the power."
+   },
+   {
+    "type": "list",
+    "head": "Pick a <span class=\"grad\">level</span>",
+    "items": [
+     [
+      "🟢",
+      "Standard",
+      "safe"
+     ],
+     [
+      "🟠",
+      "Strong",
+      "more"
+     ],
+     [
+      "🔴",
+      "Extreme",
+      "only your game"
+     ]
+    ],
+    "say": "Choose standard, strong, or extreme. Extreme freezes everything except your game."
+   },
+   {
+    "type": "list",
+    "head": "Keeps running",
+    "items": [
+     [
+      "💬",
+      "Discord",
+      "✓"
+     ],
+     [
+      "🎵",
+      "Music",
+      "✓"
+     ],
+     [
+      "↺",
+      "After the game",
+      "all normal"
+     ]
+    ],
+    "say": "Discord and music keep running. And after the game, everything goes back to normal."
+   },
+   {
+    "type": "cta",
+    "product": "SlimManager",
+    "app": "sm-boost-app",
+    "say": "SlimManager is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Game Boost in 3 levels ⚡ SlimManager #shorts",
+    "description": "SlimManager Game Boost freezes background clutter so your game gets the power. Standard, Strong or Extreme (everything except your game is frozen). Discord & music keep running; everything returns to normal afterwards.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimManager/\n\n#pcgaming #gamingsetup #pcperformance\n\nMusic: “Electrodoodle” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimManager",
+     "game boost",
+     "game booster",
+     "pc performance",
+     "gaming pc",
+     "fps boost",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Standard, Strong or Extreme? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Game Boost in 3 levels ⚡ SlimManager – free (link in bio) #pcgaming #gamingsetup #techtok · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Game Boost: 3 levels ⚡",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s49",
+  "file": "SlimBit-Short49-How-3D-Printing-Works",
+  "date": "2027-01-22",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Cipher",
+  "seed": 49,
+  "cover": {
+   "t": 1.6,
+   "title": "How a <span class=\"g\">3D printer</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "How does a 3D printer work?",
+    "emoji": "🖨️",
+    "say": "How does a 3D printer make a solid object out of nothing?"
+   },
+   {
+    "type": "number",
+    "head": "It melts plastic at",
+    "value": 200,
+    "prefix": "~",
+    "suffix": " °C",
+    "say": "It melts a thin plastic thread, at about two hundred degrees."
+   },
+   {
+    "type": "title",
+    "text": "The nozzle draws one layer",
+    "emoji": "✏️",
+    "sub": "like a hot glue pen",
+    "say": "A tiny nozzle draws the first layer, like a hot glue pen."
+   },
+   {
+    "type": "number",
+    "head": "Each layer",
+    "value": 0.2,
+    "decimals": 1,
+    "suffix": " mm",
+    "say": "Then it moves up a fraction of a millimeter and draws the next layer on top. Layer by layer."
+   },
+   {
+    "type": "number",
+    "head": "Layers after a few hours",
+    "value": 500,
+    "sub": "= one solid object",
+    "say": "After a few hours, hundreds of layers have become a solid object."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a 3D printer work? 🖨️ #shorts",
+    "description": "A 3D printer melts a thin plastic thread (about 200 °C) and a nozzle draws one layer at a time – each about 0.2 mm – stacking hundreds of layers into a solid object.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Cipher” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "3d printing",
+     "how 3d printers work",
+     "fdm",
+     "maker",
+     "technology explained",
+     "engineering",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What would you print? 🖨️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How a 3D printer works 🖨️ #techtok #3dprinting #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "How 3D printing works 🖨️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s50",
+  "file": "SlimBit-Short50-Deleted-Files",
+  "date": "2027-01-23",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Run Amok",
+  "seed": 50,
+  "cover": {
+   "t": 1.6,
+   "title": "Deleted files are <span class=\"r\">not gone</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Is a deleted file really gone?",
+    "emoji": "🗑️",
+    "say": "When you delete a file, is it really gone?"
+   },
+   {
+    "type": "title",
+    "text": "The space is just marked free",
+    "emoji": "🏷️",
+    "say": "Not right away. The computer just marks the space as free to use."
+   },
+   {
+    "type": "title",
+    "text": "The data stays until overwritten",
+    "emoji": "🔍",
+    "sub": "recovery tools can find it",
+    "say": "The data is still there until something new is written over it. That is why recovery tools can sometimes bring files back."
+   },
+   {
+    "type": "title",
+    "text": "SSDs: TRIM wipes it soon",
+    "emoji": "💾",
+    "say": "On SSDs, a command called TRIM usually wipes it soon, so recovery is much harder."
+   },
+   {
+    "type": "title",
+    "text": "Selling a drive? Full wipe first",
+    "emoji": "🧽",
+    "say": "So if you sell an old drive, do not just delete. Use a full wipe or reset first."
+   },
+   {
+    "type": "follow",
+    "topic": "more tech tips",
+    "say": "Follow for more tech tips."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Deleted files are not really gone 🗑️ #shorts",
+    "description": "Deleting usually just marks the space as free – the data stays until it is overwritten, so recovery tools can sometimes bring files back. On SSDs, TRIM usually wipes it soon. Before selling a drive, do a full wipe or reset.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #privacy #explained\n\nMusic: “Run Amok” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "deleted files",
+     "data recovery",
+     "trim",
+     "ssd",
+     "privacy",
+     "tech explained",
+     "pc tips",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🗑️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Deleted files are not really gone 🗑️ #techtok #privacy #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Deleted ≠ gone 🗑️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s51",
+  "file": "SlimBit-Short51-SlimKit-Smaller-Photos",
+  "date": "2027-01-24",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Fluffing a Duck",
+  "seed": 51,
+  "cover": {
+   "t": 1.6,
+   "title": "Photo too big to <span class=\"g\">send?</span>",
+   "sub": "SlimKit",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "File too big to send?",
+    "emoji": "📸",
+    "sub": "8 MB – max 2 MB",
+    "say": "The form says: maximum two megabytes. Your photo has eight."
+   },
+   {
+    "type": "image",
+    "head": "Say what it is <span class=\"grad\">for</span>",
+    "src": "sk-images-app",
+    "say": "SlimKit makes photos smaller. Just say what you need them for. Email, WhatsApp, or a form."
+   },
+   {
+    "type": "vs",
+    "head": "Smaller",
+    "left": {
+     "big": "8 MB",
+     "t": "original stays",
+     "size": 110
+    },
+    "right": {
+     "big": "320 KB",
+     "t": "ready to send",
+     "size": 110
+    },
+    "say": "Eight megabytes becomes a few hundred kilobytes, and your originals stay untouched."
+   },
+   {
+    "type": "cta",
+    "product": "SlimKit",
+    "app": "sk-images-app",
+    "say": "SlimKit is free for Windows and Mac. Link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Photo too big to send? Make it smaller 📸 #shorts",
+    "description": "SlimKit makes photos smaller for email, WhatsApp or forms – just say what you need them for. The originals stay untouched.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimKit/\n\n#productivity #photography #techtips\n\nMusic: “Fluffing a Duck” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "SlimKit",
+     "resize photos",
+     "compress images",
+     "make photos smaller",
+     "email attachment",
+     "productivity",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What do you usually send photos with? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Photo too big to send? 📸 SlimKit – free (link in bio) #productivity #techtok #photography · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Photo too big? 📸",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s52",
+  "file": "SlimBit-Short52-Cold-Battery",
+  "date": "2027-01-25",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Scheming Weasel faster",
+  "seed": 52,
+  "cover": {
+   "t": 1.6,
+   "title": "Why cold <span class=\"r\">kills</span> your battery",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Why does cold kill your battery?",
+    "emoji": "❄️",
+    "say": "In winter, your phone suddenly shows ten percent, and then turns off. Why?"
+   },
+   {
+    "type": "title",
+    "text": "Cold slows the chemistry down",
+    "emoji": "🧪",
+    "say": "A battery makes power through chemical reactions. In the cold, those reactions slow down."
+   },
+   {
+    "type": "title",
+    "text": "Not enough power → shuts down",
+    "emoji": "📴",
+    "say": "So the battery cannot deliver enough power at once, and the phone shuts down to be safe."
+   },
+   {
+    "type": "title",
+    "text": "Warm again? The charge comes back",
+    "emoji": "☀️",
+    "size": 96,
+    "say": "The good news: the energy is not lost. When it warms up, the charge comes back."
+   },
+   {
+    "type": "title",
+    "text": "Inside pocket in winter",
+    "emoji": "🧥",
+    "say": "So keep your phone in an inside pocket in winter, close to your body."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why cold kills your phone battery ❄️ #shorts",
+    "description": "Batteries make power through chemical reactions that slow down in the cold, so the battery can’t deliver enough power and the phone shuts down. The energy isn’t lost – it comes back when warm. Keep the phone in an inside pocket.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained\n\nMusic: “Scheming Weasel faster” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "phone battery cold",
+     "winter battery",
+     "battery",
+     "smartphone tips",
+     "science explained",
+     "chemistry",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Has your phone died in the cold before? ❄️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why cold kills your battery ❄️ #techtok #science #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Cold battery ❄️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s53",
+  "file": "SlimBit-Short53-Screen-Colors",
+  "date": "2027-01-26",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Spazzmatica Polka",
+  "seed": 53,
+  "cover": {
+   "t": 1.6,
+   "title": "Your screen has only <span class=\"g\">3 colors</span>",
+   "sub": "",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "Your screen has only 3 colors",
+    "emoji": "🖥️",
+    "say": "Your screen shows millions of colors, but it only has three."
+   },
+   {
+    "type": "list",
+    "head": "Every pixel",
+    "items": [
+     [
+      "🔴",
+      "Red light"
+     ],
+     [
+      "🟢",
+      "Green light"
+     ],
+     [
+      "🔵",
+      "Blue light"
+     ]
+    ],
+    "say": "Every pixel is made of a tiny red, green and blue light."
+   },
+   {
+    "type": "vs",
+    "head": "Mixing",
+    "left": {
+     "big": "🔴+🟢",
+     "t": "= yellow",
+     "size": 100
+    },
+    "right": {
+     "big": "🔴🟢🔵",
+     "t": "= white",
+     "size": 90
+    },
+    "say": "Mix red and green, and your eyes see yellow. All three at full power look white."
+   },
+   {
+    "type": "number",
+    "head": "256 × 256 × 256",
+    "value": 16777216,
+    "sub": "colors",
+    "size": 150,
+    "say": "Each light has two hundred fifty six brightness levels. That makes over sixteen million colors."
+   },
+   {
+    "type": "follow",
+    "topic": "more things explained",
+    "say": "Follow for more things, explained simply."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your screen only has 3 colors 🎨 #shorts",
+    "description": "Every pixel has a tiny red, green and blue light. Your eyes mix them: red + green looks yellow, all three look white. With 256 brightness levels each, that is 256³ = 16,777,216 colors.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok\n\nMusic: “Spazzmatica Polka” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "rgb",
+     "pixels",
+     "how screens work",
+     "colors",
+     "science explained",
+     "tech facts",
+     "display",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🎨",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Your screen only has 3 colors 🎨 #techtok #science #explained · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "Only 3 colors 🎨",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s54",
+  "file": "SlimBit-Short54-SlimBit-4-Apps",
+  "date": "2027-01-27",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "Cut and Run",
+  "seed": 54,
+  "cover": {
+   "t": 1.6,
+   "title": "4 free apps for <span class=\"g\">your PC</span>",
+   "sub": "SlimBit Apps",
+   "crop": [
+    40,
+    300,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "type": "title",
+    "text": "4 free apps for your PC",
+    "emoji": "🎁",
+    "sub": "no ads · no account",
+    "say": "Four free apps that make your computer better. No ads, no account."
+   },
+   {
+    "type": "image",
+    "head": "Slim<span class=\"grad\">Sort</span> – photos",
+    "src": "ss-clean-dialog",
+    "frame": "shot",
+    "w": 900,
+    "h": 936,
+    "top": 380,
+    "say": "SlimSort sorts your photos with one key, and cleans up the blurry ones."
+   },
+   {
+    "type": "image",
+    "head": "Slim<span class=\"grad\">Manager</span> – gaming",
+    "src": "sm-hero-app",
+    "say": "SlimManager shows your PC stats, even on your phone, and boosts your games."
+   },
+   {
+    "type": "image",
+    "head": "Slim<span class=\"grad\">Kit</span> – folders",
+    "src": "sk-structure-app",
+    "say": "SlimKit copies folder structures and makes photos smaller."
+   },
+   {
+    "type": "image",
+    "head": "Slim<span class=\"grad\">Click</span> – presenting",
+    "src": "sc-20-phone-remote",
+    "frame": "phone",
+    "say": "And SlimClick turns your phone into a presentation remote. All free, link in profile."
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "4 free apps for your PC 🎁 no ads, no account #shorts",
+    "description": "SlimSort (photos), SlimManager (PC stats & Game Boost), SlimKit (folders & smaller photos), SlimClick (phone as presentation remote). All free for Windows & Mac – no ads, no account.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#freesoftware #pctips #productivity\n\nMusic: “Cut and Run” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+     "free software",
+     "free apps",
+     "windows apps",
+     "mac apps",
+     "SlimSort",
+     "SlimManager",
+     "SlimKit",
+     "SlimClick",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Which one would you try first? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "4 free apps for your PC 🎁 no ads, no account (link in bio) #freesoftware #techtok #pctips · Music: Kevin MacLeod (CC BY 4.0)",
+    "title": "4 free PC apps 🎁",
+    "ownBrand": true
+   }
+  }
+ }
+]

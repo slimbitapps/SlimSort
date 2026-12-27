@@ -9,7 +9,14 @@ TMP="${OUT%.mp4}-cover.mov"
 bash "$(dirname "$0")/add-cover.sh" "$M" "$IMG" "$TMP" 0.5 >/dev/null
 if [ "$MUS" != "none" ]; then
   D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$TMP")
-  python3 "$(dirname "$0")/music.py" "$MUS" "$D" "${OUT%.mp4}-music.wav" --seed "$SEED" >/dev/null
+  if [ -f "$MUS" ]; then
+    # echter Song (z. B. Kevin MacLeod, CC BY): ab der Stelle, wo er losgeht, mit Ein-/Ausblenden
+    ST=${MUSIC_START:-$(python3 "$(dirname "$0")/musicstart.py" "$MUS")}
+    ffmpeg -v error -y -ss "$ST" -i "$MUS" -t "$D" -af "afade=t=in:d=0.3,afade=t=out:st=$(python3 -c "print(max(0,$D-1.8))"):d=1.8" -ar 48000 -ac 2 "${OUT%.mp4}-music.wav"
+    MUSIC_VOL=${MUSIC_VOL:-0.16}
+  else
+    python3 "$(dirname "$0")/music.py" "$MUS" "$D" "${OUT%.mp4}-music.wav" --seed "$SEED" >/dev/null
+  fi
   # Musik ca. 8 % Lautstärke (geprüft: Stimme bleibt verständlich), zusätzlich Ducking über die Stimme (+ Effekte); NODUCK=1 → ohne Ducking
   if [ -n "$NODUCK" ]; then
     F="[0:a]aformat=channel_layouts=stereo[v];[1:a]volume=${MUSIC_VOL:-0.08}[md];[v][md]amix=inputs=2:normalize=0:duration=first[a]"
