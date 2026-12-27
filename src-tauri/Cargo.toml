@@ -1,6 +1,6 @@
 [package]
 name = "slimsort"
-version = "2.1.0"
+version = "2.1.1"
 description = "SlimSort – Fotos per Tastendruck in Ordner sortieren"
 authors = ["SlimBit Apps"]
 edition = "2021"

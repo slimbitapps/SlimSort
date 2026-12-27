@@ -41,7 +41,7 @@ export interface CleanResult {
 export const BLUR_ABS = 10;
 /** Ab so vielen analysierten Fotos zählt zusätzlich der Vergleich mit dem typischen Foto der Sammlung. */
 const BLUR_MIN_SAMPLE = 12;
-export const DARK = 0.11;
+export const DARK = 0.06; // streng: Nachtfotos (Sternenhimmel, Feuerwerk) sollen nicht als „zu dunkel“ gelten
 export const BRIGHT = 0.92;
 /** Höchstabstand der Fingerabdrücke (von 64 Bit) für „sehr ähnlich“ – deutlich strenger als bei Serien. */
 export const SIMILAR_DIST = 5;

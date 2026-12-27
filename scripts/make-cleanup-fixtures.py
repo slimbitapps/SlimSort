@@ -42,3 +42,5 @@ for k in range(12):
     d.rectangle([60, 200 + k * 180, 1110, 330 + k * 180], fill=(255, 255, 255), outline=(220, 220, 225))
 shot.save(os.path.join(out, 'Screenshot_20240601-101010.png'))
 print('Testfotos:', out)
+# kaputte Datei: Aufräumen darf daran nicht hängen bleiben
+open(os.path.join(out, 'Kaputt.jpg'), 'wb').write(b'\xff\xd8\xff\xe0' + os.urandom(2000))

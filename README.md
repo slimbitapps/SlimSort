@@ -99,6 +99,11 @@ Zuletzt verwendete Sortierungen erscheinen auf der Startseite und starten per Kl
 
 ## Stand der Entwicklung
 
+**Version 2.1.1** – Fehlerbehebungen:
+- Aufräumen blieb hängen („99 von 100“), wenn die Analyse eines Fotos abstürzte – jetzt wird das Foto übersprungen.
+- „Viel zu dunkel“ markiert keine Nachtfotos (Sternenhimmel, Feuerwerk) mehr.
+- Die Auswahl-Anzeige oben heißt jetzt neutral „Auswahl“ (nicht nur bei KI-Ergebnissen).
+
 **Version 2.1** – Aufräumen und Diashow:
 - **Aufräumen** (Menü ⋯ → Aufräumen): findet **unscharfe**, **doppelte** und **fast gleiche** Fotos (auch Monate auseinander),
   **Bildschirmfotos**, **viel zu dunkle oder helle** Fotos und **große Videos**. Ansehen, vergleichen oder mit einem Klick in den

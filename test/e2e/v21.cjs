@@ -115,7 +115,7 @@ async function waitFor(fn, ms = 8000, label = '') {
 
   // ---------------------------------------------------------------- Diashow (1 s pro Foto)
   await win.click('[data-testid="ai-only"]');
-  await waitFor(async () => (await tiles()).length >= 18, 4000, 'alle Fotos wieder');
+  await waitFor(async () => (await tiles()).length >= 19, 4000, 'alle Fotos wieder');
   await win.click('[data-testid="tile"]');
   await win.keyboard.press('Tab');
   await win.waitForSelector('[data-testid="single-info"]');

@@ -19,6 +19,8 @@ type Job = { id: number; url: string; fallback?: string };
 const POOL = Math.max(1, Math.min(2, (navigator.hardwareConcurrency || 4) - 2));
 let workers: Worker[] = [];
 const busy = new Set<Worker>();
+/** welcher Auftrag gerade in welchem Thread läuft (um ihn bei einem Absturz abzuschließen) */
+const running = new Map<Worker, { id: number; gen: number }>();
 const queue = new Map<number, Job>();
 let priority: (id: number) => number = () => 0;
 let onResult: (id: number, r: AnalysisResult | null) => void = () => {};
@@ -31,11 +33,18 @@ function ensureWorkers() {
     w.onmessage = (e) => {
       const { id, ok, hash, sharp, expo, bright, gen } = e.data;
       busy.delete(w);
+      running.delete(w);
       if (gen === generation) onResult(id, ok ? { hash, sharp, expo, bright } : null);
       pump();
     };
-    w.onerror = () => {
+    // Absturz im Thread (z. B. kaputtes Bild): Auftrag als „fertig ohne Ergebnis“ melden,
+    // sonst bliebe das Foto für immer „in Arbeit“ (Aufräumen hinge bei 99 %).
+    w.onerror = (ev) => {
+      ev.preventDefault?.();
+      const job = running.get(w);
       busy.delete(w);
+      running.delete(w);
+      if (job && job.gen === generation) onResult(job.id, null);
       pump();
     };
     workers.push(w);
@@ -58,6 +67,7 @@ function pump() {
     if (!best) return;
     queue.delete(best.id);
     busy.add(w);
+    running.set(w, { id: best.id, gen: generation });
     w.postMessage({ id: best.id, url: best.url, fallback: best.fallback, gen: generation });
   }
 }
