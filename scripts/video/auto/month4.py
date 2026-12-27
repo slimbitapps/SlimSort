@@ -272,6 +272,15 @@ for vid, (slug, cover, pairs, upl) in NEW.items():
     SRC[vid] = {**SRC[vid], 'file': f'SlimBit-Short{vid[1:]}-{slug}', 'cover': cover, 'upload': upl, 'scenes': [{'say': a} for a, _ in pairs]}
     S[vid] = [b for _, b in pairs]
 
+# Termine: Metricool (kostenlos) veröffentlicht nur 20 Posts je Kalendermonat, jedes Netzwerk zählt einzeln.
+# Je Video 2 Posts (YouTube + TikTok) → höchstens 9 Videos = 18 Posts pro Monat (Puffer). Dezember: 12 schon verbraucht → 3 Videos.
+DATES = ['2026-12-29', '2026-12-30', '2026-12-31',
+         '2027-01-02', '2027-01-05', '2027-01-09', '2027-01-12', '2027-01-16', '2027-01-19', '2027-01-23', '2027-01-26', '2027-01-30',
+         '2027-02-02', '2027-02-05', '2027-02-08', '2027-02-11', '2027-02-14', '2027-02-17', '2027-02-20', '2027-02-23', '2027-02-26',
+         '2027-03-01', '2027-03-04', '2027-03-08', '2027-03-11', '2027-03-15', '2027-03-18', '2027-03-22', '2027-03-25', '2027-03-29']
+from collections import Counter
+assert max(Counter(d[:7] for d in DATES).values()) <= 9 and Counter(d[:7] for d in DATES)['2026-12'] == 3
+
 V = []
 for n, (vid, scenes) in enumerate(S.items()):
     src = SRC[vid]
@@ -282,7 +291,7 @@ for n, (vid, scenes) in enumerate(S.items()):
     up['tiktok']['caption'] += f' · Music: {NCS[song][0]} [NCS]'
     cov = dict(src['cover'])
     cov['crop'] = [40, 300, 1000, 1000]
-    V.append({'id': vid, 'file': src['file'], 'date': src['date'], 'voice': 'am_puck', 'speed': 1.0, 'music': 'ncs-' + song, 'seed': src['seed'],
+    V.append({'id': vid, 'file': src['file'], 'date': DATES[n], 'voice': 'am_puck', 'speed': 1.0, 'music': 'ncs-' + song, 'seed': src['seed'],
               'cover': cov, 'scenes': [{**sc, 'say': s0['say']} for sc, s0 in zip(scenes, src['scenes'])], 'upload': up})
 json.dump(V, open(os.path.join(HERE, 'month4.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(V), 'Videos · Musik:', ' | '.join(v['music'][4:] for v in V))

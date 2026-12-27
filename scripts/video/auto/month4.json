@@ -304,7 +304,7 @@
  {
   "id": "s28",
   "file": "SlimBit-Short28-How-Touchscreens-Work",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-blank",
@@ -400,7 +400,7 @@
  {
   "id": "s29",
   "file": "SlimBit-Short29-How-Wireless-Charging-Works",
-  "date": "2027-01-02",
+  "date": "2027-01-05",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-myheart",
@@ -494,7 +494,7 @@
  {
   "id": "s30",
   "file": "SlimBit-Short30-SlimManager-Phone",
-  "date": "2027-01-03",
+  "date": "2027-01-09",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-mortals",
@@ -571,7 +571,7 @@
  {
   "id": "s31",
   "file": "SlimBit-Short31-How-Microwaves-Work",
-  "date": "2027-01-04",
+  "date": "2027-01-12",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-hope",
@@ -661,7 +661,7 @@
  {
   "id": "s32",
   "file": "SlimBit-Short32-Noise-Cancelling",
-  "date": "2027-01-05",
+  "date": "2027-01-16",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-fearless",
@@ -751,7 +751,7 @@
  {
   "id": "s33",
   "file": "SlimBit-Short33-How-QR-Codes-Work",
-  "date": "2027-01-06",
+  "date": "2027-01-19",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-dreams",
@@ -835,7 +835,7 @@
  {
   "id": "s34",
   "file": "SlimBit-Short34-Why-Batteries-Age",
-  "date": "2027-01-07",
+  "date": "2027-01-23",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-superhero",
@@ -961,7 +961,7 @@
  {
   "id": "s35",
   "file": "SlimBit-Short35-SlimKit-New-Year",
-  "date": "2027-01-08",
+  "date": "2027-01-26",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-mortals",
@@ -1040,7 +1040,7 @@
  {
   "id": "s36",
   "file": "SlimBit-Short36-Internet-Under-Ocean",
-  "date": "2027-01-09",
+  "date": "2027-01-30",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-feelgood",
@@ -1124,7 +1124,7 @@
  {
   "id": "s37",
   "file": "SlimBit-Short37-Fingerprint-Sensor",
-  "date": "2027-01-10",
+  "date": "2027-02-02",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-fireflypt2",
@@ -1226,7 +1226,7 @@
  {
   "id": "s38",
   "file": "SlimBit-Short38-How-Face-ID-Works",
-  "date": "2027-01-11",
+  "date": "2027-02-05",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-invisible",
@@ -1314,7 +1314,7 @@
  {
   "id": "s39",
   "file": "SlimBit-Short39-What-Is-A-CPU-Core",
-  "date": "2027-01-12",
+  "date": "2027-02-08",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-shine",
@@ -1410,7 +1410,7 @@
  {
   "id": "s40",
   "file": "SlimBit-Short40-SlimSort-Keys",
-  "date": "2027-01-13",
+  "date": "2027-02-11",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-mortals",
@@ -1496,7 +1496,7 @@
  {
   "id": "s41",
   "file": "SlimBit-Short41-How-Solar-Panels-Work",
-  "date": "2027-01-14",
+  "date": "2027-02-14",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-royalty",
@@ -1572,7 +1572,7 @@
  {
   "id": "s42",
   "file": "SlimBit-Short42-WiFi-Slow-Evening",
-  "date": "2027-01-15",
+  "date": "2027-02-17",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-lost",
@@ -1677,7 +1677,7 @@
  {
   "id": "s43",
   "file": "SlimBit-Short43-Strong-Passwords",
-  "date": "2027-01-16",
+  "date": "2027-02-20",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-skyhigh",
@@ -1786,7 +1786,7 @@
  {
   "id": "s44",
   "file": "SlimBit-Short44-SlimClick-Presenter",
-  "date": "2027-01-17",
+  "date": "2027-02-23",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-invincible",
@@ -1865,7 +1865,7 @@
  {
   "id": "s45",
   "file": "SlimBit-Short45-Why-Phones-Get-Hot",
-  "date": "2027-01-18",
+  "date": "2027-02-26",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-mortals",
@@ -1971,7 +1971,7 @@
  {
   "id": "s46",
   "file": "SlimBit-Short46-How-Bluetooth-Works",
-  "date": "2027-01-19",
+  "date": "2027-03-01",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-blank",
@@ -2050,7 +2050,7 @@
  {
   "id": "s47",
   "file": "SlimBit-Short47-What-A-VPN-Does",
-  "date": "2027-01-20",
+  "date": "2027-03-04",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-myheart",
@@ -2138,7 +2138,7 @@
  {
   "id": "s48",
   "file": "SlimBit-Short48-SlimManager-Boost",
-  "date": "2027-01-21",
+  "date": "2027-03-08",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-hope",
@@ -2246,7 +2246,7 @@
  {
   "id": "s49",
   "file": "SlimBit-Short49-How-3D-Printing-Works",
-  "date": "2027-01-22",
+  "date": "2027-03-11",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-fearless",
@@ -2332,7 +2332,7 @@
  {
   "id": "s50",
   "file": "SlimBit-Short50-Deleted-Files",
-  "date": "2027-01-23",
+  "date": "2027-03-15",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-mortals",
@@ -2414,7 +2414,7 @@
  {
   "id": "s51",
   "file": "SlimBit-Short51-SlimKit-Smaller-Photos",
-  "date": "2027-01-24",
+  "date": "2027-03-18",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-dreams",
@@ -2494,7 +2494,7 @@
  {
   "id": "s52",
   "file": "SlimBit-Short52-Cold-Battery",
-  "date": "2027-01-25",
+  "date": "2027-03-22",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-superhero",
@@ -2575,7 +2575,7 @@
  {
   "id": "s53",
   "file": "SlimBit-Short53-Screen-Colors",
-  "date": "2027-01-26",
+  "date": "2027-03-25",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-feelgood",
@@ -2674,7 +2674,7 @@
  {
   "id": "s54",
   "file": "SlimBit-Short54-SlimBit-4-Apps",
-  "date": "2027-01-27",
+  "date": "2027-03-29",
   "voice": "am_puck",
   "speed": 1.0,
   "music": "ncs-fireflypt2",
