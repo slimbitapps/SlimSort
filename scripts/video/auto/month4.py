@@ -1,5 +1,5 @@
 """Video-Monat 2 (endgültig): altes Design (dunkel, Animationen aus auto.js), Inhalte = Erklärvideos + Werbung aus month3.py,
-Stimme Puck, echte Musik von Kevin MacLeod (CC BY 4.0, Namensnennung steht automatisch in den Beschreibungen).
+Stimme Puck, echte Musik von NCS (Namensnennung steht automatisch in den Beschreibungen).
 Nur YouTube + TikTok.   python3 scripts/video/auto/month4.py  → month4.json
 Musik: WORK/music/<Titel>.mp3 von https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3
 """
@@ -7,13 +7,23 @@ import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = {v['id']: v for v in json.load(open(os.path.join(HERE, 'month3.json'), encoding='utf-8'))}
-# eingängige, schnelle Songs im Wechsel
-SONGS = ['Hyperfun', 'Funkorama', 'Life of Riley', 'Monkeys Spinning Monkeys', 'Carefree', 'Sneaky Snitch', 'Itty Bitty 8 Bit',
-         'Pixel Peeker Polka - faster', 'Electrodoodle', 'Cipher', 'Run Amok', 'Fluffing a Duck', 'Scheming Weasel faster', 'Spazzmatica Polka', 'Cut and Run']
+# Musik: NCS (NoCopyrightSounds) – vom Nutzer ausgewählt, „Mortals“ gefiel am besten (läuft in jedem 5. Video).
+# Erlaubt auch in eigenen Werbe-Posts (keine bezahlte Werbung), Namensnennung Pflicht. Dateien: WORK/music/ncs-<key>.mp3 (audio.ncs.io)
+NCS = {'mortals': ('Warriyo - Mortals (feat. Laura Brehm)', 'Mortals'), 'skyhigh': ('Elektronomia - Sky High', 'SkyHigh'), 'invincible': ('DEAF KEV - Invincible', 'Invincible'),
+       'blank': ('Disfigure - Blank', 'Blank'), 'myheart': ('Different Heaven & EH!DE - My Heart', 'MyHeart'), 'hope': ('Speo, Morley - Hope', 'Hope'),
+       'fearless': ('Lost Sky - Fearless', 'Fearless'), 'dreams': ('Lost Sky - Dreams', 'Dreams'), 'superhero': ('Unknown Brain - Superhero (feat. Chris Linton)', 'Superhero'),
+       'feelgood': ('Syn Cole - Feel Good', 'FeelGood'), 'fireflypt2': ('Jim Yosef - Firefly pt. II (ft. STARLYTE)', 'Firefly'), 'invisible': ('Zeus X Crona, Julius Dreisig - Invisible', 'Invisible'),
+       'shine': ('Spektrem - Shine', 'Shine'), 'royalty': ('Egzod, Maestro Chives, Neoni - Royalty', 'Royalty'), 'lost': ('Lost Sky - Lost', 'Lost')}
+OTHERS = [k for k in NCS if k != 'mortals']
 
 
-def credit(song):
-    return f'Music: “{song}” by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0: http://creativecommons.org/licenses/by/4.0/'
+def song_for(n):
+    return 'mortals' if n % 5 == 0 else OTHERS[(n - n // 5 - 1) % len(OTHERS)]
+
+
+def credit(key):
+    title, slug = NCS[key]
+    return f'Song: {title} [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/{slug}'
 
 
 def Ti(text, emoji=None, sub=None, size=None, hint=None):
@@ -266,13 +276,13 @@ V = []
 for n, (vid, scenes) in enumerate(S.items()):
     src = SRC[vid]
     assert len(scenes) == len(src['scenes']), (vid, len(scenes), len(src['scenes']))
-    song = SONGS[n % len(SONGS)]
+    song = song_for(n)
     up = json.loads(json.dumps(src['upload']))
     up['youtube']['description'] += '\n\n' + credit(song)
-    up['tiktok']['caption'] += f' · Music: Kevin MacLeod (CC BY 4.0)'
+    up['tiktok']['caption'] += f' · Music: {NCS[song][0]} [NCS]'
     cov = dict(src['cover'])
     cov['crop'] = [40, 300, 1000, 1000]
-    V.append({'id': vid, 'file': src['file'], 'date': src['date'], 'voice': 'am_puck', 'speed': 1.0, 'music': song, 'seed': src['seed'],
+    V.append({'id': vid, 'file': src['file'], 'date': src['date'], 'voice': 'am_puck', 'speed': 1.0, 'music': 'ncs-' + song, 'seed': src['seed'],
               'cover': cov, 'scenes': [{**sc, 'say': s0['say']} for sc, s0 in zip(scenes, src['scenes'])], 'upload': up})
 json.dump(V, open(os.path.join(HERE, 'month4.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-print(len(V), 'Videos · altes Design · Musik:', ', '.join(sorted(set(v['music'] for v in V))))
+print(len(V), 'Videos · Musik:', ' | '.join(v['music'][4:] for v in V))

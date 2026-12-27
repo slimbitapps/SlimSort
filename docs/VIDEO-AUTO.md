@@ -14,7 +14,13 @@ python3 scripts/video/auto/assets.py WORK ..
 ```
 Stimme: **Kokoro** (Apache-2.0), Sprecher **`am_puck`** (Stimme 2, vom Nutzer gewählt), Tempo 1.0. Aktuelle Liste: `scripts/video/auto/month4.py`. Läuft offline.
 
-## Musik: echte Songs (Kevin MacLeod, CC BY 4.0)
+## Musik: NCS (aktuell)
+Kevin MacLeod klang dem Nutzer zu sehr nach „Gedudel“. Jetzt **NCS (NoCopyrightSounds)**: echte EDM-/Electro-Songs, Liebling „Warriyo – Mortals“
+(jedes 5. Video), dazu 14 weitere im Wechsel (`month4.py` → `NCS`). Dateien: `WORK/music/ncs-<key>.mp3` von `audio.ncs.io` (Link steht auf
+`https://ncs.io/<Name>`). Erlaubt auch in eigenen Werbe-Posts der Firma, **nicht** als bezahlte Anzeige. Namensnennung (Song, „Music provided by
+NoCopyrightSounds“, Link) hängt `month4.py` automatisch an. Nur Musik tauschen: `make.py … --reuse`.
+
+## Musik früher: Kevin MacLeod (CC BY 4.0)
 Seit Video-Monat 2 laufen echte, eingängige Songs unter den Videos (vom Nutzer gewählt). Chart-Songs gehen nicht (Urheberrecht → Videos gesperrt).
 Songs liegen in `WORK/music/<Titel>.mp3` (Download: `https://incompetech.com/music/royalty-free/mp3-royaltyfree/<Titel>.mp3`,
 Host `incompetech.com` ist in der Umgebung freigegeben). `"music": "<Titel>"` im Video → `finish.sh` nimmt den Song,

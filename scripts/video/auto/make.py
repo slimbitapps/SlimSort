@@ -15,6 +15,7 @@ args = sys.argv[4:]
 only = args[args.index('--only') + 1].split(',') if '--only' in args else None
 PREVIEW = '--preview' in args
 STILLS = '--stills' in args
+REUSE = '--reuse' in args  # vorhandenes master.mp4 + Titelbild behalten, nur Musik/Fertigstellung neu
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -34,7 +35,9 @@ for v in json.load(open(LIST, encoding='utf-8')):
     text = os.path.join(d, 'text.txt')
     open(text, 'w', encoding='utf-8').write('\n\n'.join(sc['say'].strip() for sc in v['scenes']) + '\n')
     voice = os.path.join(d, 'voice')
-    run(sys.executable, os.path.join(HERE, 'tts.py'), text, voice, v.get('voice', 'am_michael'), v.get('speed', 1.05))
+    master = os.path.join(d, 'master.mp4')
+    reuse = REUSE and os.path.exists(master) and os.path.exists(os.path.join(OUT, v['file'] + '-YouTube.jpg'))
+    if not reuse: run(sys.executable, os.path.join(HERE, 'tts.py'), text, voice, v.get('voice', 'am_michael'), v.get('speed', 1.05))
     durs = open(os.path.join(voice, 'durations.txt')).read().strip()
     page = os.path.join(VID, 'doodle', 'doodle.html') if v.get('style') == 'doodle' else os.path.join(VID, 'shorts', 'auto.html')
     render = ['node', os.path.join(VID, 'intro', 'render.cjs'), WORK, '--page', page, '--w', 1080, '--h', 1920,
@@ -48,16 +51,15 @@ for v in json.load(open(LIST, encoding='utf-8')):
             acc += float(x)
         run(*render, '--stills', ','.join(map(str, ts)), '--out', os.path.join(d, 'stills', 'x.mp4'))
         continue
-    master = os.path.join(d, 'master.mp4')
-    run(*render, '--voice', os.path.join(voice, 'voice.wav'), '--out', master, *(['--preview'] if PREVIEW else []))
+    if not reuse: run(*render, '--voice', os.path.join(voice, 'voice.wav'), '--out', master, *(['--preview'] if PREVIEW else []))
     # Titelbild: Standbild aus der Szene cover.t (Sekunden) – ohne Untertitel-Bereich
     cv = v.get('cover', {})
     t = cv.get('t', min(2.5, total * 0.3))
-    run(*render, '--stills', t, '--out', os.path.join(d, 'cover', 'x.mp4'))
+    if not reuse: run(*render, '--stills', t, '--out', os.path.join(d, 'cover', 'x.mp4'))
     still = os.path.join(d, 'cover', f'still-{round(t * 10):05d}.jpg')
     cj = os.path.join(d, 'covers.json')
     json.dump([{'name': v['file'], 'image': still, 'crop': cv.get('crop', [40, 300, 1000, 1000]), 'title': cv['title'], 'sub': cv.get('sub', '')}], open(cj, 'w'), ensure_ascii=False)
-    run('node', os.path.join(VID, 'shorts', 'covers.cjs'), cj, OUT)
+    if not reuse: run('node', os.path.join(VID, 'shorts', 'covers.cjs'), cj, OUT)
     final = os.path.join(OUT, v['file'] + '.mp4')
     # Musik: echter Song aus WORK/music/<name>.mp3 (z. B. Kevin MacLeod), sonst eigener Stil aus music.py
     mus = v.get('music', 'pop')
