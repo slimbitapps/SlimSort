@@ -27,18 +27,21 @@ const OUT = opt('--out', path.join(WORK, 'out', PREVIEW ? 'Intro-Vorschau.mp4' :
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 
 const marks = {};
-for (const f of fs.readdirSync(path.join(WORK, 'raw')).filter((f) => f.endsWith('.json'))) {
+const ls = (d) => (fs.existsSync(d) ? fs.readdirSync(d) : []);
+for (const f of ls(path.join(WORK, 'raw')).filter((f) => f.endsWith('.json'))) {
   marks[f.replace('.json', '')] = Object.fromEntries(JSON.parse(fs.readFileSync(path.join(WORK, 'raw', f))).marks.map((m) => [m.m, m.t]));
 }
 const frames = {};
-for (const c of fs.readdirSync(path.join(WORK, 'frames'))) {
+for (const c of ls(path.join(WORK, 'frames'))) {
   frames[c] = { dir: 'file://' + path.join(WORK, 'frames', c), count: fs.readdirSync(path.join(WORK, 'frames', c)).length };
 }
-const photos = fs.readdirSync(path.join(WORK, 'thumbs')).sort().map((f) => 'file://' + path.join(WORK, 'thumbs', f));
+const photos = ls(path.join(WORK, 'thumbs')).sort().map((f) => 'file://' + path.join(WORK, 'thumbs', f));
 const hdDir = path.join(WORK, 'photos-hd');
 const photosHD = fs.existsSync(hdDir) ? fs.readdirSync(hdDir).sort().map((f) => 'file://' + path.join(hdDir, f)) : photos;
 // Untertitel: je Absatz in Gruppen zu 3 Wörtern, Zeit verteilt nach Zeichenzahl
 const captions = [];
+// Wann im Absatz das Sprechen beginnt/endet (eigene Stimme aus auto/tts.py: 0,08 s vorne, 0,4 s Pause hinten)
+const CAP_LEAD = Number(opt('--cap-lead', 0.35)), CAP_TAIL = Number(opt('--cap-tail', 0.45));
 if (TEXT) {
   const paras = fs.readFileSync(TEXT, 'utf8').split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean);
   const { execFileSync } = require('node:child_process');
@@ -46,12 +49,12 @@ if (TEXT) {
   paras.forEach((par, i) => {
     let len = par.split(/\s+/).length / 3.0;
     const f = VOICEDIR && path.join(VOICEDIR, `absatz-${String(i + 1).padStart(2, '0')}.wav`);
-    if (f && fs.existsSync(f)) len = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString()) - 0.45;
+    if (f && fs.existsSync(f)) len = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString()) - CAP_TAIL;
     const words = par.split(/\s+/);
     const groups = [];
     for (let k = 0; k < words.length; k += 3) groups.push(words.slice(k, k + 3).join(' '));
     const total = groups.reduce((a, g) => a + g.length, 0);
-    let t = start + 0.35;
+    let t = start + CAP_LEAD;
     for (const g of groups) {
       const d = (len * g.length) / total;
       captions.push({ t0: t, t1: t + d, text: g });
@@ -60,7 +63,9 @@ if (TEXT) {
     start += DURATIONS[i];
   });
 }
-const CONFIG = { marks, frames, photos, photosHD, durations: DURATIONS, captions, w: VW, h: VH,
+// Automatische Videos (scripts/video/auto): Beschreibung der Szenen als JSON
+const SPEC = opt('--spec', null);
+const CONFIG = { marks, frames, photos, photosHD, durations: DURATIONS, captions, w: VW, h: VH, spec: SPEC ? JSON.parse(fs.readFileSync(SPEC, 'utf8')) : null,
   icon: 'file://' + path.join(ROOT, 'build', 'icon.png'), mark: 'file://' + path.join(ROOT, 'brand-site', 'logo-mark.png') };
 
 (async () => {
