@@ -1,0 +1,8185 @@
+[
+ {
+  "id": "s25",
+  "file": "SlimBit-Short25-SlimSort-Cleanup",
+  "date": "2026-12-29",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 25,
+  "cover": {
+   "t": 1.6,
+   "title": "Delete the <span class=\"g\">bad photos</span> first",
+   "sub": "SlimSort 2.1",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Your photo library is full of photos you will never keep.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Photo chaos?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "photo",
+      "x": 270,
+      "y": 640,
+      "s": 1.05,
+      "at": 0.08,
+      "r": -6,
+      "seed": 40,
+      "blur": false
+     },
+     {
+      "o": "photo",
+      "x": 810,
+      "y": 640,
+      "s": 1.05,
+      "at": 0.15000000000000002,
+      "r": -3,
+      "seed": 41,
+      "blur": true
+     },
+     {
+      "o": "photo",
+      "x": 270,
+      "y": 970,
+      "s": 1.05,
+      "at": 0.22000000000000003,
+      "r": 0,
+      "seed": 42,
+      "blur": false
+     },
+     {
+      "o": "photo",
+      "x": 810,
+      "y": 970,
+      "s": 1.05,
+      "at": 0.29000000000000004,
+      "r": 3,
+      "seed": 43,
+      "blur": false
+     },
+     {
+      "o": "photo",
+      "x": 270,
+      "y": 1300,
+      "s": 1.05,
+      "at": 0.36000000000000004,
+      "r": 6,
+      "seed": 44,
+      "blur": true
+     },
+     {
+      "o": "photo",
+      "x": 810,
+      "y": 1300,
+      "s": 1.05,
+      "at": 0.43000000000000005,
+      "r": 9,
+      "seed": 45,
+      "blur": false
+     }
+    ]
+   },
+   {
+    "say": "Blurry ones, photos taken in your pocket, screenshots, and five copies of the same moment.",
+    "items": [
+     {
+      "o": "photo",
+      "x": 300,
+      "y": 640,
+      "s": 1.2,
+      "at": 0.05,
+      "blur": true,
+      "seed": 71
+     },
+     {
+      "o": "text",
+      "t": "blurry",
+      "x": 300,
+      "y": 830,
+      "size": 64,
+      "at": 0.15,
+      "color": "red",
+      "w": 400
+     },
+     {
+      "o": "phone",
+      "x": 790,
+      "y": 680,
+      "s": 1.0,
+      "at": 0.25,
+      "screen": "white"
+     },
+     {
+      "o": "text",
+      "t": "screenshot",
+      "x": 790,
+      "y": 930,
+      "size": 64,
+      "at": 0.35,
+      "color": "red",
+      "w": 420
+     },
+     {
+      "o": "photo",
+      "x": 260,
+      "y": 1180,
+      "s": 0.9,
+      "at": 0.5,
+      "r": -8,
+      "seed": 90
+     },
+     {
+      "o": "photo",
+      "x": 330,
+      "y": 1200,
+      "s": 0.9,
+      "at": 0.55,
+      "r": -3,
+      "seed": 90
+     },
+     {
+      "o": "photo",
+      "x": 400,
+      "y": 1220,
+      "s": 0.9,
+      "at": 0.6,
+      "r": 2,
+      "seed": 90
+     },
+     {
+      "o": "photo",
+      "x": 470,
+      "y": 1240,
+      "s": 0.9,
+      "at": 0.65,
+      "r": 7,
+      "seed": 90
+     },
+     {
+      "o": "text",
+      "t": "× 5 copies",
+      "x": 760,
+      "y": 1170,
+      "size": 70,
+      "at": 0.7,
+      "color": "red",
+      "w": 420
+     }
+    ]
+   },
+   {
+    "say": "SlimSort two point one finds them for you, in one place.",
+    "items": [
+     {
+      "o": "title",
+      "t": "New: Clean up",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "ss-clean-dialog",
+      "x": 540,
+      "y": 860,
+      "w": 760,
+      "h": 790,
+      "at": 0.15,
+      "r": -1.5
+     },
+     {
+      "o": "arrow",
+      "from": [
+       140,
+       520
+      ],
+      "to": [
+       280,
+       640
+      ],
+      "at": 0.6,
+      "color": "red",
+      "bend": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Nothing is deleted automatically. You look first, compare the similar ones, and you can undo everything.",
+    "items": [
+     {
+      "o": "magnifier",
+      "x": 260,
+      "y": 700,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "look first",
+      "x": 260,
+      "y": 900,
+      "size": 66,
+      "at": 0.15,
+      "w": 440
+     },
+     {
+      "o": "check",
+      "x": 800,
+      "y": 700,
+      "s": 1.4,
+      "at": 0.35
+     },
+     {
+      "o": "text",
+      "t": "you decide",
+      "x": 800,
+      "y": 900,
+      "size": 66,
+      "at": 0.4,
+      "w": 440
+     },
+     {
+      "o": "clock",
+      "x": 540,
+      "y": 1240,
+      "s": 0.9,
+      "at": 0.6
+     },
+     {
+      "o": "text",
+      "t": "undo anything",
+      "x": 540,
+      "y": 1440,
+      "size": 66,
+      "at": 0.65
+     }
+    ]
+   },
+   {
+    "say": "SlimSort is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-ss",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimSort",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Clean up your photos in one click 🧹 SlimSort 2.1 #shorts",
+    "description": "SlimSort 2.1 finds blurry, too dark and too bright photos, duplicates, nearly identical shots and screenshots. Look first, compare, then move them to the delete folder – everything can be undone. Runs 100% on your computer.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#photography #declutter #organization",
+    "tags": [
+     "SlimSort",
+     "photo cleaner",
+     "delete blurry photos",
+     "duplicate photos",
+     "screenshots",
+     "photo organizer",
+     "declutter",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many screenshots are on your phone right now? 👀",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Clean up your camera roll 🧹 SlimSort 2.1 – free (link in bio) #photography #declutter #techtok",
+    "title": "Clean up your photos 🧹",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s26",
+  "file": "SlimBit-Short26-Why-Sky-Blue",
+  "date": "2026-12-30",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 26,
+  "cover": {
+   "t": 1.6,
+   "title": "Why is the sky <span class=\"g\">blue?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Why is the sky blue, and not white, like sunlight?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Why is the sky blue?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "sun",
+      "x": 280,
+      "y": 700,
+      "s": 1.3,
+      "at": 0.1,
+      "spin": 8
+     },
+     {
+      "o": "cloud",
+      "x": 760,
+      "y": 640,
+      "s": 1.0,
+      "at": 0.25,
+      "bob": 10
+     },
+     {
+      "o": "house",
+      "x": 540,
+      "y": 1180,
+      "s": 1.2,
+      "at": 0.35,
+      "color": "orange"
+     }
+    ]
+   },
+   {
+    "say": "Sunlight looks white, but it is a mix of all colors.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 220,
+      "y": 820,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       560
+      ],
+      "at": 0.2,
+      "color": "red",
+      "sw": 8
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       670
+      ],
+      "at": 0.25,
+      "color": "orange",
+      "sw": 8
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       780
+      ],
+      "at": 0.30000000000000004,
+      "color": "yellow",
+      "sw": 8
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       890
+      ],
+      "at": 0.35000000000000003,
+      "color": "green",
+      "sw": 8
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       1000
+      ],
+      "at": 0.4,
+      "color": "blue",
+      "sw": 8
+     },
+     {
+      "o": "arrow",
+      "from": [
+       320,
+       820
+      ],
+      "to": [
+       980,
+       1110
+      ],
+      "at": 0.45,
+      "color": "purple",
+      "sw": 8
+     },
+     {
+      "o": "text",
+      "t": "all colors = white",
+      "x": 540,
+      "y": 1300,
+      "size": 76,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "When it hits the air, the tiny air molecules scatter blue light much more than red light.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 230,
+      "y": 620,
+      "s": 0.25,
+      "at": 0.05,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 440,
+      "y": 620,
+      "s": 0.25,
+      "at": 0.08,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 650,
+      "y": 620,
+      "s": 0.25,
+      "at": 0.11,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 860,
+      "y": 620,
+      "s": 0.25,
+      "at": 0.14,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 230,
+      "y": 880,
+      "s": 0.25,
+      "at": 0.16999999999999998,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 440,
+      "y": 880,
+      "s": 0.25,
+      "at": 0.2,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 650,
+      "y": 880,
+      "s": 0.25,
+      "at": 0.22999999999999998,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 860,
+      "y": 880,
+      "s": 0.25,
+      "at": 0.26,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 230,
+      "y": 1140,
+      "s": 0.25,
+      "at": 0.29,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 440,
+      "y": 1140,
+      "s": 0.25,
+      "at": 0.32,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 650,
+      "y": 1140,
+      "s": 0.25,
+      "at": 0.35,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "circle",
+      "x": 860,
+      "y": 1140,
+      "s": 0.25,
+      "at": 0.37999999999999995,
+      "d": 80,
+      "fill": "gray"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       80,
+       760
+      ],
+      "to": [
+       440,
+       690
+      ],
+      "at": 0.4,
+      "color": "blue",
+      "bend": 0.6
+     },
+     {
+      "o": "arrow",
+      "from": [
+       440,
+       690
+      ],
+      "to": [
+       760,
+       1050
+      ],
+      "at": 0.5,
+      "color": "blue",
+      "bend": -0.5
+     },
+     {
+      "o": "arrow",
+      "from": [
+       80,
+       1240
+      ],
+      "to": [
+       1000,
+       1240
+      ],
+      "at": 0.45,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "blue bounces everywhere",
+      "x": 540,
+      "y": 1380,
+      "size": 66,
+      "at": 0.6,
+      "color": "blue"
+     }
+    ]
+   },
+   {
+    "say": "So blue light comes at you from every direction of the sky. That is why it looks blue.",
+    "items": [
+     {
+      "o": "person",
+      "x": 540,
+      "y": 1120,
+      "s": 1.1,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       160,
+       420
+      ],
+      "to": [
+       450,
+       900
+      ],
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       350,
+       420
+      ],
+      "to": [
+       495,
+       900
+      ],
+      "at": 0.25,
+      "color": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       540,
+       420
+      ],
+      "to": [
+       540,
+       900
+      ],
+      "at": 0.30000000000000004,
+      "color": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       730,
+       420
+      ],
+      "to": [
+       585,
+       900
+      ],
+      "at": 0.35000000000000003,
+      "color": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       920,
+       420
+      ],
+      "to": [
+       630,
+       900
+      ],
+      "at": 0.4,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "blue from everywhere",
+      "x": 540,
+      "y": 1440,
+      "size": 66,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "At sunset, the light travels through much more air. The blue is scattered away, and red and orange are left.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 540,
+      "y": 1050,
+      "s": 1.0,
+      "at": 0.05,
+      "move": [
+       [
+        0,
+        540,
+        820
+       ],
+       [
+        0.9,
+        540,
+        1080
+       ]
+      ]
+     },
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1260,
+      "s": 1.1,
+      "at": 0.2
+     },
+     {
+      "o": "text",
+      "t": "sunset = red",
+      "x": 540,
+      "y": 450,
+      "size": 90,
+      "at": 0.45,
+      "color": "orange"
+     }
+    ],
+    "tint": "orange"
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why is the sky blue? 🌤️ Explained in 30 seconds #shorts",
+    "description": "Sunlight contains all colors. Air molecules scatter blue light much more than red, so blue reaches you from every direction. At sunset the light travels through more air – the blue is scattered away and red/orange is left.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "why is the sky blue",
+     "rayleigh scattering",
+     "science explained",
+     "sunset",
+     "physics",
+     "light",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know why sunsets are red? 🌅",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why is the sky blue? 🌤️ #science #learnontiktok #explained",
+    "title": "Why is the sky blue? 🌤️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s27",
+  "file": "SlimBit-Short27-How-GPS-Works",
+  "date": "2026-12-31",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 27,
+  "cover": {
+   "t": 1.6,
+   "title": "How does <span class=\"g\">GPS</span> find you?",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Your phone knows where you are, even without internet. How?",
+    "items": [
+     {
+      "o": "title",
+      "t": "How does GPS work?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 1.6,
+      "at": 0.1,
+      "screen": "green"
+     },
+     {
+      "o": "pin",
+      "x": 540,
+      "y": 820,
+      "s": 0.7,
+      "at": 0.4,
+      "bob": 12
+     },
+     {
+      "o": "text",
+      "t": "no internet needed",
+      "x": 540,
+      "y": 1320,
+      "size": 72,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "High above us, about thirty GPS satellites circle the Earth.",
+    "items": [
+     {
+      "o": "globe",
+      "x": 540,
+      "y": 1050,
+      "s": 1.8,
+      "at": 0.05,
+      "spin": 6
+     },
+     {
+      "o": "satellite",
+      "x": 220,
+      "y": 520,
+      "s": 0.6,
+      "at": 0.25,
+      "bob": 10
+     },
+     {
+      "o": "satellite",
+      "x": 820,
+      "y": 460,
+      "s": 0.6,
+      "at": 0.35,
+      "bob": 12
+     },
+     {
+      "o": "satellite",
+      "x": 900,
+      "y": 900,
+      "s": 0.5,
+      "at": 0.45,
+      "bob": 8
+     },
+     {
+      "o": "text",
+      "t": "~30 satellites",
+      "x": 540,
+      "y": 1480,
+      "size": 72,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "Each one constantly sends out a signal with the exact time it was sent.",
+    "items": [
+     {
+      "o": "satellite",
+      "x": 540,
+      "y": 560,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "waves",
+      "x": 540,
+      "y": 620,
+      "at": 0.15,
+      "r": 90,
+      "n": 4,
+      "color": "blue",
+      "a0": -0.6,
+      "a1": 0.6,
+      "s": 1.6
+     },
+     {
+      "o": "clock",
+      "x": 540,
+      "y": 1150,
+      "s": 1.0,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "Your phone measures how long each signal took, and from that, how far away each satellite is.",
+    "items": [
+     {
+      "o": "satellite",
+      "x": 200,
+      "y": 480,
+      "s": 0.6,
+      "at": 0.05
+     },
+     {
+      "o": "satellite",
+      "x": 880,
+      "y": 520,
+      "s": 0.6,
+      "at": 0.1
+     },
+     {
+      "o": "satellite",
+      "x": 540,
+      "y": 380,
+      "s": 0.6,
+      "at": 0.15
+     },
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 1180,
+      "s": 0.8,
+      "at": 0.2
+     },
+     {
+      "o": "arrow",
+      "from": [
+       220,
+       560
+      ],
+      "to": [
+       520,
+       1080
+      ],
+      "at": 0.35,
+      "color": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       860,
+       600
+      ],
+      "to": [
+       560,
+       1080
+      ],
+      "at": 0.4,
+      "color": "green"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       540,
+       460
+      ],
+      "to": [
+       540,
+       1060
+      ],
+      "at": 0.45,
+      "color": "orange"
+     }
+    ]
+   },
+   {
+    "say": "With four satellites, it can work out exactly where you are, often within a few meters.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 420,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05,
+      "d": 420
+     },
+     {
+      "o": "circle",
+      "x": 660,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.15,
+      "d": 420
+     },
+     {
+      "o": "circle",
+      "x": 540,
+      "y": 1080,
+      "s": 1.0,
+      "at": 0.25,
+      "d": 420
+     },
+     {
+      "o": "pin",
+      "x": 540,
+      "y": 920,
+      "s": 0.5,
+      "at": 0.5,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "4 satellites → your spot",
+      "x": 540,
+      "y": 1360,
+      "size": 66,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does GPS know where you are? 🛰️ #shorts",
+    "description": "About 30 GPS satellites send signals with the exact time. Your phone measures how long each signal took, works out the distances and – with four satellites – your position, often within a few meters. No internet needed.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "how gps works",
+     "gps",
+     "satellites",
+     "science explained",
+     "technology",
+     "navigation",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know GPS works without internet? 🛰️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How does GPS know where you are? 🛰️ #science #techtok #explained",
+    "title": "How GPS finds you 🛰️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s28",
+  "file": "SlimBit-Short28-How-Touchscreens-Work",
+  "date": "2027-01-01",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 28,
+  "cover": {
+   "t": 1.6,
+   "title": "Why gloves <span class=\"r\">don’t work</span> on phones",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Why does your phone react to your finger, but not to a glove?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Touch vs glove",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 950,
+      "s": 1.6,
+      "at": 0.1
+     },
+     {
+      "o": "cross",
+      "x": 760,
+      "y": 700,
+      "s": 0.8,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Under the glass is a grid of tiny invisible wires.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 600,
+      "h": 800,
+      "fill": "sky"
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.15,
+      "x1": -300,
+      "y1": -400,
+      "x2": 300,
+      "y2": -400,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.18,
+      "x1": -300,
+      "y1": -300,
+      "x2": 300,
+      "y2": -300,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.21,
+      "x1": -300,
+      "y1": -200,
+      "x2": 300,
+      "y2": -200,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.24,
+      "x1": -300,
+      "y1": -100,
+      "x2": 300,
+      "y2": -100,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.27,
+      "x1": -300,
+      "y1": 0,
+      "x2": 300,
+      "y2": 0,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.3,
+      "x1": -300,
+      "y1": 100,
+      "x2": 300,
+      "y2": 100,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.32999999999999996,
+      "x1": -300,
+      "y1": 200,
+      "x2": 300,
+      "y2": 200,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.36,
+      "x1": -300,
+      "y1": 300,
+      "x2": 300,
+      "y2": 300,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.39,
+      "x1": -300,
+      "y1": 400,
+      "x2": 300,
+      "y2": 400,
+      "color": "blue",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.3,
+      "x1": -300,
+      "y1": -400,
+      "x2": -300,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.32999999999999996,
+      "x1": -200,
+      "y1": -400,
+      "x2": -200,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.36,
+      "x1": -100,
+      "y1": -400,
+      "x2": -100,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.39,
+      "x1": 0,
+      "y1": -400,
+      "x2": 0,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.42,
+      "x1": 100,
+      "y1": -400,
+      "x2": 100,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.44999999999999996,
+      "x1": 200,
+      "y1": -400,
+      "x2": 200,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.48,
+      "x1": 300,
+      "y1": -400,
+      "x2": 300,
+      "y2": 400,
+      "color": "orange",
+      "sw": 3
+     }
+    ]
+   },
+   {
+    "say": "They hold a small electric field. Your finger conducts electricity, so it changes the field right where you touch.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1000,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 700,
+      "h": 200,
+      "fill": "sky"
+     },
+     {
+      "o": "person",
+      "x": 540,
+      "y": 560,
+      "s": 0.9,
+      "at": 0.15
+     },
+     {
+      "o": "waves",
+      "x": 540,
+      "y": 900,
+      "at": 0.45,
+      "r": -90,
+      "n": 3,
+      "color": "yellow",
+      "s": 1.2
+     },
+     {
+      "o": "text",
+      "t": "finger = conductor ⚡",
+      "x": 540,
+      "y": 1250,
+      "size": 70,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "The phone measures that change and knows the exact spot.",
+    "items": [
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 590,
+      "y": 820,
+      "s": 0.5,
+      "at": 0.3,
+      "d": 120,
+      "fill": "red",
+      "solid": true
+     },
+     {
+      "o": "text",
+      "t": "x: 412 · y: 690",
+      "x": 540,
+      "y": 1320,
+      "size": 66,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "A normal glove does not conduct, so nothing changes. Touchscreen gloves have conductive threads in the fingertips.",
+    "items": [
+     {
+      "o": "cross",
+      "x": 300,
+      "y": 800,
+      "s": 1.0,
+      "at": 0.1
+     },
+     {
+      "o": "text",
+      "t": "normal glove",
+      "x": 300,
+      "y": 960,
+      "size": 62,
+      "at": 0.15,
+      "w": 440
+     },
+     {
+      "o": "check",
+      "x": 790,
+      "y": 800,
+      "s": 1.2,
+      "at": 0.4
+     },
+     {
+      "o": "text",
+      "t": "touch glove",
+      "x": 790,
+      "y": 960,
+      "size": 62,
+      "at": 0.45,
+      "w": 440
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why touchscreens don’t work with gloves 🧤 #shorts",
+    "description": "A capacitive touchscreen has a grid of tiny electrodes with an electric field. Your finger conducts and changes the field at that spot. Normal gloves don’t conduct – touchscreen gloves have conductive threads.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "how touchscreens work",
+     "capacitive touchscreen",
+     "gloves",
+     "smartphone",
+     "technology explained",
+     "science",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you have touchscreen gloves? 🧤",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why touchscreens don’t work with gloves 🧤 #techtok #explained #science",
+    "title": "Touchscreen vs glove 🧤",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s29",
+  "file": "SlimBit-Short29-Why-Ice-Floats",
+  "date": "2027-01-02",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 29,
+  "cover": {
+   "t": 1.6,
+   "title": "Why does <span class=\"g\">ice float?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Almost everything gets heavier when it freezes, but ice floats. Why?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Why does ice float?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1100,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "ice",
+      "x": 540,
+      "y": 930,
+      "s": 1.2,
+      "at": 0.3,
+      "bob": 10
+     }
+    ]
+   },
+   {
+    "say": "When water freezes, its molecules lock into a pattern with lots of empty space.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 300,
+      "y": 640,
+      "s": 0.4,
+      "at": 0.05,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 460,
+      "y": 640,
+      "s": 0.4,
+      "at": 0.08,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 620,
+      "y": 640,
+      "s": 0.4,
+      "at": 0.11,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 780,
+      "y": 640,
+      "s": 0.4,
+      "at": 0.14,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 300,
+      "y": 800,
+      "s": 0.4,
+      "at": 0.16999999999999998,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 460,
+      "y": 800,
+      "s": 0.4,
+      "at": 0.2,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 620,
+      "y": 800,
+      "s": 0.4,
+      "at": 0.22999999999999998,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 780,
+      "y": 800,
+      "s": 0.4,
+      "at": 0.26,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 300,
+      "y": 960,
+      "s": 0.4,
+      "at": 0.29,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 460,
+      "y": 960,
+      "s": 0.4,
+      "at": 0.32,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 620,
+      "y": 960,
+      "s": 0.4,
+      "at": 0.35,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 780,
+      "y": 960,
+      "s": 0.4,
+      "at": 0.37999999999999995,
+      "d": 110,
+      "fill": "blue"
+     },
+     {
+      "o": "text",
+      "t": "liquid",
+      "x": 540,
+      "y": 450,
+      "size": 70,
+      "at": 0.1
+     },
+     {
+      "o": "text",
+      "t": "frozen = more space",
+      "x": 540,
+      "y": 1250,
+      "size": 70,
+      "at": 0.55,
+      "color": "blue"
+     }
+    ]
+   },
+   {
+    "say": "So the same water takes up about nine percent more room as ice.",
+    "items": [
+     {
+      "o": "drop",
+      "x": 330,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       450,
+       900
+      ],
+      "to": [
+       640,
+       900
+      ],
+      "at": 0.3
+     },
+     {
+      "o": "ice",
+      "x": 800,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.4
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1150,
+      "to": 9,
+      "at": 0.5,
+      "size": 200,
+      "suffix": " %",
+      "prefix": "+"
+     }
+    ]
+   },
+   {
+    "say": "More room, same weight, means ice is lighter than the water around it, so it floats.",
+    "items": [
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1050,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "ice",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.2,
+      "bob": 12
+     },
+     {
+      "o": "arrow",
+      "from": [
+       540,
+       760
+      ],
+      "to": [
+       540,
+       560
+      ],
+      "at": 0.45,
+      "color": "green"
+     },
+     {
+      "o": "text",
+      "t": "lighter → floats",
+      "x": 540,
+      "y": 420,
+      "size": 80,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "That is why lakes freeze from the top, and fish survive the winter underneath.",
+    "items": [
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1050,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 880,
+      "s": 1.2,
+      "at": 0.2,
+      "w": 600,
+      "h": 40,
+      "fill": "white",
+      "solid": true
+     },
+     {
+      "o": "star",
+      "x": 420,
+      "y": 1120,
+      "s": 0.4,
+      "at": 0.4,
+      "color": "orange"
+     },
+     {
+      "o": "text",
+      "t": "fish stay safe 🐟",
+      "x": 540,
+      "y": 1360,
+      "size": 72,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why does ice float? 🧊 #shorts",
+    "description": "When water freezes, the molecules lock into a pattern with more empty space – ice takes up about 9% more room. Same weight, more volume: ice is lighter than water and floats. Lakes freeze from the top, so fish survive below.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "why does ice float",
+     "ice",
+     "water",
+     "science explained",
+     "physics",
+     "chemistry",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🧊",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why does ice float? 🧊 #science #learnontiktok #explained",
+    "title": "Why ice floats 🧊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s30",
+  "file": "SlimBit-Short30-SlimManager-Phone",
+  "date": "2027-01-03",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 30,
+  "cover": {
+   "t": 1.6,
+   "title": "Your PC stats <span class=\"g\">on your phone</span>",
+   "sub": "SlimManager",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "While you game, you never see what your PC is actually doing.",
+    "items": [
+     {
+      "o": "title",
+      "t": "What is your PC doing?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "monitor",
+      "x": 540,
+      "y": 900,
+      "s": 1.6,
+      "at": 0.1,
+      "screen": "purple"
+     },
+     {
+      "o": "gamepad",
+      "x": 540,
+      "y": 1350,
+      "s": 0.8,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "?",
+      "x": 880,
+      "y": 600,
+      "size": 160,
+      "at": 0.5,
+      "color": "red",
+      "w": 200
+     }
+    ]
+   },
+   {
+    "say": "SlimManager shows CPU, GPU, RAM and temperatures in one clean dashboard.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sm-hero-app",
+      "x": 540,
+      "y": 850,
+      "w": 960,
+      "h": 540,
+      "at": 0.1,
+      "r": -1.5
+     },
+     {
+      "o": "arrow",
+      "from": [
+       150,
+       1300
+      ],
+      "to": [
+       300,
+       1130
+      ],
+      "at": 0.5,
+      "color": "red",
+      "bend": 0.4
+     },
+     {
+      "o": "text",
+      "t": "everything in one view",
+      "x": 540,
+      "y": 1300,
+      "size": 66,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "And you can see it live on your phone, next to your keyboard.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sm-boost-phone",
+      "x": 540,
+      "y": 860,
+      "w": 400,
+      "h": 800,
+      "at": 0.1,
+      "r": 2
+     },
+     {
+      "o": "arrow",
+      "from": [
+       900,
+       1200
+      ],
+      "to": [
+       760,
+       1050
+      ],
+      "at": 0.5,
+      "color": "red",
+      "bend": -0.4
+     }
+    ]
+   },
+   {
+    "say": "With one click, Game Boost freezes background clutter so your game gets the power.",
+    "items": [
+     {
+      "o": "bolt",
+      "x": 540,
+      "y": 820,
+      "s": 1.6,
+      "at": 0.05,
+      "pulse": 0.04
+     },
+     {
+      "o": "text",
+      "t": "Game Boost",
+      "x": 540,
+      "y": 1150,
+      "size": 90,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "one click",
+      "x": 540,
+      "y": 1270,
+      "size": 64,
+      "at": 0.45,
+      "color": "blue"
+     }
+    ]
+   },
+   {
+    "say": "SlimManager is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-sm",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimManager",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your PC stats live on your phone 📊 #shorts",
+    "description": "SlimManager: CPU, GPU, RAM and temperatures in one dashboard – live on your phone while you game. One-click Game Boost.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimManager/\n\n#pcgaming #gamingsetup #pcperformance",
+    "tags": [
+     "SlimManager",
+     "pc monitor",
+     "cpu temperature",
+     "gaming setup",
+     "pc gaming",
+     "game boost",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What temperature does your CPU hit while gaming? 🌡️",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Your PC stats live on your phone 📊 SlimManager – free (link in bio) #pcgaming #gamingsetup #techtok",
+    "title": "PC stats on your phone 📊",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s31",
+  "file": "SlimBit-Short31-How-Microwaves-Work",
+  "date": "2027-01-04",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 31,
+  "cover": {
+   "t": 1.6,
+   "title": "How does a <span class=\"g\">microwave</span> heat food?",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "A microwave heats your food in seconds, without any flame. How?",
+    "items": [
+     {
+      "o": "title",
+      "t": "How microwaves work",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.05,
+      "w": 560,
+      "h": 360,
+      "fill": "white",
+      "solid": true
+     },
+     {
+      "o": "rect",
+      "x": 480,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.15,
+      "w": 380,
+      "h": 280,
+      "fill": "sky"
+     },
+     {
+      "o": "circle",
+      "x": 820,
+      "y": 840,
+      "s": 0.4,
+      "at": 0.25,
+      "d": 60
+     },
+     {
+      "o": "circle",
+      "x": 820,
+      "y": 960,
+      "s": 0.4,
+      "at": 0.3,
+      "d": 60
+     }
+    ]
+   },
+   {
+    "say": "Inside, it sends out microwaves. A kind of radio wave, just with more energy.",
+    "items": [
+     {
+      "o": "wave",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05,
+      "color": "orange",
+      "freq": 0.9,
+      "amp": 70
+     },
+     {
+      "o": "text",
+      "t": "microwaves",
+      "x": 540,
+      "y": 1100,
+      "size": 80,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "Food contains water. The waves make the water molecules wiggle back and forth, billions of times a second.",
+    "items": [
+     {
+      "o": "drop",
+      "x": 300,
+      "y": 700,
+      "s": 0.5,
+      "at": 0.1,
+      "shake": 6
+     },
+     {
+      "o": "drop",
+      "x": 540,
+      "y": 700,
+      "s": 0.5,
+      "at": 0.15000000000000002,
+      "shake": 6
+     },
+     {
+      "o": "drop",
+      "x": 780,
+      "y": 700,
+      "s": 0.5,
+      "at": 0.2,
+      "shake": 6
+     },
+     {
+      "o": "drop",
+      "x": 300,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.25,
+      "shake": 6
+     },
+     {
+      "o": "drop",
+      "x": 540,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.30000000000000004,
+      "shake": 6
+     },
+     {
+      "o": "drop",
+      "x": 780,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.35,
+      "shake": 6
+     },
+     {
+      "o": "text",
+      "t": "wiggle wiggle",
+      "x": 540,
+      "y": 1350,
+      "size": 80,
+      "at": 0.55,
+      "color": "blue"
+     }
+    ]
+   },
+   {
+    "say": "All that wiggling rubs and turns into heat. That is what warms your food.",
+    "items": [
+     {
+      "o": "thermo",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.05,
+      "level": 0.8
+     },
+     {
+      "o": "text",
+      "t": "motion → heat",
+      "x": 540,
+      "y": 1300,
+      "size": 80,
+      "at": 0.45,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "That is also why the plate turns. The waves are uneven, and turning heats more evenly.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 540,
+      "y": 950,
+      "s": 1.4,
+      "at": 0.05,
+      "d": 360,
+      "spin": 60
+     },
+     {
+      "o": "arrow",
+      "from": [
+       820,
+       700
+      ],
+      "to": [
+       820,
+       1150
+      ],
+      "at": 0.45,
+      "bend": 0.5,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "even heating",
+      "x": 540,
+      "y": 1350,
+      "size": 72,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a microwave heat food? 🍲 #shorts",
+    "description": "A microwave oven sends out microwaves that make the water molecules in food wiggle back and forth extremely fast. That motion turns into heat. The plate turns because the waves are uneven.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "how microwaves work",
+     "microwave oven",
+     "science explained",
+     "physics",
+     "kitchen science",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know why the plate turns? 🍲",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How does a microwave heat food? 🍲 #science #learnontiktok #explained",
+    "title": "How microwaves work 🍲",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s32",
+  "file": "SlimBit-Short32-Noise-Cancelling",
+  "date": "2027-01-05",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 32,
+  "cover": {
+   "t": 1.6,
+   "title": "How <span class=\"g\">noise cancelling</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "How can headphones make noise disappear by playing more sound?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Noise cancelling?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "person",
+      "x": 540,
+      "y": 1000,
+      "s": 1.3,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 470,
+      "y": 830,
+      "s": 0.6,
+      "at": 0.25,
+      "d": 90,
+      "fill": "purple",
+      "solid": true
+     },
+     {
+      "o": "circle",
+      "x": 610,
+      "y": 830,
+      "s": 0.6,
+      "at": 0.3,
+      "d": 90,
+      "fill": "purple",
+      "solid": true
+     }
+    ]
+   },
+   {
+    "say": "Sound is a wave of air pressure. Up, down, up, down.",
+    "items": [
+     {
+      "o": "wave",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.05,
+      "color": "red",
+      "freq": 0.5,
+      "amp": 90
+     },
+     {
+      "o": "text",
+      "t": "sound wave",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.3,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "A tiny microphone in the headphones listens to the noise around you.",
+    "items": [
+     {
+      "o": "speaker",
+      "x": 300,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "waves",
+      "x": 420,
+      "y": 900,
+      "at": 0.15,
+      "n": 4,
+      "color": "red",
+      "s": 1.2
+     },
+     {
+      "o": "circle",
+      "x": 820,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.3,
+      "d": 160,
+      "fill": "purple"
+     },
+     {
+      "o": "text",
+      "t": "mic",
+      "x": 820,
+      "y": 1050,
+      "size": 64,
+      "at": 0.4,
+      "w": 300
+     }
+    ]
+   },
+   {
+    "say": "Then it plays the exact opposite wave. Where the noise goes up, the new wave goes down.",
+    "items": [
+     {
+      "o": "wave",
+      "x": 540,
+      "y": 700,
+      "s": 1.0,
+      "at": 0.05,
+      "color": "red",
+      "freq": 0.5,
+      "amp": 80
+     },
+     {
+      "o": "wave",
+      "x": 540,
+      "y": 980,
+      "s": 1.0,
+      "at": 0.3,
+      "color": "blue",
+      "freq": 0.5,
+      "amp": -80
+     },
+     {
+      "o": "text",
+      "t": "opposite",
+      "x": 540,
+      "y": 1180,
+      "size": 74,
+      "at": 0.5,
+      "color": "blue"
+     }
+    ]
+   },
+   {
+    "say": "The two waves cancel each other out, and what is left is almost silence.",
+    "items": [
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.1,
+      "x1": -300,
+      "y1": 0,
+      "x2": 300,
+      "y2": 0,
+      "color": "green",
+      "sw": 8
+     },
+     {
+      "o": "text",
+      "t": "= silence",
+      "x": 540,
+      "y": 1100,
+      "size": 90,
+      "at": 0.35,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How do noise cancelling headphones work? 🎧 #shorts",
+    "description": "A microphone listens to the noise around you, then the headphones play the exact opposite sound wave. The two waves cancel each other out – almost silence.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "noise cancelling",
+     "anc",
+     "headphones",
+     "how it works",
+     "sound waves",
+     "physics",
+     "technology explained",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you use noise cancelling? 🎧",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How noise cancelling works 🎧 #techtok #science #explained",
+    "title": "How noise cancelling works 🎧",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s33",
+  "file": "SlimBit-Short33-How-QR-Codes-Work",
+  "date": "2027-01-06",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 33,
+  "cover": {
+   "t": 1.6,
+   "title": "Why QR codes still work <span class=\"r\">damaged</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "A QR code still works even when part of it is scratched off. How?",
+    "items": [
+     {
+      "o": "title",
+      "t": "QR code secret",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "qr",
+      "x": 540,
+      "y": 900,
+      "s": 1.6,
+      "at": 0.1
+     },
+     {
+      "o": "rect",
+      "x": 700,
+      "y": 1050,
+      "s": 0.9,
+      "at": 0.5,
+      "w": 200,
+      "h": 160,
+      "fill": "paper",
+      "solid": true
+     }
+    ]
+   },
+   {
+    "say": "Every little black or white square is one bit. A one or a zero.",
+    "items": [
+     {
+      "o": "qr",
+      "x": 540,
+      "y": 900,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "■ = 1   □ = 0",
+      "x": 540,
+      "y": 1300,
+      "size": 90,
+      "at": 0.35
+     }
+    ]
+   },
+   {
+    "say": "The three big squares in the corners tell your camera which way is up.",
+    "items": [
+     {
+      "o": "qr",
+      "x": 540,
+      "y": 900,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 330,
+      "y": 690,
+      "s": 0.5,
+      "at": 0.3,
+      "d": 200,
+      "stroke": "red"
+     },
+     {
+      "o": "circle",
+      "x": 750,
+      "y": 690,
+      "s": 0.5,
+      "at": 0.35,
+      "d": 200
+     },
+     {
+      "o": "circle",
+      "x": 330,
+      "y": 1110,
+      "s": 0.5,
+      "at": 0.4,
+      "d": 200
+     },
+     {
+      "o": "text",
+      "t": "which way is up",
+      "x": 540,
+      "y": 1380,
+      "size": 70,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "And the code stores extra backup data, so up to about thirty percent can be missing and it still reads.",
+    "items": [
+     {
+      "o": "qr",
+      "x": 540,
+      "y": 860,
+      "s": 1.3,
+      "at": 0.05
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1180,
+      "to": 30,
+      "at": 0.4,
+      "size": 200,
+      "suffix": " %",
+      "color": "green"
+     },
+     {
+      "o": "text",
+      "t": "can be missing",
+      "x": 540,
+      "y": 1420,
+      "size": 66,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How QR codes work – and why they survive damage 📱 #shorts",
+    "description": "Each small square is one bit. The three big corner squares tell the camera the orientation. QR codes store extra error-correction data, so up to about 30% can be damaged and the code still reads.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "how qr codes work",
+     "qr code",
+     "error correction",
+     "technology explained",
+     "fun facts",
+     "tech facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know QR codes can be damaged and still work? 📱",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why QR codes still work when damaged 📱 #techtok #explained #techfacts",
+    "title": "QR code secret 📱",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s34",
+  "file": "SlimBit-Short34-Why-Batteries-Age",
+  "date": "2027-01-07",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 34,
+  "cover": {
+   "t": 1.6,
+   "title": "Why your battery gets <span class=\"r\">worse</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "A new phone lasts all day. Two years later, it is dead by lunch. Why?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Why batteries age",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "battery",
+      "x": 330,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.1,
+      "level": 1
+     },
+     {
+      "o": "arrow",
+      "from": [
+       500,
+       850
+      ],
+      "to": [
+       600,
+       850
+      ],
+      "at": 0.35
+     },
+     {
+      "o": "battery",
+      "x": 790,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.45,
+      "level": 0.2
+     }
+    ]
+   },
+   {
+    "say": "Every time you charge and drain the battery, tiny parts inside wear out a little.",
+    "items": [
+     {
+      "o": "battery",
+      "x": 540,
+      "y": 850,
+      "s": 1.3,
+      "at": 0.05,
+      "level": 0.6
+     },
+     {
+      "o": "cross",
+      "x": 540,
+      "y": 850,
+      "s": 0.4,
+      "at": 0.4,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "every charge = a little wear",
+      "x": 540,
+      "y": 1200,
+      "size": 64,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "Heat makes it much worse. Gaming while charging in the sun is the worst case.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 270,
+      "y": 700,
+      "s": 0.9,
+      "at": 0.05,
+      "spin": 10
+     },
+     {
+      "o": "phone",
+      "x": 650,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.2
+     },
+     {
+      "o": "thermo",
+      "x": 900,
+      "y": 900,
+      "s": 0.9,
+      "at": 0.35,
+      "level": 0.95
+     },
+     {
+      "o": "text",
+      "t": "heat = damage",
+      "x": 540,
+      "y": 1350,
+      "size": 76,
+      "at": 0.55,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "Very full and very empty are also stressful. The middle is the comfort zone.",
+    "items": [
+     {
+      "o": "battery",
+      "x": 540,
+      "y": 850,
+      "s": 1.4,
+      "at": 0.05,
+      "level": 0.6,
+      "color": "green"
+     },
+     {
+      "o": "text",
+      "t": "20 % – 80 %",
+      "x": 540,
+      "y": 1150,
+      "size": 100,
+      "at": 0.35,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "So keep it cool, avoid zero percent, and do not leave it at one hundred all the time if you can.",
+    "items": [
+     {
+      "o": "check",
+      "x": 300,
+      "y": 800,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "cool",
+      "x": 300,
+      "y": 950,
+      "size": 62,
+      "at": 0.1,
+      "w": 300
+     },
+     {
+      "o": "check",
+      "x": 540,
+      "y": 800,
+      "s": 0.9,
+      "at": 0.25
+     },
+     {
+      "o": "text",
+      "t": "no 0 %",
+      "x": 540,
+      "y": 950,
+      "size": 62,
+      "at": 0.3,
+      "w": 300
+     },
+     {
+      "o": "check",
+      "x": 780,
+      "y": 800,
+      "s": 0.9,
+      "at": 0.45
+     },
+     {
+      "o": "text",
+      "t": "not 100 % always",
+      "x": 780,
+      "y": 950,
+      "size": 56,
+      "at": 0.5,
+      "w": 320
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why your phone battery gets worse 🔋 #shorts",
+    "description": "Lithium-ion batteries wear out a little with every charge cycle. Heat makes it much worse, and very full or very empty is stressful. Keep it cool, avoid 0%, and don’t keep it at 100% all the time if you can.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained",
+    "tags": [
+     "battery health",
+     "phone battery",
+     "lithium ion",
+     "battery tips",
+     "smartphone tips",
+     "science explained",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What is your battery health? 🔋",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why your phone battery gets worse 🔋 #techtok #smartphone #explained",
+    "title": "Why batteries age 🔋",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s35",
+  "file": "SlimBit-Short35-SlimKit-New-Year",
+  "date": "2027-01-08",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 35,
+  "cover": {
+   "t": 1.6,
+   "title": "2026 folders → <span class=\"g\">2027</span>",
+   "sub": "SlimKit",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "New year, same folders? Do not build them all again by hand.",
+    "items": [
+     {
+      "o": "title",
+      "t": "New year, same folders?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "folder",
+      "x": 300,
+      "y": 700,
+      "s": 0.95,
+      "at": 0.1,
+      "label": "School",
+      "color": "yellow"
+     },
+     {
+      "o": "folder",
+      "x": 780,
+      "y": 700,
+      "s": 0.95,
+      "at": 0.18,
+      "label": "Holidays",
+      "color": "blue"
+     },
+     {
+      "o": "folder",
+      "x": 300,
+      "y": 1000,
+      "s": 0.95,
+      "at": 0.26,
+      "label": "Projects",
+      "color": "green"
+     },
+     {
+      "o": "folder",
+      "x": 780,
+      "y": 1000,
+      "s": 0.95,
+      "at": 0.33999999999999997,
+      "label": "Invoices",
+      "color": "orange"
+     }
+    ]
+   },
+   {
+    "say": "SlimKit copies your whole folder structure. Only the folders, without any files.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sk-structure-app",
+      "x": 540,
+      "y": 820,
+      "w": 960,
+      "h": 520,
+      "at": 0.1,
+      "r": -1.5
+     },
+     {
+      "o": "text",
+      "t": "folders only, no files",
+      "x": 540,
+      "y": 1250,
+      "size": 70,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "And it even updates the year in the names. Photos twenty twenty six becomes photos twenty twenty seven.",
+    "items": [
+     {
+      "o": "folder",
+      "x": 290,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.05,
+      "label": "2026"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       450,
+       850
+      ],
+      "to": [
+       620,
+       850
+      ],
+      "at": 0.3,
+      "color": "green"
+     },
+     {
+      "o": "folder",
+      "x": 790,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.45,
+      "label": "2027",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "SlimKit is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-sk",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimKit",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Copy your folder structure for the new year 📁 #shorts",
+    "description": "SlimKit copies a folder structure without the files – and updates the year in the name: “Photos 2026” becomes “Photos 2027”.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimKit/\n\n#productivity #organization #newyear",
+    "tags": [
+     "SlimKit",
+     "folder structure",
+     "copy folders",
+     "new year",
+     "organization",
+     "productivity",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many folders do you have? 😅",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "New year, same folders 📁 SlimKit – free (link in bio) #productivity #organization #techtok",
+    "title": "Folders for 2027 📁",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s36",
+  "file": "SlimBit-Short36-Internet-Under-Ocean",
+  "date": "2027-01-09",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 36,
+  "cover": {
+   "t": 1.6,
+   "title": "The internet is <span class=\"g\">under the ocean</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "When you watch a video from another continent, where does the data travel?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Where does the internet go?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "globe",
+      "x": 540,
+      "y": 950,
+      "s": 1.9,
+      "at": 0.1,
+      "spin": 5
+     }
+    ]
+   },
+   {
+    "say": "Not through space. Almost all of it goes through cables at the bottom of the ocean.",
+    "items": [
+     {
+      "o": "satellite",
+      "x": 300,
+      "y": 600,
+      "s": 0.6,
+      "at": 0.05
+     },
+     {
+      "o": "cross",
+      "x": 300,
+      "y": 600,
+      "s": 0.6,
+      "at": 0.25
+     },
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1100,
+      "s": 1.4,
+      "at": 0.35
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 1240,
+      "s": 1,
+      "at": 0.5,
+      "x1": -300,
+      "y1": 0,
+      "x2": 300,
+      "y2": 0,
+      "sw": 10,
+      "color": "ink"
+     },
+     {
+      "o": "text",
+      "t": "cables on the sea floor",
+      "x": 540,
+      "y": 1400,
+      "size": 64,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "Inside are thin glass fibers. The data travels as flashes of light.",
+    "items": [
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.05,
+      "x1": -400,
+      "y1": 0,
+      "x2": 400,
+      "y2": 0,
+      "sw": 14,
+      "color": "sky"
+     },
+     {
+      "o": "circle",
+      "x": 140,
+      "y": 900,
+      "s": 0.3,
+      "at": 0.2,
+      "d": 80,
+      "fill": "yellow",
+      "solid": true,
+      "move": [
+       [
+        0.2,
+        140,
+        900
+       ],
+       [
+        0.9,
+        940,
+        900
+       ]
+      ]
+     },
+     {
+      "o": "text",
+      "t": "light pulses",
+      "x": 540,
+      "y": 1100,
+      "size": 80,
+      "at": 0.4,
+      "color": "orange"
+     }
+    ]
+   },
+   {
+    "say": "Hundreds of these cables connect the continents, some longer than twenty thousand kilometers.",
+    "items": [
+     {
+      "o": "globe",
+      "x": 540,
+      "y": 950,
+      "s": 1.8,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       380,
+       880
+      ],
+      "to": [
+       700,
+       1000
+      ],
+      "at": 0.25,
+      "color": "red",
+      "bend": 0.3
+     },
+     {
+      "o": "arrow",
+      "from": [
+       400,
+       1050
+      ],
+      "to": [
+       700,
+       800
+      ],
+      "at": 0.35,
+      "color": "red",
+      "bend": -0.3
+     },
+     {
+      "o": "text",
+      "t": "hundreds of cables",
+      "x": 540,
+      "y": 1400,
+      "size": 70,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "The internet is under the ocean 🌊 #shorts",
+    "description": "Almost all intercontinental internet traffic travels through undersea fiber-optic cables, not satellites. The data moves as flashes of light through thin glass fibers. Hundreds of cables connect the continents.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "undersea cables",
+     "internet",
+     "fiber optic",
+     "how the internet works",
+     "technology explained",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you think the internet came from satellites? 🛰️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "The internet is under the ocean 🌊 #techtok #explained #funfacts",
+    "title": "Internet under the ocean 🌊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s37",
+  "file": "SlimBit-Short37-Fingerprint-Sensor",
+  "date": "2027-01-10",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 37,
+  "cover": {
+   "t": 1.6,
+   "title": "How your phone knows <span class=\"g\">your finger</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "How does your phone know it is your finger and not someone else's?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Fingerprint unlock",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "fingerprint",
+      "x": 540,
+      "y": 950,
+      "s": 1.6,
+      "at": 0.1
+     }
+    ]
+   },
+   {
+    "say": "Your fingertip has ridges and valleys. The pattern is unique to you.",
+    "items": [
+     {
+      "o": "fingerprint",
+      "x": 540,
+      "y": 850,
+      "s": 1.8,
+      "at": 0.05
+     },
+     {
+      "o": "magnifier",
+      "x": 760,
+      "y": 760,
+      "s": 0.8,
+      "at": 0.35
+     },
+     {
+      "o": "text",
+      "t": "unique pattern",
+      "x": 540,
+      "y": 1250,
+      "size": 76,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "The sensor reads that pattern, using light, or tiny electric charges, or sound.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1000,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 500,
+      "h": 200,
+      "fill": "gray"
+     },
+     {
+      "o": "fingerprint",
+      "x": 540,
+      "y": 760,
+      "s": 0.9,
+      "at": 0.2
+     },
+     {
+      "o": "text",
+      "t": "light · charge · sound",
+      "x": 540,
+      "y": 1250,
+      "size": 70,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "It turns key points into a pattern of numbers, and compares them to what it saved when you set it up.",
+    "items": [
+     {
+      "o": "fingerprint",
+      "x": 300,
+      "y": 860,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       430,
+       860
+      ],
+      "to": [
+       600,
+       860
+      ],
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "0110<br>1011<br>0101",
+      "x": 790,
+      "y": 760,
+      "size": 64,
+      "at": 0.4,
+      "w": 300
+     },
+     {
+      "o": "check",
+      "x": 540,
+      "y": 1250,
+      "s": 1.0,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "And on most phones, this stays on the device. It is not uploaded as a photo of your finger.",
+    "items": [
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.05
+     },
+     {
+      "o": "lock",
+      "x": 540,
+      "y": 880,
+      "s": 0.6,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "stays on your phone",
+      "x": 540,
+      "y": 1350,
+      "size": 70,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a fingerprint sensor work? 👆 #shorts",
+    "description": "Your fingertip has a unique pattern of ridges and valleys. The sensor reads it with light, tiny electric charges or ultrasound, turns key points into numbers and compares them with what was saved – usually on the device itself.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "fingerprint sensor",
+     "how it works",
+     "biometrics",
+     "smartphone",
+     "technology explained",
+     "security",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Fingerprint or face unlock? 👆",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How a fingerprint sensor knows your finger 👆 #techtok #explained #tech",
+    "title": "Fingerprint unlock 👆",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s38",
+  "file": "SlimBit-Short38-Leap-Years",
+  "date": "2027-01-11",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 38,
+  "cover": {
+   "t": 1.6,
+   "title": "Why February has <span class=\"g\">29 days</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Why does February sometimes have twenty nine days?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Why leap years?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05,
+      "w": 500,
+      "h": 500,
+      "fill": "white",
+      "solid": true
+     },
+     {
+      "o": "text",
+      "t": "29",
+      "x": 540,
+      "y": 760,
+      "size": 260,
+      "at": 0.3,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "One trip around the Sun takes not three hundred sixty five days, but about three hundred sixty five and a quarter.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.1,
+      "d": 700
+     },
+     {
+      "o": "globe",
+      "x": 890,
+      "y": 900,
+      "s": 0.3,
+      "at": 0.2,
+      "move": [
+       [
+        0.2,
+        890,
+        900
+       ],
+       [
+        0.9,
+        540,
+        550
+       ]
+      ]
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1330,
+      "to": 365.25,
+      "at": 0.45,
+      "size": 150,
+      "dec": 2,
+      "suffix": " days"
+     }
+    ]
+   },
+   {
+    "say": "After four years, those quarters add up to one extra day. So we add February twenty ninth.",
+    "items": [
+     {
+      "o": "text",
+      "t": "¼ + ¼ + ¼ + ¼",
+      "x": 540,
+      "y": 700,
+      "size": 110,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       540,
+       880
+      ],
+      "to": [
+       540,
+       1020
+      ],
+      "at": 0.35
+     },
+     {
+      "o": "text",
+      "t": "= 1 day",
+      "x": 540,
+      "y": 1080,
+      "size": 120,
+      "at": 0.45,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "But it is a tiny bit less than a quarter. So years like nineteen hundred skipped the leap day, but two thousand did not.",
+    "items": [
+     {
+      "o": "text",
+      "t": "1900 ✗",
+      "x": 300,
+      "y": 800,
+      "size": 110,
+      "at": 0.15,
+      "color": "red",
+      "w": 420
+     },
+     {
+      "o": "text",
+      "t": "2000 ✓",
+      "x": 780,
+      "y": 800,
+      "size": 110,
+      "at": 0.35,
+      "color": "green",
+      "w": 420
+     },
+     {
+      "o": "text",
+      "t": "every 400 years",
+      "x": 540,
+      "y": 1100,
+      "size": 72,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why does February have 29 days sometimes? 📅 #shorts",
+    "description": "A year (one orbit around the Sun) is about 365.25 days. Every four years the quarters add up to one extra day: February 29. Because it is slightly less than a quarter, century years skip the leap day unless they are divisible by 400 (1900 no, 2000 yes).\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "leap year",
+     "february 29",
+     "calendar",
+     "science explained",
+     "astronomy",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you know someone born on February 29? 📅",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why February has 29 days sometimes 📅 #science #learnontiktok #funfacts",
+    "title": "Why leap years? 📅",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s39",
+  "file": "SlimBit-Short39-What-Is-A-CPU-Core",
+  "date": "2027-01-12",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 39,
+  "cover": {
+   "t": 1.6,
+   "title": "What is a <span class=\"g\">CPU core?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Your PC says eight cores. But what is a core?",
+    "items": [
+     {
+      "o": "title",
+      "t": "What is a CPU core?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "cpu",
+      "x": 540,
+      "y": 950,
+      "s": 1.8,
+      "at": 0.1
+     }
+    ]
+   },
+   {
+    "say": "Think of a core as one worker who can do one job at a time, very, very fast.",
+    "items": [
+     {
+      "o": "person",
+      "x": 540,
+      "y": 950,
+      "s": 1.3,
+      "at": 0.05,
+      "color": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 800,
+      "y": 1100,
+      "s": 0.7,
+      "at": 0.3,
+      "w": 200,
+      "h": 160,
+      "fill": "yellow"
+     },
+     {
+      "o": "text",
+      "t": "one worker",
+      "x": 540,
+      "y": 1380,
+      "size": 76,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "More cores means more workers. They can handle lots of jobs at the same time.",
+    "items": [
+     {
+      "o": "person",
+      "x": 200,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.05,
+      "color": "orange"
+     },
+     {
+      "o": "person",
+      "x": 430,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.13,
+      "color": "blue"
+     },
+     {
+      "o": "person",
+      "x": 660,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.21000000000000002,
+      "color": "green"
+     },
+     {
+      "o": "person",
+      "x": 890,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.29,
+      "color": "purple"
+     },
+     {
+      "o": "text",
+      "t": "more cores = more at once",
+      "x": 540,
+      "y": 1380,
+      "size": 66,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "But many games mostly use a few workers. Then it matters more how fast each one is.",
+    "items": [
+     {
+      "o": "gamepad",
+      "x": 540,
+      "y": 760,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "person",
+      "x": 380,
+      "y": 1150,
+      "s": 0.8,
+      "at": 0.2,
+      "color": "orange"
+     },
+     {
+      "o": "person",
+      "x": 700,
+      "y": 1150,
+      "s": 0.8,
+      "at": 0.25,
+      "color": "blue",
+      "wave": true
+     },
+     {
+      "o": "text",
+      "t": "speed per core matters",
+      "x": 540,
+      "y": 1450,
+      "size": 64,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "What is a CPU core? 🧠 Explained simply #shorts",
+    "description": "A core is like one worker that does one job at a time, very fast. More cores = more jobs at the same time. Many games mostly use a few cores, so the speed of each core matters too.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #pcbuild #explained",
+    "tags": [
+     "cpu core",
+     "what is a cpu",
+     "processor",
+     "pc explained",
+     "gaming pc",
+     "tech explained",
+     "computer basics",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many cores does your PC have? 👇",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "What is a CPU core? 🧠 #techtok #pcbuild #explained",
+    "title": "CPU core explained 🧠",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s40",
+  "file": "SlimBit-Short40-SlimSort-Keys",
+  "date": "2027-01-13",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 40,
+  "cover": {
+   "t": 1.6,
+   "title": "1,000 photos in <span class=\"g\">10 minutes</span>",
+   "sub": "SlimSort",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Thousands of photos, and not a single folder.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Thousands of photos…",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "photo",
+      "x": 250,
+      "y": 650,
+      "s": 0.8,
+      "at": 0.05,
+      "r": -10,
+      "seed": 200
+     },
+     {
+      "o": "photo",
+      "x": 540,
+      "y": 650,
+      "s": 0.8,
+      "at": 0.1,
+      "r": -6,
+      "seed": 201
+     },
+     {
+      "o": "photo",
+      "x": 830,
+      "y": 650,
+      "s": 0.8,
+      "at": 0.15000000000000002,
+      "r": -2,
+      "seed": 202
+     },
+     {
+      "o": "photo",
+      "x": 250,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.2,
+      "r": 2,
+      "seed": 203
+     },
+     {
+      "o": "photo",
+      "x": 540,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.25,
+      "r": 6,
+      "seed": 204
+     },
+     {
+      "o": "photo",
+      "x": 830,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.3,
+      "r": 10,
+      "seed": 205
+     }
+    ]
+   },
+   {
+    "say": "In SlimSort, every folder gets a key. One for family, two for holiday, three for nature.",
+    "items": [
+     {
+      "o": "key",
+      "label": "1",
+      "x": 287.0,
+      "y": 700,
+      "s": 1.15,
+      "at": 0.12,
+      "press": [
+       0.4,
+       0.55,
+       0.7
+      ]
+     },
+     {
+      "o": "text",
+      "t": "+",
+      "x": 413.5,
+      "y": 631.0,
+      "size": 90,
+      "at": 0.12,
+      "w": 100
+     },
+     {
+      "o": "key",
+      "label": "2",
+      "x": 540.0,
+      "y": 700,
+      "s": 1.15,
+      "at": 0.18,
+      "press": [
+       0.4,
+       0.55,
+       0.7
+      ]
+     },
+     {
+      "o": "text",
+      "t": "+",
+      "x": 666.5,
+      "y": 631.0,
+      "size": 90,
+      "at": 0.18,
+      "w": 100
+     },
+     {
+      "o": "key",
+      "label": "3",
+      "x": 793.0,
+      "y": 700,
+      "s": 1.15,
+      "at": 0.24,
+      "press": [
+       0.4,
+       0.55,
+       0.7
+      ]
+     },
+     {
+      "o": "folder",
+      "x": 260,
+      "y": 1100,
+      "s": 0.7,
+      "at": 0.4,
+      "label": "Family"
+     },
+     {
+      "o": "folder",
+      "x": 540,
+      "y": 1100,
+      "s": 0.7,
+      "at": 0.55,
+      "label": "Holiday",
+      "color": "blue"
+     },
+     {
+      "o": "folder",
+      "x": 820,
+      "y": 1100,
+      "s": 0.7,
+      "at": 0.7,
+      "label": "Nature",
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "Press a key, the photo moves, and the next one appears. About a thousand photos in ten minutes.",
+    "items": [
+     {
+      "o": "img",
+      "src": "ss-sort",
+      "x": 540,
+      "y": 820,
+      "w": 960,
+      "h": 540,
+      "at": 0.05,
+      "r": -1.5
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1180,
+      "to": 1000,
+      "at": 0.45,
+      "size": 170,
+      "suffix": " photos"
+     }
+    ]
+   },
+   {
+    "say": "Burst shots are compared side by side, and it suggests the sharpest one.",
+    "items": [
+     {
+      "o": "img",
+      "src": "ss-compare",
+      "x": 540,
+      "y": 820,
+      "w": 960,
+      "h": 540,
+      "at": 0.05,
+      "r": -1.5
+     },
+     {
+      "o": "check",
+      "x": 820,
+      "y": 640,
+      "s": 1.0,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "SlimSort is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-ss",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimSort",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Sort 1,000 photos in 10 minutes 📸 #shorts",
+    "description": "SlimSort: every folder gets a key. Press it, the photo moves, the next one appears – about 1,000 photos in 10 minutes. Burst shots are compared side by side.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#photography #organization #productivity",
+    "tags": [
+     "SlimSort",
+     "sort photos",
+     "photo organizer",
+     "organize photos",
+     "burst photos",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How many unsorted photos do you have? 😅",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Sort 1,000 photos in 10 minutes 📸 SlimSort – free (link in bio) #photography #organization #techtok",
+    "title": "1,000 photos, 10 min 📸",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s41",
+  "file": "SlimBit-Short41-How-Solar-Panels-Work",
+  "date": "2027-01-14",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 41,
+  "cover": {
+   "t": 1.6,
+   "title": "How sunlight becomes <span class=\"g\">electricity</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "How does a solar panel turn sunlight into electricity, with no moving parts?",
+    "items": [
+     {
+      "o": "title",
+      "t": "How solar panels work",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "sun",
+      "x": 300,
+      "y": 600,
+      "s": 1.0,
+      "at": 0.05,
+      "spin": 10
+     },
+     {
+      "o": "rect",
+      "x": 600,
+      "y": 1050,
+      "s": 1.2,
+      "at": 0.2,
+      "w": 600,
+      "h": 340,
+      "fill": "blue",
+      "r": -12
+     }
+    ]
+   },
+   {
+    "say": "Sunlight is made of tiny packets of energy, called photons.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 250,
+      "y": 700,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 450,
+      "y": 760,
+      "s": 0.3,
+      "at": 0.2,
+      "d": 60,
+      "fill": "yellow",
+      "solid": true
+     },
+     {
+      "o": "circle",
+      "x": 570,
+      "y": 820,
+      "s": 0.3,
+      "at": 0.27,
+      "d": 60,
+      "fill": "yellow",
+      "solid": true
+     },
+     {
+      "o": "circle",
+      "x": 690,
+      "y": 880,
+      "s": 0.3,
+      "at": 0.34,
+      "d": 60,
+      "fill": "yellow",
+      "solid": true
+     },
+     {
+      "o": "circle",
+      "x": 810,
+      "y": 940,
+      "s": 0.3,
+      "at": 0.41000000000000003,
+      "d": 60,
+      "fill": "yellow",
+      "solid": true
+     },
+     {
+      "o": "text",
+      "t": "photons",
+      "x": 640,
+      "y": 1200,
+      "size": 80,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "When they hit the silicon in the panel, they knock tiny electrons loose.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1000,
+      "s": 1.2,
+      "at": 0.05,
+      "w": 700,
+      "h": 260,
+      "fill": "blue"
+     },
+     {
+      "o": "circle",
+      "x": 540,
+      "y": 700,
+      "s": 0.3,
+      "at": 0.15,
+      "d": 60,
+      "fill": "yellow",
+      "solid": true,
+      "move": [
+       [
+        0.15,
+        540,
+        600
+       ],
+       [
+        0.4,
+        540,
+        900
+       ]
+      ]
+     },
+     {
+      "o": "circle",
+      "x": 540,
+      "y": 960,
+      "s": 0.25,
+      "at": 0.45,
+      "d": 60,
+      "fill": "green",
+      "solid": true,
+      "move": [
+       [
+        0.45,
+        540,
+        960
+       ],
+       [
+        0.9,
+        860,
+        760
+       ]
+      ]
+     },
+     {
+      "o": "text",
+      "t": "electron free!",
+      "x": 540,
+      "y": 1300,
+      "size": 70,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "The panel is built so those electrons can only flow one way. Flowing electrons are electricity.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 600,
+      "h": 220,
+      "fill": "blue"
+     },
+     {
+      "o": "arrow",
+      "from": [
+       260,
+       1050
+      ],
+      "to": [
+       820,
+       1050
+      ],
+      "at": 0.3,
+      "color": "green",
+      "sw": 10
+     },
+     {
+      "o": "bolt",
+      "x": 540,
+      "y": 1300,
+      "s": 0.7,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How do solar panels make electricity? ☀️ #shorts",
+    "description": "Sunlight is made of photons. When they hit the silicon in a solar cell, they knock electrons loose. The cell is built so the electrons can only flow one way – and flowing electrons are electric current.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "solar panel",
+     "how solar works",
+     "photovoltaic",
+     "renewable energy",
+     "science explained",
+     "physics",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Would you put solar panels on your roof? ☀️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How sunlight becomes electricity ☀️ #science #learnontiktok #explained",
+    "title": "How solar panels work ☀️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s42",
+  "file": "SlimBit-Short42-Why-Sea-Salty",
+  "date": "2027-01-15",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 42,
+  "cover": {
+   "t": 1.6,
+   "title": "Why is the sea <span class=\"g\">salty?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Rivers are not salty, so why is the sea?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Why is the sea salty?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1050,
+      "s": 1.5,
+      "at": 0.1
+     },
+     {
+      "o": "sun",
+      "x": 820,
+      "y": 600,
+      "s": 0.8,
+      "at": 0.3
+     }
+    ]
+   },
+   {
+    "say": "Rain slowly wears away rocks, and picks up tiny amounts of minerals and salt.",
+    "items": [
+     {
+      "o": "cloud",
+      "x": 540,
+      "y": 560,
+      "s": 1.1,
+      "at": 0.05
+     },
+     {
+      "o": "drop",
+      "x": 380,
+      "y": 760,
+      "s": 0.25,
+      "at": 0.2,
+      "move": [
+       [
+        0.2,
+        380,
+        700
+       ],
+       [
+        0.7,
+        380,
+        980
+       ]
+      ]
+     },
+     {
+      "o": "drop",
+      "x": 490,
+      "y": 760,
+      "s": 0.25,
+      "at": 0.25,
+      "move": [
+       [
+        0.25,
+        490,
+        700
+       ],
+       [
+        0.7,
+        490,
+        980
+       ]
+      ]
+     },
+     {
+      "o": "drop",
+      "x": 600,
+      "y": 760,
+      "s": 0.25,
+      "at": 0.30000000000000004,
+      "move": [
+       [
+        0.30000000000000004,
+        600,
+        700
+       ],
+       [
+        0.7,
+        600,
+        980
+       ]
+      ]
+     },
+     {
+      "o": "drop",
+      "x": 710,
+      "y": 760,
+      "s": 0.25,
+      "at": 0.35000000000000003,
+      "move": [
+       [
+        0.35000000000000003,
+        710,
+        700
+       ],
+       [
+        0.7,
+        710,
+        980
+       ]
+      ]
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1100,
+      "s": 1.0,
+      "at": 0.25,
+      "w": 600,
+      "h": 160,
+      "fill": "gray"
+     }
+    ]
+   },
+   {
+    "say": "Rivers carry that salt into the sea, for millions of years.",
+    "items": [
+     {
+      "o": "line",
+      "x": 540,
+      "y": 900,
+      "s": 1,
+      "at": 0.05,
+      "x1": -400,
+      "y1": -150,
+      "x2": 300,
+      "y2": 100,
+      "color": "blue",
+      "sw": 40
+     },
+     {
+      "o": "water",
+      "x": 700,
+      "y": 1200,
+      "s": 1.0,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "millions of years",
+      "x": 540,
+      "y": 1450,
+      "size": 70,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "The sun evaporates the water, but the salt stays behind. So the sea keeps getting salty.",
+    "items": [
+     {
+      "o": "water",
+      "x": 540,
+      "y": 1100,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "sun",
+      "x": 780,
+      "y": 560,
+      "s": 0.8,
+      "at": 0.1
+     },
+     {
+      "o": "arrow",
+      "from": [
+       400,
+       980
+      ],
+      "to": [
+       400,
+       700
+      ],
+      "at": 0.35,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "water goes up",
+      "x": 400,
+      "y": 600,
+      "size": 60,
+      "at": 0.4,
+      "w": 400
+     },
+     {
+      "o": "text",
+      "t": "salt stays",
+      "x": 540,
+      "y": 1320,
+      "size": 76,
+      "at": 0.55,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why is the sea salty? 🌊 #shorts",
+    "description": "Rain slowly wears away rocks and picks up tiny amounts of minerals and salt. Rivers carry it to the sea for millions of years. The sun evaporates the water, but the salt stays behind.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "why is the sea salty",
+     "ocean",
+     "science explained",
+     "geography",
+     "nature",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🌊",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why is the sea salty? 🌊 #science #learnontiktok #explained",
+    "title": "Why the sea is salty 🌊",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s43",
+  "file": "SlimBit-Short43-Strong-Passwords",
+  "date": "2027-01-16",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 43,
+  "cover": {
+   "t": 1.6,
+   "title": "Why <span class=\"g\">longer</span> passwords win",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Which password is harder to crack? A short weird one, or a long simple one?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Which is safer?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "Tr0b!",
+      "x": 540,
+      "y": 600,
+      "size": 110,
+      "at": 0.15,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "vs",
+      "x": 540,
+      "y": 780,
+      "size": 70,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "purple-tiger-river",
+      "x": 540,
+      "y": 900,
+      "size": 90,
+      "at": 0.4,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "Computers can try billions of guesses per second.",
+    "items": [
+     {
+      "o": "monitor",
+      "x": 540,
+      "y": 850,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1250,
+      "to": 1000000000,
+      "at": 0.25,
+      "size": 120,
+      "suffix": " / s",
+      "dur": 1.8
+     }
+    ]
+   },
+   {
+    "say": "Every extra character multiplies the possibilities. Eight lowercase letters give about two hundred billion options.",
+    "items": [
+     {
+      "o": "text",
+      "t": "8 letters",
+      "x": 540,
+      "y": 650,
+      "size": 90,
+      "at": 0.05
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 800,
+      "to": 209000000000,
+      "at": 0.25,
+      "size": 110
+     },
+     {
+      "o": "text",
+      "t": "cracked fast",
+      "x": 540,
+      "y": 1050,
+      "size": 70,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "Twelve letters already give about ninety five quadrillion. Length beats strange symbols.",
+    "items": [
+     {
+      "o": "text",
+      "t": "12 letters",
+      "x": 540,
+      "y": 650,
+      "size": 90,
+      "at": 0.05
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 720,
+      "to": 95,
+      "at": 0.2,
+      "size": 220
+     },
+     {
+      "o": "text",
+      "t": "quadrillion",
+      "x": 540,
+      "y": 980,
+      "size": 90,
+      "at": 0.35
+     },
+     {
+      "o": "lock",
+      "x": 540,
+      "y": 1300,
+      "s": 0.8,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "So use long passphrases, a different one everywhere, and a password manager to remember them.",
+    "items": [
+     {
+      "o": "check",
+      "x": 230,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "long",
+      "x": 230,
+      "y": 940,
+      "size": 58,
+      "at": 0.1,
+      "w": 290
+     },
+     {
+      "o": "check",
+      "x": 540,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.25
+     },
+     {
+      "o": "text",
+      "t": "different",
+      "x": 540,
+      "y": 940,
+      "size": 58,
+      "at": 0.3,
+      "w": 290
+     },
+     {
+      "o": "check",
+      "x": 850,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.45
+     },
+     {
+      "o": "text",
+      "t": "manager",
+      "x": 850,
+      "y": 940,
+      "size": 58,
+      "at": 0.5,
+      "w": 290
+     }
+    ]
+   },
+   {
+    "say": "Follow for more tech tips.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "more tech tips",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why longer passwords beat weird ones 🔐 #shorts",
+    "description": "Computers can try billions of guesses per second. Every extra character multiplies the options: 8 lowercase letters ≈ 209 billion, 12 lowercase letters ≈ 95 quadrillion. Use long passphrases, a different one everywhere, and a password manager.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#cybersecurity #tech #explained",
+    "tags": [
+     "password security",
+     "strong password",
+     "passphrase",
+     "cyber security",
+     "online safety",
+     "tech tips",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "How long is your password? 🔐 (don’t post it 😅)",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why longer passwords win 🔐 #cybersecurity #techtok #explained",
+    "title": "Long passwords win 🔐",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s44",
+  "file": "SlimBit-Short44-SlimClick-Presenter",
+  "date": "2027-01-17",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 44,
+  "cover": {
+   "t": 1.6,
+   "title": "Your phone is your <span class=\"g\">clicker</span>",
+   "sub": "SlimClick",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Presenting tomorrow? Leave the laptop on the table.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Presenting tomorrow?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "person",
+      "x": 380,
+      "y": 1000,
+      "s": 1.2,
+      "at": 0.05,
+      "wave": true
+     },
+     {
+      "o": "laptop",
+      "x": 780,
+      "y": 1100,
+      "s": 0.8,
+      "at": 0.2
+     }
+    ]
+   },
+   {
+    "say": "With SlimClick, your phone becomes the remote. Just scan the QR code, no app needed.",
+    "items": [
+     {
+      "o": "qr",
+      "x": 300,
+      "y": 880,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       480,
+       880
+      ],
+      "to": [
+       620,
+       880
+      ],
+      "at": 0.3
+     },
+     {
+      "o": "img",
+      "src": "sc-20-phone-remote",
+      "x": 790,
+      "y": 900,
+      "w": 300,
+      "h": 620,
+      "at": 0.35,
+      "r": 3
+     }
+    ]
+   },
+   {
+    "say": "Next slide, back, a laser pointer, and a spotlight, right from your hand.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sc-22-phone-laser",
+      "x": 540,
+      "y": 860,
+      "w": 380,
+      "h": 790,
+      "at": 0.05,
+      "r": -2
+     },
+     {
+      "o": "arrow",
+      "from": [
+       880,
+       1200
+      ],
+      "to": [
+       720,
+       1050
+      ],
+      "at": 0.5,
+      "color": "red",
+      "bend": -0.4
+     }
+    ]
+   },
+   {
+    "say": "And a timer that only you can see, so you never run out of time.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sc-24-phone-timer",
+      "x": 540,
+      "y": 860,
+      "w": 380,
+      "h": 790,
+      "at": 0.05,
+      "r": 2
+     },
+     {
+      "o": "clock",
+      "x": 860,
+      "y": 520,
+      "s": 0.6,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "SlimClick is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-sc",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimClick",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your phone is your presentation clicker 📱 #shorts",
+    "description": "SlimClick turns your phone into a presentation remote: next/back, laser pointer, spotlight and a timer only you see. Scan the QR code – no app needed.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimClick/\n\n#presentation #school #studytips",
+    "tags": [
+     "SlimClick",
+     "presentation remote",
+     "phone as clicker",
+     "powerpoint",
+     "presentation tips",
+     "school",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "When is your next presentation? 😬",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Your phone is your clicker 📱 SlimClick – free (link in bio) #presentation #studytok #school",
+    "title": "Phone = clicker 📱",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s45",
+  "file": "SlimBit-Short45-Why-Phones-Get-Hot",
+  "date": "2027-01-18",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 45,
+  "cover": {
+   "t": 1.6,
+   "title": "Why your phone gets <span class=\"r\">hot</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Why does your phone get hot, and why does it suddenly get slow?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Hot phone?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 950,
+      "s": 1.5,
+      "at": 0.1,
+      "screen": "red",
+      "shake": 3
+     },
+     {
+      "o": "thermo",
+      "x": 860,
+      "y": 900,
+      "s": 0.8,
+      "at": 0.35,
+      "level": 0.9
+     }
+    ]
+   },
+   {
+    "say": "The processor does billions of calculations every second, and that work makes heat.",
+    "items": [
+     {
+      "o": "cpu",
+      "x": 540,
+      "y": 900,
+      "s": 1.4,
+      "at": 0.05,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "work = heat",
+      "x": 540,
+      "y": 1300,
+      "size": 80,
+      "at": 0.4,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "Games, video calls, charging and sunshine all add up.",
+    "items": [
+     {
+      "o": "gamepad",
+      "x": 280,
+      "y": 760,
+      "s": 0.6,
+      "at": 0.05
+     },
+     {
+      "o": "bolt",
+      "x": 780,
+      "y": 760,
+      "s": 0.6,
+      "at": 0.2
+     },
+     {
+      "o": "sun",
+      "x": 280,
+      "y": 1140,
+      "s": 0.6,
+      "at": 0.35
+     },
+     {
+      "o": "camera",
+      "x": 780,
+      "y": 1140,
+      "s": 0.5,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "To protect itself, the phone slows the processor down. That is why it lags when it is hot.",
+    "items": [
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05
+     },
+     {
+      "o": "clock",
+      "x": 540,
+      "y": 900,
+      "s": 0.5,
+      "at": 0.3,
+      "speed": 0.3
+     },
+     {
+      "o": "text",
+      "t": "slow = protection",
+      "x": 540,
+      "y": 1300,
+      "size": 76,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "So take off a thick case while gaming, and do not charge it under your pillow or in the sun.",
+    "items": [
+     {
+      "o": "check",
+      "x": 300,
+      "y": 850,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "case off",
+      "x": 300,
+      "y": 1000,
+      "size": 62,
+      "at": 0.1,
+      "w": 360
+     },
+     {
+      "o": "cross",
+      "x": 780,
+      "y": 850,
+      "s": 0.9,
+      "at": 0.35
+     },
+     {
+      "o": "text",
+      "t": "no pillow, no sun",
+      "x": 780,
+      "y": 1000,
+      "size": 58,
+      "at": 0.4,
+      "w": 380
+     }
+    ]
+   },
+   {
+    "say": "Follow for more tech tips.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "more tech tips",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why your phone gets hot – and slow 🔥 #shorts",
+    "description": "The processor turns work into heat. Games, video calls, charging and sun add up. To protect itself, the phone slows the processor down (thermal throttling). Take off thick cases while gaming and don’t charge under a pillow or in the sun.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained",
+    "tags": [
+     "phone overheating",
+     "thermal throttling",
+     "hot phone",
+     "smartphone tips",
+     "tech explained",
+     "battery",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Does your phone get hot while gaming? 🔥",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why your phone gets hot – and slow 🔥 #techtok #smartphone #explained",
+    "title": "Why phones get hot 🔥",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s46",
+  "file": "SlimBit-Short46-How-Bluetooth-Works",
+  "date": "2027-01-19",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 46,
+  "cover": {
+   "t": 1.6,
+   "title": "How <span class=\"g\">Bluetooth</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Your earbuds talk to your phone with no cable. How?",
+    "items": [
+     {
+      "o": "title",
+      "t": "How Bluetooth works",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "phone",
+      "x": 300,
+      "y": 950,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "waves",
+      "x": 420,
+      "y": 900,
+      "at": 0.2,
+      "n": 4,
+      "color": "blue",
+      "s": 1.1
+     },
+     {
+      "o": "circle",
+      "x": 820,
+      "y": 900,
+      "s": 0.9,
+      "at": 0.35,
+      "d": 150,
+      "fill": "white",
+      "solid": true
+     }
+    ]
+   },
+   {
+    "say": "Bluetooth is a short range radio, using the same band as many Wi-Fi networks.",
+    "items": [
+     {
+      "o": "router",
+      "x": 300,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.05
+     },
+     {
+      "o": "phone",
+      "x": 780,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.2
+     },
+     {
+      "o": "text",
+      "t": "2.4 GHz",
+      "x": 540,
+      "y": 650,
+      "size": 110,
+      "at": 0.35,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "same band",
+      "x": 540,
+      "y": 1300,
+      "size": 72,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "To avoid getting in each other's way, classic Bluetooth jumps between seventy nine channels, sixteen hundred times a second.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 160,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.05,
+      "w": 60,
+      "h": 60,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 270,
+      "y": 860,
+      "s": 0.5,
+      "at": 0.1,
+      "w": 60,
+      "h": 60,
+      "fill": "blue"
+     },
+     {
+      "o": "rect",
+      "x": 380,
+      "y": 720,
+      "s": 0.5,
+      "at": 0.15000000000000002,
+      "w": 60,
+      "h": 60,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 490,
+      "y": 930,
+      "s": 0.5,
+      "at": 0.2,
+      "w": 60,
+      "h": 60,
+      "fill": "blue"
+     },
+     {
+      "o": "rect",
+      "x": 600,
+      "y": 790,
+      "s": 0.5,
+      "at": 0.25,
+      "w": 60,
+      "h": 60,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 710,
+      "y": 1000,
+      "s": 0.5,
+      "at": 0.3,
+      "w": 60,
+      "h": 60,
+      "fill": "blue"
+     },
+     {
+      "o": "rect",
+      "x": 820,
+      "y": 860,
+      "s": 0.5,
+      "at": 0.35000000000000003,
+      "w": 60,
+      "h": 60,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 930,
+      "y": 720,
+      "s": 0.5,
+      "at": 0.4,
+      "w": 60,
+      "h": 60,
+      "fill": "blue"
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 650,
+      "to": 1600,
+      "at": 0.3,
+      "size": 170,
+      "suffix": " / s"
+     }
+    ]
+   },
+   {
+    "say": "Both devices know the same jumping pattern, so they always meet on the right channel.",
+    "items": [
+     {
+      "o": "phone",
+      "x": 330,
+      "y": 950,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "circle",
+      "x": 780,
+      "y": 950,
+      "s": 0.8,
+      "at": 0.15,
+      "d": 150,
+      "fill": "white",
+      "solid": true
+     },
+     {
+      "o": "arrow",
+      "from": [
+       430,
+       820
+      ],
+      "to": [
+       690,
+       820
+      ],
+      "at": 0.35,
+      "color": "green",
+      "bend": 0.4
+     },
+     {
+      "o": "text",
+      "t": "same pattern",
+      "x": 540,
+      "y": 1300,
+      "size": 76,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does Bluetooth work? 🎧 #shorts",
+    "description": "Bluetooth is short-range radio in the 2.4 GHz band, like many Wi-Fi networks. To avoid interference, classic Bluetooth hops between 79 channels 1,600 times per second – both devices follow the same pattern.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "how bluetooth works",
+     "bluetooth",
+     "wireless",
+     "earbuds",
+     "technology explained",
+     "tech facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know it jumps 1,600 times a second? 🎧",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How Bluetooth works 🎧 #techtok #explained #techfacts",
+    "title": "How Bluetooth works 🎧",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s47",
+  "file": "SlimBit-Short47-Lightning-Thunder",
+  "date": "2027-01-20",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 47,
+  "cover": {
+   "t": 1.6,
+   "title": "How far away is the <span class=\"g\">storm?</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "You see the lightning first, and hear the thunder later. Why?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Lightning first, why?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "cloud",
+      "x": 540,
+      "y": 600,
+      "s": 1.4,
+      "at": 0.05,
+      "fill": "gray"
+     },
+     {
+      "o": "bolt",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.25,
+      "color": "yellow",
+      "sfx": "pop"
+     },
+     {
+      "o": "house",
+      "x": 540,
+      "y": 1280,
+      "s": 0.9,
+      "at": 0.35
+     }
+    ]
+   },
+   {
+    "say": "Light is incredibly fast. It reaches you almost instantly.",
+    "items": [
+     {
+      "o": "bolt",
+      "x": 300,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       420,
+       850
+      ],
+      "to": [
+       900,
+       850
+      ],
+      "at": 0.2,
+      "color": "yellow",
+      "sw": 10
+     },
+     {
+      "o": "text",
+      "t": "300,000 km per second",
+      "x": 540,
+      "y": 1150,
+      "size": 66,
+      "at": 0.35
+     }
+    ]
+   },
+   {
+    "say": "Sound is much slower. It needs about three seconds for one kilometer.",
+    "items": [
+     {
+      "o": "speaker",
+      "x": 300,
+      "y": 850,
+      "s": 0.9,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       420,
+       850
+      ],
+      "to": [
+       600,
+       850
+      ],
+      "at": 0.3,
+      "color": "blue"
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1000,
+      "to": 3,
+      "at": 0.4,
+      "size": 200,
+      "suffix": " s"
+     },
+     {
+      "o": "text",
+      "t": "= 1 km",
+      "x": 540,
+      "y": 1260,
+      "size": 100,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "So count the seconds between flash and thunder, and divide by three. That is the distance in kilometers.",
+    "items": [
+     {
+      "o": "text",
+      "t": "9 seconds",
+      "x": 540,
+      "y": 650,
+      "size": 110,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "÷ 3",
+      "x": 540,
+      "y": 850,
+      "size": 110,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "= 3 km",
+      "x": 540,
+      "y": 1050,
+      "size": 130,
+      "at": 0.5,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How far away is the storm? ⚡ #shorts",
+    "description": "Light reaches you almost instantly, sound needs about 3 seconds per kilometer. Count the seconds between flash and thunder and divide by 3 – that is the distance in kilometers.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "lightning",
+     "thunder",
+     "storm distance",
+     "speed of sound",
+     "science explained",
+     "physics",
+     "fun facts",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Do you count the seconds too? ⚡",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How far away is the storm? ⚡ #science #learnontiktok #explained",
+    "title": "How far is the storm? ⚡",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s48",
+  "file": "SlimBit-Short48-SlimManager-Boost",
+  "date": "2027-01-21",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 48,
+  "cover": {
+   "t": 1.6,
+   "title": "Game Boost in <span class=\"g\">3 levels</span>",
+   "sub": "SlimManager",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Before you even start your game, your PC is already busy.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Your PC is busy",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "monitor",
+      "x": 540,
+      "y": 850,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "cloud sync",
+      "x": 540,
+      "y": 1150,
+      "size": 58,
+      "at": 0.25
+     },
+     {
+      "o": "text",
+      "t": "updaters",
+      "x": 540,
+      "y": 1235,
+      "size": 58,
+      "at": 0.35
+     },
+     {
+      "o": "text",
+      "t": "helpers",
+      "x": 540,
+      "y": 1320,
+      "size": 58,
+      "at": 0.45
+     },
+     {
+      "o": "text",
+      "t": "…",
+      "x": 540,
+      "y": 1405,
+      "size": 58,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "SlimManager's Game Boost freezes that clutter, so your game gets the power.",
+    "items": [
+     {
+      "o": "bolt",
+      "x": 540,
+      "y": 820,
+      "s": 1.4,
+      "at": 0.05,
+      "pulse": 0.04
+     },
+     {
+      "o": "snow",
+      "x": 300,
+      "y": 1150,
+      "s": 0.6,
+      "at": 0.3
+     },
+     {
+      "o": "snow",
+      "x": 780,
+      "y": 1150,
+      "s": 0.6,
+      "at": 0.4
+     },
+     {
+      "o": "text",
+      "t": "clutter: frozen",
+      "x": 540,
+      "y": 1350,
+      "size": 70,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Choose standard, strong, or extreme. Extreme freezes everything except your game.",
+    "items": [
+     {
+      "o": "text",
+      "t": "Standard",
+      "x": 540,
+      "y": 600,
+      "size": 90,
+      "at": 0.05,
+      "color": "green"
+     },
+     {
+      "o": "text",
+      "t": "Strong",
+      "x": 540,
+      "y": 780,
+      "size": 90,
+      "at": 0.25,
+      "color": "orange"
+     },
+     {
+      "o": "text",
+      "t": "Extreme",
+      "x": 540,
+      "y": 960,
+      "size": 90,
+      "at": 0.45,
+      "color": "red"
+     },
+     {
+      "o": "img",
+      "src": "sm-boost-app",
+      "x": 540,
+      "y": 1300,
+      "w": 700,
+      "h": 390,
+      "at": 0.6,
+      "r": 2
+     }
+    ]
+   },
+   {
+    "say": "Discord and music keep running. And after the game, everything goes back to normal.",
+    "items": [
+     {
+      "o": "check",
+      "x": 300,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "Discord",
+      "x": 300,
+      "y": 1000,
+      "size": 62,
+      "at": 0.1,
+      "w": 360
+     },
+     {
+      "o": "check",
+      "x": 780,
+      "y": 850,
+      "s": 1.0,
+      "at": 0.25
+     },
+     {
+      "o": "text",
+      "t": "music",
+      "x": 780,
+      "y": 1000,
+      "size": 62,
+      "at": 0.3,
+      "w": 360
+     },
+     {
+      "o": "text",
+      "t": "↺ back to normal",
+      "x": 540,
+      "y": 1250,
+      "size": 76,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "SlimManager is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-sm",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimManager",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Game Boost in 3 levels ⚡ SlimManager #shorts",
+    "description": "SlimManager Game Boost freezes background clutter so your game gets the power. Standard, Strong or Extreme (everything except your game is frozen). Discord & music keep running; everything returns to normal afterwards.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimManager/\n\n#pcgaming #gamingsetup #pcperformance",
+    "tags": [
+     "SlimManager",
+     "game boost",
+     "game booster",
+     "pc performance",
+     "gaming pc",
+     "fps boost",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Standard, Strong or Extreme? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Game Boost in 3 levels ⚡ SlimManager – free (link in bio) #pcgaming #gamingsetup #techtok",
+    "title": "Game Boost: 3 levels ⚡",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s49",
+  "file": "SlimBit-Short49-How-3D-Printing-Works",
+  "date": "2027-01-22",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 49,
+  "cover": {
+   "t": 1.6,
+   "title": "How a <span class=\"g\">3D printer</span> works",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "How does a 3D printer make a solid object out of nothing?",
+    "items": [
+     {
+      "o": "title",
+      "t": "How 3D printing works",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 950,
+      "s": 1.3,
+      "at": 0.05,
+      "w": 500,
+      "h": 560,
+      "fill": "white",
+      "solid": true
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1080,
+      "s": 0.6,
+      "at": 0.4,
+      "color": "orange"
+     }
+    ]
+   },
+   {
+    "say": "It melts a thin plastic thread, at about two hundred degrees.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 300,
+      "y": 800,
+      "s": 1.0,
+      "at": 0.05,
+      "d": 260
+     },
+     {
+      "o": "line",
+      "x": 540,
+      "y": 800,
+      "s": 1,
+      "at": 0.2,
+      "x1": -110,
+      "y1": 0,
+      "x2": 200,
+      "y2": 0,
+      "sw": 10,
+      "color": "orange"
+     },
+     {
+      "o": "thermo",
+      "x": 860,
+      "y": 850,
+      "s": 0.8,
+      "at": 0.35,
+      "level": 0.9
+     },
+     {
+      "o": "text",
+      "t": "~200 °C",
+      "x": 540,
+      "y": 1150,
+      "size": 90,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "A tiny nozzle draws the first layer, like a hot glue pen.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1150,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 600,
+      "h": 30,
+      "fill": "orange",
+      "solid": true
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 750,
+      "s": 1.0,
+      "at": 0.15,
+      "w": 80,
+      "h": 200,
+      "fill": "gray",
+      "move": [
+       [
+        0.15,
+        300,
+        750
+       ],
+       [
+        0.9,
+        780,
+        750
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "say": "Then it moves up a fraction of a millimeter and draws the next layer on top. Layer by layer.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1200,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 500,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1155,
+      "s": 1.0,
+      "at": 0.15000000000000002,
+      "w": 460,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1110,
+      "s": 1.0,
+      "at": 0.25,
+      "w": 420,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1065,
+      "s": 1.0,
+      "at": 0.35000000000000003,
+      "w": 380,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 1020,
+      "s": 1.0,
+      "at": 0.45,
+      "w": 340,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 975,
+      "s": 1.0,
+      "at": 0.55,
+      "w": 300,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 930,
+      "s": 1.0,
+      "at": 0.6500000000000001,
+      "w": 260,
+      "h": 34,
+      "fill": "orange"
+     },
+     {
+      "o": "text",
+      "t": "0.2 mm per layer",
+      "x": 540,
+      "y": 600,
+      "size": 76,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "After a few hours, hundreds of layers have become a solid object.",
+    "items": [
+     {
+      "o": "star",
+      "x": 540,
+      "y": 900,
+      "s": 1.5,
+      "at": 0.05,
+      "color": "orange"
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 1250,
+      "to": 500,
+      "at": 0.3,
+      "size": 150,
+      "suffix": " layers"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "How does a 3D printer work? 🖨️ #shorts",
+    "description": "A 3D printer melts a thin plastic thread (about 200 °C) and a nozzle draws one layer at a time – each about 0.2 mm – stacking hundreds of layers into a solid object.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "3d printing",
+     "how 3d printers work",
+     "fdm",
+     "maker",
+     "technology explained",
+     "engineering",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What would you print? 🖨️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "How a 3D printer works 🖨️ #techtok #3dprinting #explained",
+    "title": "How 3D printing works 🖨️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s50",
+  "file": "SlimBit-Short50-Deleted-Files",
+  "date": "2027-01-23",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 50,
+  "cover": {
+   "t": 1.6,
+   "title": "Deleted files are <span class=\"r\">not gone</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "When you delete a file, is it really gone?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Deleted = gone?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "trash",
+      "x": 540,
+      "y": 950,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 650,
+      "s": 0.8,
+      "at": 0.3,
+      "w": 200,
+      "h": 260,
+      "fill": "white",
+      "solid": true,
+      "move": [
+       [
+        0.3,
+        540,
+        600
+       ],
+       [
+        0.7,
+        540,
+        850
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "say": "Not right away. The computer just marks the space as free to use.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05,
+      "w": 600,
+      "h": 300,
+      "fill": "sky"
+     },
+     {
+      "o": "text",
+      "t": "FREE",
+      "x": 540,
+      "y": 830,
+      "size": 130,
+      "at": 0.35,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "The data is still there until something new is written over it. That is why recovery tools can sometimes bring files back.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05,
+      "w": 600,
+      "h": 300,
+      "fill": "sky"
+     },
+     {
+      "o": "text",
+      "t": "data still here",
+      "x": 540,
+      "y": 830,
+      "size": 80,
+      "at": 0.2
+     },
+     {
+      "o": "magnifier",
+      "x": 820,
+      "y": 1150,
+      "s": 0.8,
+      "at": 0.5
+     }
+    ]
+   },
+   {
+    "say": "On SSDs, a command called TRIM usually wipes it soon, so recovery is much harder.",
+    "items": [
+     {
+      "o": "ssd",
+      "x": 540,
+      "y": 900,
+      "s": 1.3,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "TRIM",
+      "x": 540,
+      "y": 1150,
+      "size": 110,
+      "at": 0.35,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "So if you sell an old drive, do not just delete. Use a full wipe or reset first.",
+    "items": [
+     {
+      "o": "ssd",
+      "x": 540,
+      "y": 800,
+      "s": 1.0,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       540,
+       920
+      ],
+      "to": [
+       540,
+       1080
+      ],
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "full wipe first",
+      "x": 540,
+      "y": 1150,
+      "size": 90,
+      "at": 0.45,
+      "color": "green"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more tech tips.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "more tech tips",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Deleted files are not really gone 🗑️ #shorts",
+    "description": "Deleting usually just marks the space as free – the data stays until it is overwritten, so recovery tools can sometimes bring files back. On SSDs, TRIM usually wipes it soon. Before selling a drive, do a full wipe or reset.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #privacy #explained",
+    "tags": [
+     "deleted files",
+     "data recovery",
+     "trim",
+     "ssd",
+     "privacy",
+     "tech explained",
+     "pc tips",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🗑️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Deleted files are not really gone 🗑️ #techtok #privacy #explained",
+    "title": "Deleted ≠ gone 🗑️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s51",
+  "file": "SlimBit-Short51-SlimKit-Smaller-Photos",
+  "date": "2027-01-24",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "happy",
+  "seed": 51,
+  "cover": {
+   "t": 1.6,
+   "title": "Photo too big to <span class=\"g\">send?</span>",
+   "sub": "SlimKit",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "The form says: maximum two megabytes. Your photo has eight.",
+    "items": [
+     {
+      "o": "title",
+      "t": "File too big!",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "photo",
+      "x": 540,
+      "y": 850,
+      "s": 1.4,
+      "at": 0.05
+     },
+     {
+      "o": "text",
+      "t": "8 MB",
+      "x": 540,
+      "y": 1150,
+      "size": 130,
+      "at": 0.3,
+      "color": "red"
+     },
+     {
+      "o": "text",
+      "t": "max 2 MB",
+      "x": 540,
+      "y": 1330,
+      "size": 76,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "SlimKit makes photos smaller. Just say what you need them for. Email, WhatsApp, or a form.",
+    "items": [
+     {
+      "o": "img",
+      "src": "sk-images-app",
+      "x": 540,
+      "y": 820,
+      "w": 960,
+      "h": 520,
+      "at": 0.05,
+      "r": -1.5
+     },
+     {
+      "o": "text",
+      "t": "email · WhatsApp · form",
+      "x": 540,
+      "y": 1230,
+      "size": 66,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "Eight megabytes becomes a few hundred kilobytes, and your originals stay untouched.",
+    "items": [
+     {
+      "o": "photo",
+      "x": 300,
+      "y": 850,
+      "s": 1.2,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       460,
+       850
+      ],
+      "to": [
+       620,
+       850
+      ],
+      "at": 0.3,
+      "color": "green"
+     },
+     {
+      "o": "photo",
+      "x": 800,
+      "y": 850,
+      "s": 0.6,
+      "at": 0.4
+     },
+     {
+      "o": "check",
+      "x": 540,
+      "y": 1250,
+      "s": 0.9,
+      "at": 0.55
+     },
+     {
+      "o": "text",
+      "t": "originals stay",
+      "x": 540,
+      "y": 1400,
+      "size": 66,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "SlimKit is free for Windows and Mac. Link in profile.",
+    "items": [
+     {
+      "o": "img",
+      "src": "icon-sk",
+      "x": 540,
+      "y": 560,
+      "w": 300,
+      "h": 300,
+      "at": 0.05,
+      "r": 0
+     },
+     {
+      "o": "title",
+      "t": "SlimKit",
+      "x": 540,
+      "y": 780,
+      "size": 130,
+      "at": 0.2,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "free · Windows &amp; Mac",
+      "x": 540,
+      "y": 960,
+      "size": 72,
+      "at": 0.35
+     },
+     {
+      "o": "mark",
+      "x": 540,
+      "y": 1205,
+      "w": 640,
+      "h": 90,
+      "at": 0.5,
+      "color": "yellow",
+      "draw": 0.5
+     },
+     {
+      "o": "text",
+      "t": "link in profile ↓",
+      "x": 540,
+      "y": 1150,
+      "size": 80,
+      "at": 0.5,
+      "color": "red"
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Photo too big to send? Make it smaller 📸 #shorts",
+    "description": "SlimKit makes photos smaller for email, WhatsApp or forms – just say what you need them for. The originals stay untouched.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimKit/\n\n#productivity #photography #techtips",
+    "tags": [
+     "SlimKit",
+     "resize photos",
+     "compress images",
+     "make photos smaller",
+     "email attachment",
+     "productivity",
+     "free software",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "What do you usually send photos with? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "Photo too big to send? 📸 SlimKit – free (link in bio) #productivity #techtok #photography",
+    "title": "Photo too big? 📸",
+    "ownBrand": true
+   }
+  }
+ },
+ {
+  "id": "s52",
+  "file": "SlimBit-Short52-Cold-Battery",
+  "date": "2027-01-25",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "pop",
+  "seed": 52,
+  "cover": {
+   "t": 1.6,
+   "title": "Why cold <span class=\"r\">kills</span> your battery",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "In winter, your phone suddenly shows ten percent, and then turns off. Why?",
+    "items": [
+     {
+      "o": "title",
+      "t": "Winter battery?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "snow",
+      "x": 300,
+      "y": 650,
+      "s": 0.8,
+      "at": 0.05,
+      "spin": 20
+     },
+     {
+      "o": "phone",
+      "x": 600,
+      "y": 950,
+      "s": 1.3,
+      "at": 0.2
+     },
+     {
+      "o": "battery",
+      "x": 600,
+      "y": 1350,
+      "s": 0.7,
+      "at": 0.4,
+      "level": 0.1
+     }
+    ]
+   },
+   {
+    "say": "A battery makes power through chemical reactions. In the cold, those reactions slow down.",
+    "items": [
+     {
+      "o": "battery",
+      "x": 540,
+      "y": 850,
+      "s": 1.3,
+      "at": 0.05,
+      "level": 0.6
+     },
+     {
+      "o": "snow",
+      "x": 540,
+      "y": 850,
+      "s": 0.4,
+      "at": 0.3
+     },
+     {
+      "o": "text",
+      "t": "reactions slow down",
+      "x": 540,
+      "y": 1150,
+      "size": 72,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "So the battery cannot deliver enough power at once, and the phone shuts down to be safe.",
+    "items": [
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "at": 0.05,
+      "screen": "ink"
+     },
+     {
+      "o": "text",
+      "t": "off",
+      "x": 540,
+      "y": 1250,
+      "size": 110,
+      "at": 0.4,
+      "color": "red"
+     }
+    ]
+   },
+   {
+    "say": "The good news: the energy is not lost. When it warms up, the charge comes back.",
+    "items": [
+     {
+      "o": "sun",
+      "x": 300,
+      "y": 800,
+      "s": 0.8,
+      "at": 0.05
+     },
+     {
+      "o": "arrow",
+      "from": [
+       430,
+       850
+      ],
+      "to": [
+       620,
+       850
+      ],
+      "at": 0.3
+     },
+     {
+      "o": "battery",
+      "x": 800,
+      "y": 850,
+      "s": 0.8,
+      "at": 0.45,
+      "level": 0.6
+     }
+    ]
+   },
+   {
+    "say": "So keep your phone in an inside pocket in winter, close to your body.",
+    "items": [
+     {
+      "o": "person",
+      "x": 540,
+      "y": 950,
+      "s": 1.3,
+      "at": 0.05
+     },
+     {
+      "o": "phone",
+      "x": 540,
+      "y": 880,
+      "s": 0.3,
+      "at": 0.3
+     },
+     {
+      "o": "heart",
+      "x": 760,
+      "y": 650,
+      "s": 0.4,
+      "at": 0.45
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Why cold kills your phone battery ❄️ #shorts",
+    "description": "Batteries make power through chemical reactions that slow down in the cold, so the battery can’t deliver enough power and the phone shuts down. The energy isn’t lost – it comes back when warm. Keep the phone in an inside pocket.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#tech #smartphone #explained",
+    "tags": [
+     "phone battery cold",
+     "winter battery",
+     "battery",
+     "smartphone tips",
+     "science explained",
+     "chemistry",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Has your phone died in the cold before? ❄️",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Why cold kills your battery ❄️ #techtok #science #explained",
+    "title": "Cold battery ❄️",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s53",
+  "file": "SlimBit-Short53-Screen-Colors",
+  "date": "2027-01-26",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "lofi",
+  "seed": 53,
+  "cover": {
+   "t": 1.6,
+   "title": "Your screen has only <span class=\"g\">3 colors</span>",
+   "sub": "",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Your screen shows millions of colors, but it only has three.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Only 3 colors?",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "monitor",
+      "x": 540,
+      "y": 900,
+      "s": 1.5,
+      "at": 0.05,
+      "screen": "pink"
+     }
+    ]
+   },
+   {
+    "say": "Every pixel is made of a tiny red, green and blue light.",
+    "items": [
+     {
+      "o": "rect",
+      "x": 380,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.05,
+      "w": 140,
+      "h": 420,
+      "fill": "red",
+      "solid": true
+     },
+     {
+      "o": "rect",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.15,
+      "w": 140,
+      "h": 420,
+      "fill": "green",
+      "solid": true
+     },
+     {
+      "o": "rect",
+      "x": 700,
+      "y": 900,
+      "s": 1.0,
+      "at": 0.25,
+      "w": 140,
+      "h": 420,
+      "fill": "blue",
+      "solid": true
+     },
+     {
+      "o": "text",
+      "t": "R · G · B",
+      "x": 540,
+      "y": 1250,
+      "size": 110,
+      "at": 0.4
+     }
+    ]
+   },
+   {
+    "say": "Mix red and green, and your eyes see yellow. All three at full power look white.",
+    "items": [
+     {
+      "o": "circle",
+      "x": 450,
+      "y": 800,
+      "s": 1.0,
+      "at": 0.05,
+      "d": 320,
+      "fill": "red"
+     },
+     {
+      "o": "circle",
+      "x": 630,
+      "y": 800,
+      "s": 1.0,
+      "at": 0.2,
+      "d": 320,
+      "fill": "green"
+     },
+     {
+      "o": "text",
+      "t": "= yellow",
+      "x": 540,
+      "y": 1100,
+      "size": 90,
+      "at": 0.4,
+      "color": "orange"
+     },
+     {
+      "o": "text",
+      "t": "all = white",
+      "x": 540,
+      "y": 1300,
+      "size": 76,
+      "at": 0.55
+     }
+    ]
+   },
+   {
+    "say": "Each light has two hundred fifty six brightness levels. That makes over sixteen million colors.",
+    "items": [
+     {
+      "o": "text",
+      "t": "256 × 256 × 256",
+      "x": 540,
+      "y": 650,
+      "size": 100,
+      "at": 0.05
+     },
+     {
+      "o": "count",
+      "x": 540,
+      "y": 850,
+      "to": 16777216,
+      "at": 0.35,
+      "size": 130,
+      "dur": 1.6
+     },
+     {
+      "o": "text",
+      "t": "colors",
+      "x": 540,
+      "y": 1100,
+      "size": 80,
+      "at": 0.6
+     }
+    ]
+   },
+   {
+    "say": "Follow for more things, explained simply.",
+    "items": [
+     {
+      "o": "title",
+      "t": "Follow for more",
+      "x": 540,
+      "y": 560,
+      "size": 120,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "text",
+      "t": "things explained simply",
+      "x": 540,
+      "y": 760,
+      "size": 70,
+      "at": 0.2,
+      "color": "blue"
+     },
+     {
+      "o": "text",
+      "t": "@slimbitapps",
+      "x": 540,
+      "y": 880,
+      "size": 64,
+      "at": 0.35
+     },
+     {
+      "o": "star",
+      "x": 540,
+      "y": 1200,
+      "s": 1.2,
+      "at": 0.45,
+      "spin": 25
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "Your screen only has 3 colors 🎨 #shorts",
+    "description": "Every pixel has a tiny red, green and blue light. Your eyes mix them: red + green looks yellow, all three look white. With 256 brightness levels each, that is 256³ = 16,777,216 colors.\nFree tools by SlimBit Apps: https://slimbitapps.github.io/\n\n#explained #science #learnontiktok",
+    "tags": [
+     "rgb",
+     "pixels",
+     "how screens work",
+     "colors",
+     "science explained",
+     "tech facts",
+     "display",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Did you know this? 🎨",
+    "category": "EDUCATION"
+   },
+   "tiktok": {
+    "caption": "Your screen only has 3 colors 🎨 #techtok #science #explained",
+    "title": "Only 3 colors 🎨",
+    "ownBrand": false
+   }
+  }
+ },
+ {
+  "id": "s54",
+  "file": "SlimBit-Short54-SlimBit-4-Apps",
+  "date": "2027-01-27",
+  "style": "doodle",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "music": "house",
+  "seed": 54,
+  "cover": {
+   "t": 1.6,
+   "title": "4 free apps for <span class=\"g\">your PC</span>",
+   "sub": "SlimBit Apps",
+   "crop": [
+    40,
+    120,
+    1000,
+    1000
+   ]
+  },
+  "scenes": [
+   {
+    "say": "Four free apps that make your computer better. No ads, no account.",
+    "items": [
+     {
+      "o": "title",
+      "t": "4 free apps",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "icon-ss",
+      "x": 300,
+      "y": 720,
+      "w": 260,
+      "h": 260,
+      "at": 0.1,
+      "r": -4
+     },
+     {
+      "o": "img",
+      "src": "icon-sm",
+      "x": 780,
+      "y": 720,
+      "w": 260,
+      "h": 260,
+      "at": 0.2,
+      "r": -1
+     },
+     {
+      "o": "img",
+      "src": "icon-sk",
+      "x": 300,
+      "y": 1140,
+      "w": 260,
+      "h": 260,
+      "at": 0.30000000000000004,
+      "r": 2
+     },
+     {
+      "o": "img",
+      "src": "icon-sc",
+      "x": 780,
+      "y": 1140,
+      "w": 260,
+      "h": 260,
+      "at": 0.4,
+      "r": 5
+     }
+    ]
+   },
+   {
+    "say": "SlimSort sorts your photos with one key, and cleans up the blurry ones.",
+    "items": [
+     {
+      "o": "title",
+      "t": "SlimSort",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "ss-clean-dialog",
+      "x": 540,
+      "y": 880,
+      "w": 700,
+      "h": 730,
+      "at": 0.1,
+      "r": -1.5
+     }
+    ]
+   },
+   {
+    "say": "SlimManager shows your PC stats, even on your phone, and boosts your games.",
+    "items": [
+     {
+      "o": "title",
+      "t": "SlimManager",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "sm-hero-app",
+      "x": 540,
+      "y": 850,
+      "w": 960,
+      "h": 540,
+      "at": 0.1,
+      "r": -1.5
+     }
+    ]
+   },
+   {
+    "say": "SlimKit copies folder structures and makes photos smaller.",
+    "items": [
+     {
+      "o": "title",
+      "t": "SlimKit",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "sk-structure-app",
+      "x": 540,
+      "y": 850,
+      "w": 960,
+      "h": 520,
+      "at": 0.1,
+      "r": -1.5
+     }
+    ]
+   },
+   {
+    "say": "And SlimClick turns your phone into a presentation remote. All free, link in profile.",
+    "items": [
+     {
+      "o": "title",
+      "t": "SlimClick",
+      "x": 540,
+      "y": 170,
+      "size": 110,
+      "at": 0,
+      "draw": 0.45
+     },
+     {
+      "o": "img",
+      "src": "sc-20-phone-remote",
+      "x": 540,
+      "y": 900,
+      "w": 380,
+      "h": 790,
+      "at": 0.1,
+      "r": 2
+     },
+     {
+      "o": "arrow",
+      "from": [
+       880,
+       1350
+      ],
+      "to": [
+       720,
+       1200
+      ],
+      "at": 0.6,
+      "color": "red",
+      "bend": -0.4
+     }
+    ]
+   }
+  ],
+  "upload": {
+   "youtube": {
+    "title": "4 free apps for your PC 🎁 no ads, no account #shorts",
+    "description": "SlimSort (photos), SlimManager (PC stats & Game Boost), SlimKit (folders & smaller photos), SlimClick (phone as presentation remote). All free for Windows & Mac – no ads, no account.\nFree for Windows & Mac: https://slimbitapps.github.io/SlimSort/\n\n#freesoftware #pctips #productivity",
+    "tags": [
+     "free software",
+     "free apps",
+     "windows apps",
+     "mac apps",
+     "SlimSort",
+     "SlimManager",
+     "SlimKit",
+     "SlimClick",
+     "explained",
+     "shorts"
+    ],
+    "pinned": "Which one would you try first? 👇",
+    "category": "SCIENCE_TECHNOLOGY"
+   },
+   "tiktok": {
+    "caption": "4 free apps for your PC 🎁 no ads, no account (link in bio) #freesoftware #techtok #pctips",
+    "title": "4 free PC apps 🎁",
+    "ownBrand": true
+   }
+  }
+ }
+]

@@ -36,7 +36,8 @@ for v in json.load(open(LIST, encoding='utf-8')):
     voice = os.path.join(d, 'voice')
     run(sys.executable, os.path.join(HERE, 'tts.py'), text, voice, v.get('voice', 'am_michael'), v.get('speed', 1.05))
     durs = open(os.path.join(voice, 'durations.txt')).read().strip()
-    render = ['node', os.path.join(VID, 'intro', 'render.cjs'), WORK, '--page', os.path.join(VID, 'shorts', 'auto.html'), '--w', 1080, '--h', 1920,
+    page = os.path.join(VID, 'doodle', 'doodle.html') if v.get('style') == 'doodle' else os.path.join(VID, 'shorts', 'auto.html')
+    render = ['node', os.path.join(VID, 'intro', 'render.cjs'), WORK, '--page', page, '--w', 1080, '--h', 1920,
               '--durations', durs, '--spec', spec, '--text', text, '--voicedir', voice, '--cap-lead', 0.1, '--cap-tail', 0.42]
     total = sum(float(x) for x in durs.split(','))
     if STILLS:
@@ -59,5 +60,6 @@ for v in json.load(open(LIST, encoding='utf-8')):
     run('node', os.path.join(VID, 'shorts', 'covers.cjs'), cj, OUT)
     final = os.path.join(OUT, v['file'] + '.mp4')
     run('bash', os.path.join(VID, 'finish.sh'), master, os.path.join(OUT, v['file'] + '-YouTube.jpg'), final, -14, v.get('music', 'pop'), v.get('seed', 1))
+    # TikTok/YouTube-Cover für den Ablage-Zweig gleich mitkopieren
     json.dump(v['upload'], open(os.path.join(OUT, v['file'] + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('fertig →', OUT)

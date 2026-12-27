@@ -12,9 +12,28 @@ curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-fil
 # Bilder der Apps: Repos SlimManager, SlimKit, SlimClick neben fotosortierter klonen, dann
 python3 scripts/video/auto/assets.py WORK ..
 ```
-Stimme: **Kokoro** (Apache-2.0), Sprecher `am_michael`, Tempo 1.05 – vom Nutzer ausgewählt. Läuft offline.
+Stimme: **Kokoro** (Apache-2.0), Sprecher **`am_puck`** (Stimme 2, vom Nutzer gewählt), Tempo 1.0. Läuft offline.
 
-## Ein Video beschreiben
+## Stil „doodle“ (Standard seit Video-Monat 2)
+Der Nutzer fand den dunklen Stil mit Emojis und Glas-Karten „zu sehr nach KI“. Darum: **handgezeichnet** –
+Papier, Striche zeichnen sich selbst (rough.js, MIT), leichtes Zittern wie im Trickfilm (3 Varianten je Form, 7,5×/s),
+Handschrift (Kalam, Permanent Marker – OFL), die Kamera fährt von Tafel zu Tafel. Dateien: `scripts/video/doodle/`.
+Ein Video mit `"style": "doodle"` hat je Szene `items` (frei platzierte Elemente auf 1080×1920, Untertitel ab y 1650):
+
+| o | wichtige Felder |
+|---|---|
+| `title` / `text` | `t` (HTML, `<b>` rot, `<i>` blau), `x`, `y`, `size`, `color`, `w` |
+| Zeichnungen | `monitor laptop phone key folder photo ssd ram cpu router wall house cloud globe clock battery gamepad person magnifier check cross star heart bolt trash camera bars desk shelf satellite sun moon browser qr fingerprint plane drop ice water lock chip speaker wave ruler pin tower snow thermo rect circle line` |
+| `arrow` | `from`, `to`, `bend`, `color` |
+| `mark` | Textmarker-Streifen `x y w h` |
+| `count` | Zahl zählt hoch: `to`, `suffix`, `size` |
+| `waves` | Wellen laufen nach außen (`r` = Richtung) |
+| `img` | App-Bild mit gezeichnetem Rahmen: `src`, `w`, `h` |
+
+Allgemein: `x y s r` (Ort, Größe, Drehung), `at` (Start: Bruchteil der Szene oder Sekunden), `move: [[f, x, y, s, r], …]`,
+`bob`, `sway`, `spin`, `pulse`, `shake`, `blur`, `out`. Beispiele: `scripts/video/auto/month3.py`.
+
+## Ein Video beschreiben (alter Stil, `month2.py`)
 Eine Liste (z. B. `scripts/video/auto/month2.py` → `month2.json`). Je Video:
 ```json
 { "id": "s25", "file": "SlimBit-Short25-…", "date": "2026-12-28", "music": "pop", "seed": 25,
@@ -49,7 +68,8 @@ Ergebnis je Video: `<file>.mp4`, `<file>-YouTube.jpg`, `<file>-TikTok-Instagram.
 
 ## Veröffentlichen
 Wie in `docs/VIDEO-PIPELINE.md`: Videos + TikTok/Instagram-Cover auf den Zweig `social-media` (Ordner je Runde) pushen,
-dann je Video drei Metricool-Posts (YouTube Short, Instagram Reel, TikTok) um 18:30 Uhr am `date` des Videos.
+dann je Video **zwei** Metricool-Posts (YouTube Short + TikTok) um 18:30 Uhr am `date` des Videos.
+**Kein Instagram** mehr (Nutzer spart sein monatliches Upload-Kontingent dort für wichtige Posts).
 
 ## Regeln für gute Texte
 - Hook im ersten Satz, ein Gedanke pro Video, 25–35 s, Englisch, kurze Sätze.
