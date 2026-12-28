@@ -1,6 +1,6 @@
 """3D-Erklärvideo „Wie funktioniert eine Festplatte?“ – Szene komplett per Python in Blender gebaut und gerendert.
 
-  blender -b --python scripts/video/blender3d/hdd.py -- KENNEY_DIR OUT_DIR DURATIONS [--still SEK] [--pct 60] [--samples 10]
+  blender -b --python scripts/video/blender3d/hdd.py -- KENNEY_DIR OUT_DIR DURATIONS [--still SEK] [--pct 60] [--samples 10] [--flat]
 
 Stationen (die Kamera fliegt von einer zur nächsten, eine Station = ein Absatz der Stimme):
   1 Büro (Kenney-Möbel, CC0)  2 riesige offene Festplatte  3 magnetische Bits  4 Lesekopf nah  5 HDD vs. SSD  6 Rückflug
@@ -37,16 +37,86 @@ def mat(name, color, metal=0.0, rough=0.5, emit=0.0):
     return m
 
 
-def add(prim, name, loc, scale=(1, 1, 1), m=None, rot=(0, 0, 0), parent=None, **kw):
+REAL = '--flat' not in argv  # Texturen, abgerundete Kanten, Tiefenunschärfe, Leuchten
+
+
+def texture(m, kind, scale=1.0):
+    """Prozedurale Oberflächen (kein Bild nötig): gebürstetes Metall, Scheiben-Rillen, Gras, Kunststoff-Narbung"""
+    if not REAL:
+        return m
+    nt, b = m.node_tree, m.node_tree.nodes['Principled BSDF']
+    N, L = nt.nodes, nt.links
+    tc = N.new('ShaderNodeTexCoord')
+    bump = N.new('ShaderNodeBump')
+    ramp = N.new('ShaderNodeValToRGB')
+    if kind == 'brushed':  # feine Längsstreifen wie gebürstetes Aluminium
+        mp = N.new('ShaderNodeMapping')
+        mp.inputs['Scale'].default_value = (0.015, 1, 1)
+        nz = N.new('ShaderNodeTexNoise')
+        nz.inputs['Scale'].default_value = 260 * scale
+        nz.inputs['Detail'].default_value = 4
+        L.new(tc.outputs['Object'], mp.inputs[0]); L.new(mp.outputs[0], nz.inputs[0])
+        src, lo, hi, strength = nz.outputs['Fac'], 0.2, 0.42, 0.12
+    elif kind == 'rings':  # konzentrische Rillen, glänzend in Kreisrichtung (anisotrop)
+        wv = N.new('ShaderNodeTexWave')
+        wv.wave_type, wv.rings_direction = 'RINGS', 'SPHERICAL'
+        wv.inputs['Scale'].default_value = 140 * scale
+        wv.inputs['Distortion'].default_value = 0.0
+        L.new(tc.outputs['Object'], wv.inputs[0])
+        tg = N.new('ShaderNodeTangent')
+        tg.direction_type, tg.axis = 'RADIAL', 'Z'
+        L.new(tg.outputs[0], b.inputs['Tangent'])
+        b.inputs['Anisotropic'].default_value = 0.85
+        src, lo, hi, strength = wv.outputs['Fac'], 0.05, 0.12, 0.004
+    elif kind == 'grass':  # Farbflecken + feine Unebenheit
+        nz = N.new('ShaderNodeTexNoise')
+        nz.inputs['Scale'].default_value = 0.35
+        nz.inputs['Detail'].default_value = 6
+        L.new(tc.outputs['Object'], nz.inputs[0])
+        cr = N.new('ShaderNodeValToRGB')
+        cr.color_ramp.elements[0].color = (0.17, 0.40, 0.09, 1)
+        cr.color_ramp.elements[1].color = (0.40, 0.62, 0.18, 1)
+        cr.color_ramp.elements[0].position, cr.color_ramp.elements[1].position = 0.35, 0.65
+        L.new(nz.outputs['Fac'], cr.inputs[0]); L.new(cr.outputs[0], b.inputs['Base Color'])
+        fine = N.new('ShaderNodeTexNoise')
+        fine.inputs['Scale'].default_value = 90
+        L.new(tc.outputs['Object'], fine.inputs[0])
+        src, lo, hi, strength = fine.outputs['Fac'], 0.75, 0.95, 0.35
+    else:  # 'grain': Kunststoff/Lack mit feiner Narbung
+        nz = N.new('ShaderNodeTexNoise')
+        nz.inputs['Scale'].default_value = 400 * scale
+        L.new(tc.outputs['Object'], nz.inputs[0])
+        src, lo, hi, strength = nz.outputs['Fac'], b.inputs['Roughness'].default_value * 0.8, b.inputs['Roughness'].default_value * 1.2, 0.06
+    ramp.color_ramp.elements[0].color = (lo, lo, lo, 1)
+    ramp.color_ramp.elements[1].color = (hi, hi, hi, 1)
+    L.new(src, ramp.inputs[0]); L.new(ramp.outputs[0], b.inputs['Roughness'])
+    bump.inputs['Strength'].default_value = strength
+    bump.inputs['Distance'].default_value = 0.01
+    L.new(src, bump.inputs['Height']); L.new(bump.outputs[0], b.inputs['Normal'])
+    return m
+
+
+def add(prim, name, loc, scale=(1, 1, 1), m=None, rot=(0, 0, 0), parent=None, bevel=0.012, **kw):
     getattr(bpy.ops.mesh, 'primitive_' + prim + '_add')(location=loc, rotation=rot, **kw)
     o = bpy.context.object
     o.name = name
     o.scale = scale
+    if REAL and prim in ('cube', 'cylinder') and bevel:  # abgerundete Kanten fangen Licht → wirkt viel echter
+        bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        bv = o.modifiers.new('Kante', 'BEVEL')
+        bv.width = min(bevel, min(o.dimensions) * 0.3)
+        bv.segments = 3
+        bv.limit_method = 'ANGLE'
     if m:
         o.data.materials.append(m)
     if parent:
         o.parent = parent
-    bpy.ops.object.shade_flat() if prim == 'cube' else bpy.ops.object.shade_smooth()
+    if prim == 'cube':
+        bpy.ops.object.shade_flat()
+    else:
+        bpy.ops.object.shade_smooth()
+    if REAL and prim in ('cube', 'cylinder'):
+        bpy.ops.object.shade_auto_smooth(angle=math.radians(35))
     return o
 
 
@@ -107,7 +177,7 @@ sun = bpy.context.object.data
 sun.energy = 3.4
 sun.angle = math.radians(5)
 sun.color = (1, 0.95, 0.86)
-add('plane', 'Boden', (10, 0, 0), m=mat('Boden', (0.30, 0.55, 0.18), rough=0.9), size=120)
+add('plane', 'Boden', (10, 0, 0), m=texture(mat('Boden', (0.30, 0.55, 0.18), rough=0.9), 'grass'), size=120)
 
 # Low-Poly-Bäume (Kenney Nature Kit, CC0) als Hintergrund – fest verteilte Zufallspositionen
 import random
@@ -137,14 +207,14 @@ kenney('pottedPlant', (OX + 2.2, 0.8, 0), scale=2.0)
 kenney('bookcaseOpen', (OX - 2.6, 1.4, 0), scale=2.0)
 kenney('rugRounded', (OX, -0.6, 0.005), scale=3.0)
 # PC-Gehäuse neben dem Tisch, mit leuchtender LED
-tower = add('cube', 'PC', (OX + 1.55, 0.1, 0.55), (0.25, 0.5, 0.55), mat('PC', (0.12, 0.13, 0.16), metal=0.3, rough=0.4))
+tower = add('cube', 'PC', (OX + 1.55, 0.1, 0.55), (0.25, 0.5, 0.55), texture(mat('PC', (0.12, 0.13, 0.16), metal=0.3, rough=0.4), 'grain'))
 add('cube', 'PC-LED', (OX + 1.55, -0.405, 0.9), (0.12, 0.01, 0.01), mat('LED', (0.1, 0.6, 1.0), emit=6))
 
 # ---------------------------------------------------------------- Station 2/4: riesige offene Festplatte bei x = 0
-GRAY = mat('Alu', (0.55, 0.57, 0.6), metal=0.8, rough=0.35)
-DARK = mat('Dunkel', (0.08, 0.08, 0.1), metal=0.3, rough=0.4)
-PLATTER = mat('Scheibe', (0.85, 0.86, 0.9), metal=1.0, rough=0.08)
-COPPER = mat('Kupfer', (0.85, 0.45, 0.2), metal=0.9, rough=0.3)
+GRAY = texture(mat('Alu', (0.62, 0.64, 0.67), metal=1.0, rough=0.3), 'brushed')
+DARK = texture(mat('Dunkel', (0.08, 0.08, 0.1), metal=0.3, rough=0.45), 'grain')
+PLATTER = texture(mat('Scheibe', (0.85, 0.86, 0.9), metal=1.0, rough=0.08), 'rings')
+COPPER = texture(mat('Kupfer', (0.85, 0.45, 0.2), metal=1.0, rough=0.3), 'brushed', 0.5)
 hdd = empty('HDD', (0, 0, 0))
 add('cube', 'Gehaeuse', (0, 0, 0.12), (1.5, 1.05, 0.12), GRAY, parent=hdd)
 for nm, loc, sc in [('RandN', (0, 1.0, 0.32), (1.5, 0.05, 0.1)), ('RandS', (0, -1.0, 0.32), (1.5, 0.05, 0.1)),
@@ -185,7 +255,7 @@ _a = math.radians(arm_angle(0.6))
 HEAD = (PIV[0] - ARM * math.cos(_a), PIV[1] - ARM * math.sin(_a), 0.36)
 
 # ---------------------------------------------------------------- Station 3: magnetische Bits bei x = 12
-RED, BLUE = mat('Rot', (0.9, 0.08, 0.06), rough=0.4), mat('Blau', (0.04, 0.25, 0.95), rough=0.4)
+RED, BLUE = texture(mat('Rot', (0.9, 0.08, 0.06), rough=0.35), 'grain'), texture(mat('Blau', (0.04, 0.25, 0.95), rough=0.35), 'grain')
 bits = []
 N = 9
 for gx in range(N):
@@ -204,7 +274,7 @@ small = empty('HDDklein', (24, 1.1, 0))
 add('cube', 'h', (0, 0, 0.12), (0.75, 0.52, 0.12), GRAY, parent=small)
 add('cylinder', 'hp', (-0.15, 0, 0.26), (1, 1, 1), PLATTER, parent=small, radius=0.45, depth=0.02, vertices=64)
 ssd = empty('SSD', (24, -0.9, 0))
-add('cube', 'Platine', (0, 0, 0.06), (0.8, 0.3, 0.03), mat('PCB', (0.1, 0.45, 0.25), rough=0.6), parent=ssd)
+add('cube', 'Platine', (0, 0, 0.06), (0.8, 0.3, 0.03), texture(mat('PCB', (0.1, 0.45, 0.25), rough=0.5), 'grain'), parent=ssd)
 for i in range(4):
     add('cube', f'Chip{i}', (-0.5 + i * 0.33, 0, 0.11), (0.13, 0.2, 0.025), DARK, parent=ssd)
 add('cube', 'Stecker', (0.82, 0, 0.06), (0.04, 0.24, 0.02), mat('Gold', (0.95, 0.75, 0.3), metal=1, rough=0.25), parent=ssd)
@@ -230,7 +300,21 @@ text('1', (12 - 0.8, 1.2, 1.3), 0.75, RED, rot=(math.radians(80), 0, math.radian
 text('0', (12 + 0.8, 1.2, 1.3), 0.75, BLUE, rot=(math.radians(80), 0, math.radians(25)), extrude=0.08)
 text('HDD', (24, 0.25, 0.12), 0.34, WHITE, rot=(math.radians(50), 0, 0))
 text('SSD', (24, -1.55, 0.12), 0.34, WHITE, rot=(math.radians(50), 0, 0))
-gap = text('only ~3 nm!', (HEAD[0] + 0.12, HEAD[1] + 0.1, 0.47), 0.075, YEL, rot=(math.radians(75), 0, math.radians(137)), extrude=0.008)
+# Station 4 (Nahaufnahme von der Seite, auf Höhe der Scheibe): Spalt markieren + Staubkorn zum Größenvergleich
+hx, hy = HEAD[0], HEAD[1]
+FACE = (math.radians(90), 0, math.radians(180))  # Schrift schaut zur Kamera (+y)
+PLT = 0.3 + 0.0175                              # Oberkante der Scheibe
+GLOW = mat('Leucht', (1.0, 0.75, 0.1), emit=5)
+marks = [add('cylinder', 'Spalt', (hx, hy + 0.06, PLT + 0.0103), (1, 1, 1), GLOW, radius=0.0035, depth=0.0195, bevel=0)]
+for z in (PLT + 0.001, PLT + 0.0195):
+    marks += [add('cube', 'SpaltStrich', (hx, hy + 0.06, z), (0.018, 0.003, 0.0012), GLOW, bevel=0)]
+gap = text('only ~3 nm!', (hx, hy + 0.06, 0.5), 0.05, YEL, rot=FACE, extrude=0.006)
+bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=0.045, location=(hx + 0.6, hy + 0.13, PLT + 0.04))
+dust = bpy.context.object
+dust.name = 'Staub'
+dust.scale = (1.1, 0.95, 0.9)
+dust.data.materials.append(texture(mat('Staub', (0.42, 0.36, 0.3), rough=0.9), 'grain', 0.2))
+dust_lbl = text('dust', (hx + 0.15, hy + 0.13, PLT + 0.095), 0.035, WHITE, rot=FACE, extrude=0.005)
 
 # ---------------------------------------------------------------- Animation
 end = S.frame_end
@@ -246,8 +330,14 @@ for fc in spin.animation_data.action.fcurves:
 t2, t4 = STARTS[1], STARTS[3]
 for dt, r in [(0, 0.6), (1.2, 0.35), (2.0, 0.85), (3.1, 0.45), (4.2, 0.8), (5.0, 0.5)]:
     key(pivot, F(t2 + dt), rotation_euler=(0, 0, math.radians(arm_angle(r))))
-for dt, r in [(0.3, 0.6), (2.2, 0.6), (2.6, 0.4), (3.3, 0.8), (3.9, 0.55), (4.6, 0.7), (5.6, 0.6)]:
-    key(pivot, F(t4 + dt), rotation_euler=(0, 0, math.radians(arm_angle(r))))
+key(pivot, F(t4 + 0.3), rotation_euler=(0, 0, math.radians(arm_angle(0.6))))  # Nahaufnahme: Kopf steht still
+# Spalt-Beschriftung erscheint, dann rollt ein Staubkorn heran – viel größer als der Spalt
+for o, ta in [(gap, 0.9), (dust_lbl, 4.4), (dust, 2.2)] + [(m_, 1.2) for m_ in marks]:
+    sc = o.scale.copy()
+    key(o, F(t4 + ta), scale=(0.001, 0.001, 0.001))
+    key(o, F(t4 + ta + 0.35), scale=tuple(sc))
+key(dust, F(t4 + 2.4), location=(hx + 0.6, hy + 0.13, PLT + 0.04), rotation_euler=(0, 0, 0))
+key(dust, F(t4 + 4.4), location=(hx + 0.15, hy + 0.13, PLT + 0.04), rotation_euler=(0, -2.5, 0))
 key(rpm, F(t2), scale=(0.01, 0.01, 0.01))
 key(rpm, F(t2 + 0.6), scale=(1, 1, 1))
 # Szene 3: Kopf fährt Zeile für Zeile über die Bits, jedes Bit klappt beim Darüberfahren um
@@ -281,12 +371,11 @@ target = empty('Ziel', (0, 0, 0))
 c = cam.constraints.new('TRACK_TO')
 c.target = target
 c.track_axis, c.up_axis = 'TRACK_NEGATIVE_Z', 'UP_Y'
-hx, hy = HEAD[0], HEAD[1]
 SHOTS = [  # (Kamera Anfang, Kamera Ende, Ziel Anfang, Ziel Ende)
     ((OX + 3.6, -5.6, 2.9), (OX + 2.6, -3.2, 1.7), (OX + 0.4, 0, 1.0), (OX + 1.3, 0, 0.8)),
     ((3.2, -5.4, 4.6), (2.0, -3.6, 3.0), (-0.1, 0, 0.2), (-0.2, 0, 0.3)),
     ((12 + 3.0, -4.6, 3.4), (12 + 2.0, -3.2, 2.6), (12, 0, 0.2), (12, 0.2, 0.3)),
-    ((hx + 0.85, hy + 0.85, 0.72), (hx + 0.55, hy + 0.6, 0.52), (hx, hy, 0.34), (hx, hy, 0.36)),
+    ((hx + 0.42, hy + 0.74, 0.43), (hx + 0.32, hy + 0.62, 0.39), (hx + 0.02, hy + 0.06, 0.35), (hx + 0.07, hy + 0.08, 0.35)),
     ((24, -3.4, 3.9), (24, -2.8, 3.3), (24, 0.15, 0.2), (24, 0.15, 0.25)),
     ((1.5, -3.8, 3.6), (0.4, -4.6, 6.2), (-0.2, 0, 0.2), (-0.2, 0, 0.2)),
 ]
@@ -299,7 +388,10 @@ for i, (c0, c1, z0, z1) in enumerate(SHOTS):
     key(target, F(b) - 1, location=z1)
 # Brennweite: Nahaufnahme in Szene 4 etwas länger
 for i in range(len(SHOTS)):
-    key(cam.data, F(STARTS[i] + (0 if i == 0 else 0.7)), lens=36 if i == 3 else 28)
+    key(cam.data, F(STARTS[i] + (0 if i == 0 else 0.7)), lens=32 if i == 3 else 28)
+    key(cam.data.dof, F(STARTS[i] + (0 if i == 0 else 0.7)), aperture_fstop=5.6 if i == 3 else 2.8)
+cam.data.dof.use_dof = REAL  # Tiefenunschärfe: Hintergrund weich wie bei einer echten Kamera
+cam.data.dof.focus_object = target
 for o in (cam, target):
     for fc in o.animation_data.action.fcurves:
         for kp in fc.keyframe_points:
@@ -320,6 +412,16 @@ S.render.resolution_x, S.render.resolution_y = 1080, 1920
 S.render.resolution_percentage = PCT
 S.view_settings.view_transform = 'AgX'
 S.view_settings.look = 'AgX - Punchy'
+if REAL:  # leichtes Leuchten um helle Stellen (LED, Warnlicht, Spiegelungen)
+    S.use_nodes = True
+    ct = S.node_tree
+    rl, comp = ct.nodes['Render Layers'], ct.nodes['Composite']
+    gl = ct.nodes.new('CompositorNodeGlare')
+    gl.glare_type = 'BLOOM'
+    gl.inputs['Threshold'].default_value = 1.0
+    gl.inputs['Strength'].default_value = 0.35
+    ct.links.new(rl.outputs['Image'], gl.inputs['Image'])
+    ct.links.new(gl.outputs['Image'], comp.inputs['Image'])
 S.render.image_settings.file_format = 'JPEG'
 S.render.image_settings.quality = 92
 os.makedirs(OUT, exist_ok=True)
