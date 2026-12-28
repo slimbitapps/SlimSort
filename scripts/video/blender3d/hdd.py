@@ -2,8 +2,11 @@
 
   blender -b --python scripts/video/blender3d/hdd.py -- KENNEY_DIR OUT_DIR DURATIONS [--still SEK] [--pct 60] [--samples 10] [--flat]
 
-Stationen (die Kamera fliegt von einer zur nächsten, eine Station = ein Absatz der Stimme):
-  1 Büro (Kenney-Möbel, CC0)  2 riesige offene Festplatte  3 magnetische Bits  4 Lesekopf nah  5 HDD vs. SSD  6 Rückflug
+  --text TEXT.txt  Sprechtext (Absätze); Beschriftungen erscheinen, wenn die Stimme das Wort sagt. Standard: OUT_DIR/../text.txt
+
+Szenen (eine je Absatz, die Kamera fliegt dazwischen):
+  1 Büro: Foto wird gespeichert  2 Teile benennen (Scheibe, Arm, Kopf)  3 Drehzahl  4 Foto → Pixel → Bits
+  5 Magnetkopf klappt Bits (1/0)  6 Spalt + Staubkorn  7 HDD vs. SSD  8 Schluss
 """
 import bpy, math, os, sys
 
@@ -15,6 +18,8 @@ SAMPLES = int(argv[argv.index('--samples') + 1]) if '--samples' in argv else 10
 RANGE = [int(x) for x in argv[argv.index('--frames') + 1].split('-')] if '--frames' in argv else None
 FPS = int(argv[argv.index('--fps') + 1]) if '--fps' in argv else 24
 STARTS = [sum(DURS[:i]) for i in range(len(DURS))]
+TXT = argv[argv.index('--text') + 1] if '--text' in argv else os.path.join(os.path.dirname(os.path.abspath(OUT)), 'text.txt')
+TEXT = [p.strip().replace('\n', ' ') for p in open(TXT, encoding='utf-8').read().split('\n\n') if p.strip()]
 F = lambda sec: 1 + round(sec * FPS)  # Sekunden → Bildnummer
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -254,22 +259,136 @@ pivot.rotation_euler.z = math.radians(arm_angle(0.6))
 _a = math.radians(arm_angle(0.6))
 HEAD = (PIV[0] - ARM * math.cos(_a), PIV[1] - ARM * math.sin(_a), 0.36)
 
-# ---------------------------------------------------------------- Station 3: magnetische Bits bei x = 12
-RED, BLUE = texture(mat('Rot', (0.9, 0.08, 0.06), rough=0.35), 'grain'), texture(mat('Blau', (0.04, 0.25, 0.95), rough=0.35), 'grain')
+# ---------------------------------------------------------------- Zeitpunkte aus dem Sprechtext
+# cue(i, 'wort') = Sekunde, in der die Stimme in Absatz i ungefähr bei diesem Wort ist (nach Zeichenanteil)
+def cue(i, word):
+    t = TEXT[i]
+    return STARTS[i] + 0.2 + (DURS[i] - 0.6) * t.lower().index(word.lower()) / len(t)
+
+
+def pop(o, t, dur=0.35):
+    """Objekt ist bis t unsichtbar (Größe ~0) und springt dann auf seine Größe"""
+    sc = tuple(o.scale)
+    key(o, 1, scale=(0.001,) * 3)
+    key(o, F(t), scale=(0.001,) * 3)
+    key(o, F(t + dur), scale=sc)
+
+
+def hide(o, t, dur=0.3):
+    sc = tuple(o.scale)
+    key(o, F(t), scale=sc)
+    key(o, F(t + dur), scale=(0.001,) * 3)
+
+
+# ---------------------------------------------------------------- Beschriftungen mit Zeigelinie (schauen immer zur Kamera)
+WHITE = mat('Weiss', (0.95, 0.95, 0.95), rough=0.4)
+LABEL = mat('Schild', (1, 1, 1), emit=1.2)
+YEL = mat('Gelb', (1.0, 0.72, 0.05), rough=0.4)
+CAMS = []  # Schriften, die später zur Kamera ausgerichtet werden
+
+
+def text(body, loc, size, m, rot=(math.radians(80), 0, 0), extrude=0.04, face_cam=False):
+    bpy.ops.object.text_add(location=loc, rotation=rot)
+    t = bpy.context.object
+    t.data.body = body
+    t.data.size = size
+    t.data.extrude = extrude
+    t.data.bevel_depth = extrude * 0.25
+    t.data.align_x, t.data.align_y = 'CENTER', 'CENTER'
+    t.data.materials.append(m)
+    if face_cam:
+        CAMS.append(t)
+    return t
+
+
+def label(body, at, to, size, t_show, m=LABEL, t_hide=None):
+    """Schild 'body' bei at, dünne Linie bis zum Bauteil (to), erscheint bei t_show"""
+    from mathutils import Vector
+    lbl = text(body, at, size, m, extrude=size * 0.08, face_cam=True)
+    a, b = Vector(at) - Vector((0, 0, size * 0.45)), Vector(to)
+    d = b - a
+    ln = add('cylinder', 'Linie', tuple((a + b) / 2), (1, 1, 1), m, radius=size * 0.035, depth=d.length, vertices=8, bevel=0)
+    ln.rotation_mode = 'QUATERNION'
+    ln.rotation_quaternion = d.to_track_quat('Z', 'Y')
+    dot = add('uv_sphere', 'Punkt', tuple(b), (1, 1, 1), m, radius=size * 0.12, segments=12, ring_count=6)
+    for o in (lbl, ln, dot):
+        pop(o, t_show)
+        if t_hide:
+            hide(o, t_hide)
+    return lbl, ln, dot
+
+
+# ---------------------------------------------------------------- Szene 2 + 3: Teile benennen, Drehzahl
+hx, hy = HEAD[0], HEAD[1]
+label('disk', (-1.2, 0.5, 1.35), (-0.95, 0.35, 0.33), 0.3, cue(1, 'shiny'), t_hide=STARTS[3])
+label('arm', (1.0, 0.1, 1.25), (0.45, -0.61, 0.39), 0.3, cue(1, 'an arm'), t_hide=STARTS[3])
+label('read/write head', (-0.5, -1.1, 1.05), (hx, hy, 0.38), 0.22, cue(1, 'read and'), t_hide=STARTS[3])
+rpm = text('7,200 per minute', (-0.25, 1.3, 1.45), 0.36, YEL, extrude=0.03, face_cam=True)
+pop(rpm, cue(2, 'seven'))
+hide(rpm, STARTS[3])
+rps = text('= 120 per second!', (-0.25, 1.3, 0.95), 0.3, LABEL, extrude=0.024, face_cam=True)
+pop(rps, cue(2, 'hundred and twenty'))
+hide(rps, STARTS[3])
+
+# ---------------------------------------------------------------- Station Bits bei x = 12: Foto → Pixel → magnetische Bits
+RED = texture(mat('Rot', (0.9, 0.08, 0.06), rough=0.35), 'grain')
+BLUE = texture(mat('Blau', (0.04, 0.25, 0.95), rough=0.35), 'grain')
+N, SP = 9, 0.42
+bitpos = lambda gx, gy: (12 + (gx - N / 2 + 0.5) * SP, (gy - N / 2 + 0.5) * SP)
+PIC = ['bbbbbbyyb',  # kleines Pixelbild: Himmel, Sonne, Berg mit Schnee, Wiese
+       'bbbbbyyyy',
+       'bbbbbbyyb',
+       'bbbwbbbbb',
+       'bbwggbbbb',
+       'bggggwbbb',
+       'gggggggwb',
+       'GGGGGGGGG',
+       'GGGGGGGGG']
+PCOL = {'b': (0.25, 0.55, 0.95), 'y': (1.0, 0.8, 0.1), 'w': (0.95, 0.95, 0.95), 'g': (0.45, 0.45, 0.5), 'G': (0.2, 0.6, 0.15)}
+PMAT = {k: mat('Pixel' + k, c, rough=0.4, emit=0.5) for k, c in PCOL.items()}
+t_pic, t_fly = cue(3, 'photo'), cue(3, 'every pixel')
+photo_lbl = text('your photo', (12, 2.2, 4.25), 0.4, LABEL, extrude=0.03, face_cam=True)
+pop(photo_lbl, t_pic)
+hide(photo_lbl, t_fly + 0.3)
 bits = []
-N = 9
 for gx in range(N):
     for gy in range(N):
-        t = empty(f'Bit{gx}_{gy}', (12 + (gx - N / 2 + 0.5) * 0.42, (gy - N / 2 + 0.5) * 0.42, 0.25))
+        bx, by = bitpos(gx, gy)
+        t = empty(f'Bit{gx}_{gy}', (bx, by, 0.25))
         add('cube', 'o', (0, 0, 0.05), (0.18, 0.18, 0.05), RED, parent=t)    # oben rot = 1
         add('cube', 'u', (0, 0, -0.05), (0.18, 0.18, 0.05), BLUE, parent=t)  # unten blau = 0
         t.rotation_euler.x = math.pi if (gx * 7 + gy * 3) % 3 == 0 else 0
         bits.append((gx, gy, t))
-head3 = empty('Kopf3', (12, 0, 0.75))
+        # Pixel im Bild (Bild steht senkrecht hinter dem Raster), fliegt dann auf seinen Platz und wird zum Bit
+        r = N - 1 - gy  # oberste Bildzeile → hinterste Rasterzeile
+        px = add('cube', 'Pixel', (12 + (gx - 4) * 0.34, 2.2, 0.9 + (N - 1 - r) * 0.34), (0.16, 0.03, 0.16), PMAT[PIC[r][gx]])
+        land = t_fly + 0.15 + (gx + (N - 1 - gy) * N) / (N * N) * 2.2
+        pop(px, t_pic - 0.1 + r * 0.04)
+        key(px, F(land - 0.55), location=tuple(px.location), rotation_euler=(0, 0, 0))
+        key(px, F(land), location=(bx, by, 0.45), rotation_euler=(math.radians(90), 0, 0))
+        key(px, F(land), scale=(0.16, 0.03, 0.16))
+        key(px, F(land) + 3, scale=(0.001,) * 3)
+        key(t, 1, scale=(0.001,) * 3)
+        key(t, F(land), scale=(0.001,) * 3)
+        key(t, F(land) + 4, scale=(1, 1, 1))
+bin_lbl = text('1 0 1 1 0 0 1 0 …', (12, 1.9, 1.9), 0.45, YEL, extrude=0.03, face_cam=True)
+pop(bin_lbl, cue(3, 'ones'))
+hide(bin_lbl, STARTS[4] + 0.2)
+head3 = empty('Kopf3', (12 - 2.1, 0, 0.75))
 add('cube', 'K3', (0, 0, 0), (0.22, 0.14, 0.06), COPPER, parent=head3)
 add('cube', 'K3arm', (0.9, 0, 0.04), (0.8, 0.06, 0.02), GRAY, parent=head3)
+mag = label('magnet head', (12 - 1.1, -0.9, 1.7), (12 - 2.1, 0, 0.82), 0.28, cue(4, 'tiny magnet'), t_hide=STARTS[5])
+for o in mag:  # Schild fährt mit dem Kopf mit
+    o.parent = head3
+    o.matrix_parent_inverse = head3.matrix_world.inverted()
+one = text('1', (12 - 0.8, 1.2, 1.4), 0.75, RED, extrude=0.08, face_cam=True)
+zero = text('0', (12 + 0.8, 1.2, 1.4), 0.75, BLUE, extrude=0.08, face_cam=True)
+pop(one, cue(4, 'one way'))
+pop(zero, cue(4, 'zero'))
+hide(one, STARTS[5])
+hide(zero, STARTS[5])
 
-# ---------------------------------------------------------------- Station 5: HDD vs. SSD bei x = 24
+# ---------------------------------------------------------------- Station HDD vs. SSD bei x = 24
 small = empty('HDDklein', (24, 1.1, 0))
 add('cube', 'h', (0, 0, 0.12), (0.75, 0.52, 0.12), GRAY, parent=small)
 add('cylinder', 'hp', (-0.15, 0, 0.26), (1, 1, 1), PLATTER, parent=small, radius=0.45, depth=0.02, vertices=64)
@@ -279,31 +398,18 @@ for i in range(4):
     add('cube', f'Chip{i}', (-0.5 + i * 0.33, 0, 0.11), (0.13, 0.2, 0.025), DARK, parent=ssd)
 add('cube', 'Stecker', (0.82, 0, 0.06), (0.04, 0.24, 0.02), mat('Gold', (0.95, 0.75, 0.3), metal=1, rough=0.25), parent=ssd)
 warn = add('uv_sphere', 'Warnung', (24.95, 1.1, 0.75), (0.16, 0.16, 0.16), mat('Warn', (1.0, 0.25, 0.2), emit=4), segments=24, ring_count=12)
-
-# ---------------------------------------------------------------- 3D-Schriften
-def text(body, loc, size, m, rot=(math.radians(80), 0, 0), extrude=0.04):
-    bpy.ops.object.text_add(location=loc, rotation=rot)
-    t = bpy.context.object
-    t.data.body = body
-    t.data.size = size
-    t.data.extrude = extrude
-    t.data.bevel_depth = extrude * 0.25
-    t.data.align_x, t.data.align_y = 'CENTER', 'CENTER'
-    t.data.materials.append(m)
-    return t
-
-
-WHITE = mat('Weiss', (0.95, 0.95, 0.95), rough=0.4)
-YEL = mat('Gelb', (1.0, 0.72, 0.05), rough=0.4)
-rpm = text('7,200 RPM', (-0.2, 1.6, 0.9), 0.42, YEL)
-text('1', (12 - 0.8, 1.2, 1.3), 0.75, RED, rot=(math.radians(80), 0, math.radians(25)), extrude=0.08)
-text('0', (12 + 0.8, 1.2, 1.3), 0.75, BLUE, rot=(math.radians(80), 0, math.radians(25)), extrude=0.08)
 text('HDD', (24, 0.25, 0.12), 0.34, WHITE, rot=(math.radians(50), 0, 0))
 text('SSD', (24, -1.55, 0.12), 0.34, WHITE, rot=(math.radians(50), 0, 0))
-# Station 4 (Nahaufnahme von der Seite, auf Höhe der Scheibe): Spalt markieren + Staubkorn zum Größenvergleich
-hx, hy = HEAD[0], HEAD[1]
-FACE = (math.radians(90), 0, math.radians(180))  # Schrift schaut zur Kamera (+y)
-PLT = 0.3 + 0.0175                              # Oberkante der Scheibe
+label('chips', (25.05, -0.45, 1.1), (24.16, -0.9, 0.14), 0.24, cue(6, 'chips'), t_hide=STARTS[7])
+mp_lbl = text('no moving parts', (24.2, -1.9, 0.85), 0.3, LABEL, extrude=0.02, face_cam=True)
+pop(mp_lbl, cue(6, 'no moving'))
+bump_lbl = text('BUMP!', (25.0, 1.5, 1.3), 0.3, mat('WarnText', (1.0, 0.25, 0.2), emit=2), extrude=0.03, face_cam=True)
+pop(bump_lbl, cue(6, 'bump'))
+hide(bump_lbl, cue(6, 'SSDs'))
+
+# ---------------------------------------------------------------- Station Lesekopf nah: Spalt + Staubkorn
+FACE = (math.radians(90), 0, math.radians(180))
+PLT = 0.3 + 0.0175
 GLOW = mat('Leucht', (1.0, 0.75, 0.1), emit=5)
 marks = [add('cylinder', 'Spalt', (hx, hy + 0.06, PLT + 0.0103), (1, 1, 1), GLOW, radius=0.0035, depth=0.0195, bevel=0)]
 for z in (PLT + 0.001, PLT + 0.0195):
@@ -315,37 +421,38 @@ dust.name = 'Staub'
 dust.scale = (1.1, 0.95, 0.9)
 dust.data.materials.append(texture(mat('Staub', (0.42, 0.36, 0.3), rough=0.9), 'grain', 0.2))
 dust_lbl = text('dust', (hx + 0.15, hy + 0.13, PLT + 0.095), 0.035, WHITE, rot=FACE, extrude=0.005)
+t6 = STARTS[5]
+for o, ta in [(gap, cue(5, 'three')), (dust_lbl, cue(5, 'boulder')), (dust, cue(5, 'speck') - 0.6)] + [(m_, cue(5, 'three')) for m_ in marks]:
+    pop(o, ta)
+key(dust, F(cue(5, 'speck') - 0.3), location=(hx + 0.6, hy + 0.13, PLT + 0.04), rotation_euler=(0, 0, 0))
+key(dust, F(cue(5, 'boulder')), location=(hx + 0.15, hy + 0.13, PLT + 0.04), rotation_euler=(0, -2.5, 0))
 
 # ---------------------------------------------------------------- Animation
 end = S.frame_end
-# Platter dreht sich die ganze Zeit (im Video langsamer als echt, damit man es sieht)
-spin.rotation_euler.z = 0
-spin.keyframe_insert('rotation_euler', index=2, frame=1)
-spin.rotation_euler.z = -math.radians(140) * (end / FPS)
-spin.keyframe_insert('rotation_euler', index=2, frame=end)
+# Scheibe dreht sich die ganze Zeit; in der Drehzahl-Szene schneller (im Video langsamer als echt, damit man es sieht)
+ang = 0.0
+seg = [(0, 140), (STARTS[2] + 0.8, 520), (STARTS[3], 140)]
+times = [0.0] + [s[0] for s in seg[1:]] + [end / FPS]
+for i in range(len(seg)):
+    key(spin, F(times[i]), rotation_euler=(0, 0, -ang))
+    ang += math.radians(seg[i][1]) * (times[i + 1] - times[i])
+key(spin, F(times[-1]), rotation_euler=(0, 0, -ang))
 for fc in spin.animation_data.action.fcurves:
     for kp in fc.keyframe_points:
         kp.interpolation = 'LINEAR'
-# Arm springt in Szene 2 und 4 hin und her
-t2, t4 = STARTS[1], STARTS[3]
-for dt, r in [(0, 0.6), (1.2, 0.35), (2.0, 0.85), (3.1, 0.45), (4.2, 0.8), (5.0, 0.5)]:
-    key(pivot, F(t2 + dt), rotation_euler=(0, 0, math.radians(arm_angle(r))))
-key(pivot, F(t4 + 0.3), rotation_euler=(0, 0, math.radians(arm_angle(0.6))))  # Nahaufnahme: Kopf steht still
-# Spalt-Beschriftung erscheint, dann rollt ein Staubkorn heran – viel größer als der Spalt
-for o, ta in [(gap, 0.9), (dust_lbl, 4.4), (dust, 2.2)] + [(m_, 1.2) for m_ in marks]:
-    sc = o.scale.copy()
-    key(o, F(t4 + ta), scale=(0.001, 0.001, 0.001))
-    key(o, F(t4 + ta + 0.35), scale=tuple(sc))
-key(dust, F(t4 + 2.4), location=(hx + 0.6, hy + 0.13, PLT + 0.04), rotation_euler=(0, 0, 0))
-key(dust, F(t4 + 4.4), location=(hx + 0.15, hy + 0.13, PLT + 0.04), rotation_euler=(0, -2.5, 0))
-key(rpm, F(t2), scale=(0.01, 0.01, 0.01))
-key(rpm, F(t2 + 0.6), scale=(1, 1, 1))
-# Szene 3: Kopf fährt Zeile für Zeile über die Bits, jedes Bit klappt beim Darüberfahren um
-t3, d3 = STARTS[2], DURS[2]
+# Arm: steht still beim Benennen, springt in der Drehzahl-Szene, steht in der Nahaufnahme
+r06 = math.radians(arm_angle(0.6))
+key(pivot, 1, rotation_euler=(0, 0, r06))
+t3 = STARTS[2]
+for dt, r in [(0.9, 0.6), (1.6, 0.35), (2.3, 0.85), (3.1, 0.45), (3.9, 0.8), (4.7, 0.5), (5.5, 0.6)]:
+    key(pivot, F(t3 + dt), rotation_euler=(0, 0, math.radians(arm_angle(r))))
+# Bits: Kopf fährt Zeile für Zeile, jedes Bit klappt beim Darüberfahren um
+t5, d5 = cue(4, 'flips'), STARTS[5] - cue(4, 'flips')
+key(head3, F(t5 - 0.3), location=(12 - 2.1, 0, 0.75))
 rows = [2, 4, 6]
 for r_i, gy in enumerate(rows):
-    y = (gy - N / 2 + 0.5) * 0.42
-    a, b = t3 + 0.3 + r_i * (d3 - 0.6) / 3, t3 + 0.3 + (r_i + 1) * (d3 - 0.6) / 3 - 0.15
+    y = (gy - N / 2 + 0.5) * SP
+    a, b = t5 + r_i * (d5 - 0.3) / 3, t5 + (r_i + 1) * (d5 - 0.3) / 3 - 0.15
     key(head3, F(a), location=(12 - 2.0, y, 0.75))
     key(head3, F(b), location=(12 + 2.0, y, 0.75))
     for gx in range(N):
@@ -354,15 +461,16 @@ for r_i, gy in enumerate(rows):
         r0 = t.rotation_euler.x
         key(t, F(tb) - 1, rotation_euler=(r0, 0, 0))
         key(t, F(tb) + 6, rotation_euler=(r0 + math.pi, 0, 0))
-# Szene 5: kleine HDD wackelt (Stoß), Warnlicht pulsiert; SSD bleibt ruhig
-t5 = STARTS[4]
+# HDD vs. SSD: Stoß → kleine HDD wackelt, Warnlicht pulsiert; SSD bleibt ruhig
+tb7 = cue(6, 'bump')
 for k in range(10):
-    key(small, F(t5 + 1.0 + k * 0.08), location=(24 + (0.06 if k % 2 else -0.06), 1.1, 0))
-key(small, F(t5 + 1.9), location=(24, 1.1, 0))
+    key(small, F(tb7 + k * 0.08), location=(24 + (0.06 if k % 2 else -0.06), 1.1, 0))
+key(small, F(tb7 + 0.9), location=(24, 1.1, 0))
+pop(warn, tb7)
 for k in range(8):
-    key(warn, F(t5 + 0.8 + k * 0.4), scale=((0.2 if k % 2 else 0.12),) * 3)
+    key(warn, F(tb7 + 0.4 + k * 0.4), scale=((0.2 if k % 2 else 0.12),) * 3)
 
-# ---------------------------------------------------------------- Kamera: je Station Start → Ende, dazwischen Flug
+# ---------------------------------------------------------------- Kamera: je Szene Start → Ende, dazwischen Flug
 bpy.ops.object.camera_add()
 cam = bpy.context.object
 S.camera = cam
@@ -371,14 +479,21 @@ target = empty('Ziel', (0, 0, 0))
 c = cam.constraints.new('TRACK_TO')
 c.target = target
 c.track_axis, c.up_axis = 'TRACK_NEGATIVE_Z', 'UP_Y'
-SHOTS = [  # (Kamera Anfang, Kamera Ende, Ziel Anfang, Ziel Ende)
-    ((OX + 3.6, -5.6, 2.9), (OX + 2.6, -3.2, 1.7), (OX + 0.4, 0, 1.0), (OX + 1.3, 0, 0.8)),
-    ((3.2, -5.4, 4.6), (2.0, -3.6, 3.0), (-0.1, 0, 0.2), (-0.2, 0, 0.3)),
-    ((12 + 3.0, -4.6, 3.4), (12 + 2.0, -3.2, 2.6), (12, 0, 0.2), (12, 0.2, 0.3)),
-    ((hx + 0.42, hy + 0.74, 0.43), (hx + 0.32, hy + 0.62, 0.39), (hx + 0.02, hy + 0.06, 0.35), (hx + 0.07, hy + 0.08, 0.35)),
-    ((24, -3.4, 3.9), (24, -2.8, 3.3), (24, 0.15, 0.2), (24, 0.15, 0.25)),
-    ((1.5, -3.8, 3.6), (0.4, -4.6, 6.2), (-0.2, 0, 0.2), (-0.2, 0, 0.2)),
+for o in CAMS:  # Schriften drehen sich zur Kamera
+    tc_ = o.constraints.new('TRACK_TO')
+    tc_.target = cam
+    tc_.track_axis, tc_.up_axis = 'TRACK_Z', 'UP_Y'
+SHOTS = [  # (Kamera Anfang, Kamera Ende, Ziel Anfang, Ziel Ende) – eine Zeile je Absatz
+    ((OX + 3.6, -5.6, 2.9), (OX + 2.9, -2.6, 1.5), (OX + 0.4, 0, 1.0), (OX + 1.5, 0, 0.7)),          # Foto speichern
+    ((2.0, -4.1, 3.7), (1.5, -3.4, 3.1), (-0.1, -0.2, 0.6), (-0.1, -0.2, 0.6)),                     # Teile benennen
+    ((-2.2, -3.9, 3.2), (-1.6, -3.1, 2.6), (-0.3, 0.2, 0.7), (-0.3, 0.2, 0.8)),                      # Drehzahl
+    ((12.2, -2.6, 2.6), (12.6, -3.9, 4.3), (12, 2.2, 2.4), (12, 0.4, 0.6)),                  # Foto → Pixel → Bits
+    ((13.6, -3.7, 3.7), (13.0, -3.0, 3.1), (12, 0, 0.5), (12, 0.2, 0.6)),                    # Magnet klappt Bits
+    ((hx + 0.42, hy + 0.74, 0.43), (hx + 0.32, hy + 0.62, 0.39), (hx + 0.02, hy + 0.06, 0.35), (hx + 0.07, hy + 0.08, 0.35)),  # Spalt
+    ((24.2, -3.9, 4.0), (24.1, -3.3, 3.4), (24.2, -0.1, 0.4), (24.2, -0.1, 0.45)),                           # HDD vs SSD
+    ((1.5, -3.8, 3.6), (0.4, -4.6, 6.2), (-0.2, 0, 0.2), (-0.2, 0, 0.2)),                            # Schluss
 ]
+CLOSE = 5
 for i, (c0, c1, z0, z1) in enumerate(SHOTS):
     a, b = STARTS[i], STARTS[i] + DURS[i]
     fly = 0.0 if i == 0 else 0.7  # erste 0,7 s: Flug von der vorigen Station
@@ -386,11 +501,10 @@ for i, (c0, c1, z0, z1) in enumerate(SHOTS):
     key(target, F(a + fly), location=z0)
     key(cam, F(b) - 1, location=c1)
     key(target, F(b) - 1, location=z1)
-# Brennweite: Nahaufnahme in Szene 4 etwas länger
 for i in range(len(SHOTS)):
-    key(cam.data, F(STARTS[i] + (0 if i == 0 else 0.7)), lens=32 if i == 3 else 28)
-    key(cam.data.dof, F(STARTS[i] + (0 if i == 0 else 0.7)), aperture_fstop=5.6 if i == 3 else 2.8)
-cam.data.dof.use_dof = REAL  # Tiefenunschärfe: Hintergrund weich wie bei einer echten Kamera
+    key(cam.data, F(STARTS[i] + (0 if i == 0 else 0.7)), lens=32 if i == CLOSE else 28)
+    key(cam.data.dof, F(STARTS[i] + (0 if i == 0 else 0.7)), aperture_fstop=5.6 if i == CLOSE else 2.8)
+cam.data.dof.use_dof = REAL
 cam.data.dof.focus_object = target
 for o in (cam, target):
     for fc in o.animation_data.action.fcurves:
